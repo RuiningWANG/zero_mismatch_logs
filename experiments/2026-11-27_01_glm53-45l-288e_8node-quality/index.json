@@ -1,0 +1,142 @@
+[
+  {
+    "path": "aligned-shared-tp1/command.sh",
+    "sha256": "104942c589af6f8a3abc14efd74aeccad17aada62200213fa4bb5501f5da103f",
+    "bytes": 5016,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "104942c589af6f8a3abc14efd74aeccad17aada62200213fa4bb5501f5da103f"
+  },
+  {
+    "path": "aligned-shared-tp1/driver-live.log",
+    "sha256": "bac55e811e6f2a0e7f5078aa2993b5f1e10c7a95b95dadfa84d21e5b5379853e",
+    "bytes": 923235,
+    "kind": "原始日志",
+    "source_sha256": "bac55e811e6f2a0e7f5078aa2993b5f1e10c7a95b95dadfa84d21e5b5379853e"
+  },
+  {
+    "path": "aligned-shared-tp1/evaluation-samples.jsonl",
+    "sha256": "203e51a8c28820fd468829f1824561401621ed1ee0c2cf88c11df0db6e15c0ae",
+    "bytes": 5682297,
+    "kind": "逐条输出或评分回执",
+    "source_sha256": "203e51a8c28820fd468829f1824561401621ed1ee0c2cf88c11df0db6e15c0ae"
+  },
+  {
+    "path": "aligned-shared-tp1/launch/run-glm53-eval-aligned-fp32head-fixed.sh",
+    "sha256": "3011f0dc6cb1b454d1e37834f3c401a800d4c821c5efb0c7e7e0e09ceecc3e5a",
+    "bytes": 6303,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "3011f0dc6cb1b454d1e37834f3c401a800d4c821c5efb0c7e7e0e09ceecc3e5a"
+  },
+  {
+    "path": "aligned-shared-tp1/launch/run-glm53-eval-aligned-fp32head.sh",
+    "sha256": "f911ac4adf504befdd85c0f85be0e2345b070c133edf3429dce82f6c3c7e5130",
+    "bytes": 6248,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "f911ac4adf504befdd85c0f85be0e2345b070c133edf3429dce82f6c3c7e5130"
+  },
+  {
+    "path": "aligned-shared-tp1/launch/run-glm53-eval-aligned-sharedtp1.sh",
+    "sha256": "fecb391f91b62dc445e8caa07d83193d9423ca101036323567112e22958a09cc",
+    "bytes": 6302,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "fecb391f91b62dc445e8caa07d83193d9423ca101036323567112e22958a09cc"
+  },
+  {
+    "path": "aligned-shared-tp1/launch/run-glm53-eval-aligned.sh",
+    "sha256": "0e670a8c2b11235066da78d648274758afead55369c8b50aadac90ca90b2b37a",
+    "bytes": 6215,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "0e670a8c2b11235066da78d648274758afead55369c8b50aadac90ca90b2b37a"
+  },
+  {
+    "path": "aligned-shared-tp1/paired-quality-comparison.json",
+    "sha256": "b82c6d59691afead6aa293f1f389606d9c25b6c2e5216dc468679002e09670a8",
+    "bytes": 1125,
+    "kind": "结构化记录",
+    "source_sha256": "b82c6d59691afead6aa293f1f389606d9c25b6c2e5216dc468679002e09670a8"
+  },
+  {
+    "path": "aligned-shared-tp1/quality-summary.json",
+    "sha256": "4fa8e8f9fe0b548642f047080e5c159a6ffe82ed01346d3790c1360e98c737b3",
+    "bytes": 553,
+    "kind": "结构化记录",
+    "source_sha256": "4fa8e8f9fe0b548642f047080e5c159a6ffe82ed01346d3790c1360e98c737b3"
+  },
+  {
+    "path": "candidate-shared-tp16/command.sh",
+    "sha256": "62e25dcb53fcf7e15e6edc23f5aafde51d6cf1cfa0f029f53438cc6ebf7ce94c",
+    "bytes": 4996,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "62e25dcb53fcf7e15e6edc23f5aafde51d6cf1cfa0f029f53438cc6ebf7ce94c"
+  },
+  {
+    "path": "candidate-shared-tp16/driver-live.log",
+    "sha256": "921f9f6d63620d51c949061b45e42f3c4c7e2d92348d5abe7f7bf1aaf8e08000",
+    "bytes": 814505,
+    "kind": "原始日志",
+    "source_sha256": "921f9f6d63620d51c949061b45e42f3c4c7e2d92348d5abe7f7bf1aaf8e08000"
+  },
+  {
+    "path": "candidate-shared-tp16/evaluation-samples.jsonl",
+    "sha256": "1cd531d584af3263c72a9c3f602b0ff6b94f6ec4235d7f98e0144eab85886c23",
+    "bytes": 5700275,
+    "kind": "逐条输出或评分回执",
+    "source_sha256": "1cd531d584af3263c72a9c3f602b0ff6b94f6ec4235d7f98e0144eab85886c23"
+  },
+  {
+    "path": "candidate-shared-tp16/launch/run-glm53-eval-aligned.sh",
+    "sha256": "0e670a8c2b11235066da78d648274758afead55369c8b50aadac90ca90b2b37a",
+    "bytes": 6215,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "0e670a8c2b11235066da78d648274758afead55369c8b50aadac90ca90b2b37a"
+  },
+  {
+    "path": "candidate-shared-tp16/paired-quality-comparison.json",
+    "sha256": "6b9e3085679ae8fd775229a93e8d7e4bc982aae33e9c0826df31b8f58f5cdbca",
+    "bytes": 46546,
+    "kind": "结构化记录",
+    "source_sha256": "6b9e3085679ae8fd775229a93e8d7e4bc982aae33e9c0826df31b8f58f5cdbca"
+  },
+  {
+    "path": "candidate-shared-tp16/quality-summary.json",
+    "sha256": "3b8865d500b0a773e9a5c6e154cccad7fd4faa7e95e1f73f9bd3086b27d9805d",
+    "bytes": 543,
+    "kind": "结构化记录",
+    "source_sha256": "3b8865d500b0a773e9a5c6e154cccad7fd4faa7e95e1f73f9bd3086b27d9805d"
+  },
+  {
+    "path": "native/command.sh",
+    "sha256": "89e68dc9b99f1843a9710d8330f9e9313e19af034b14b922d2ecd39c87786e21",
+    "bytes": 4621,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "89e68dc9b99f1843a9710d8330f9e9313e19af034b14b922d2ecd39c87786e21"
+  },
+  {
+    "path": "native/driver-live.log",
+    "sha256": "ae72656d0c19b42d5ac7231900496feab34bf6252de8a4f0fc02c3cebdc90675",
+    "bytes": 854207,
+    "kind": "原始日志",
+    "source_sha256": "ae72656d0c19b42d5ac7231900496feab34bf6252de8a4f0fc02c3cebdc90675"
+  },
+  {
+    "path": "native/evaluation-samples.jsonl",
+    "sha256": "ff4b88b2a1f6b0d0884682c9e1dcbee6696e14faab5ab88c3ed2239228950bd9",
+    "bytes": 5531343,
+    "kind": "逐条输出或评分回执",
+    "source_sha256": "ff4b88b2a1f6b0d0884682c9e1dcbee6696e14faab5ab88c3ed2239228950bd9"
+  },
+  {
+    "path": "native/launch/run-glm53-eval-native.sh",
+    "sha256": "4ca135b6b699b0e57e8607e22cfbf58be27460cd0be6e4f05dd6b8f6fb39a96e",
+    "bytes": 6045,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "4ca135b6b699b0e57e8607e22cfbf58be27460cd0be6e4f05dd6b8f6fb39a96e"
+  },
+  {
+    "path": "native/quality-summary.json",
+    "sha256": "8434f44f8eae3c143dd089f5c6c11cbe435218854c86a493e67fd0e55cd8ac72",
+    "bytes": 540,
+    "kind": "结构化记录",
+    "source_sha256": "8434f44f8eae3c143dd089f5c6c11cbe435218854c86a493e67fd0e55cd8ac72"
+  }
+]

@@ -1,0 +1,53 @@
+{
+  "checked_at_node27": "2026-12-03T21:08:39.697590",
+  "run_id": "aligned_ppsim_20261203_195148",
+  "job_status": "STOPPED",
+  "job_message": "Explicit user stop; launcher exit code 0 does not mean all requested work completed",
+  "driver_exit_code": 0,
+  "original_log_bytes": 1218336,
+  "source_log": "/mnt/share/w00876333/glm5.3/dual_node_full_accuracy_1203/logs/train-aligned/aligned_ppsim_20261203_195148/node1/launcher.log",
+  "actor_counts": {},
+  "training_steps_recorded": 2,
+  "validation_rounds_recorded": 0,
+  "latest_eval_generation_progress": [
+    {
+      "completed": 1246,
+      "total": 1600
+    }
+  ],
+  "latest_rollout": [
+    {
+      "rollout_id": 0,
+      "raw_reward": 0.7421875,
+      "mean_response_tokens": 1208.140625,
+      "truncation_fraction": 0.1796875,
+      "rollout_seconds": 397.44660115242004
+    },
+    {
+      "rollout_id": 1,
+      "raw_reward": 0.6796875,
+      "mean_response_tokens": 1199.1953125,
+      "truncation_fraction": 0.21875,
+      "rollout_seconds": 276.84119296073914
+    }
+  ],
+  "latest_training": [
+    {
+      "rollout_id": 0,
+      "loss": 0.00038292352110147476,
+      "grad_norm": 0.06411430984735489,
+      "logpdiff": 0.0
+    },
+    {
+      "rollout_id": 1,
+      "loss": -0.009887550957500935,
+      "grad_norm": 0.05075313150882721,
+      "logpdiff": 0.0
+    }
+  ],
+  "latest_validation": [],
+  "goal_status": "paused",
+  "native_model_started": false,
+  "all_16_npus_idle_verified": true,
+  "original_log_sha256": "dd3f3b448ea565dc92080124d21b89025d8a6d3c4b4d97e38ea2dbd186374d06"
+}

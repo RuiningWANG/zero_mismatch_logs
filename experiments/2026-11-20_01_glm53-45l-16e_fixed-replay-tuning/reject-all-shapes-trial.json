@@ -1,0 +1,10 @@
+{
+  "reason": "Fixed workload warmed step 1 is slower with the all-serving-shapes fused row reduction",
+  "c2_step_1_s": 118.2224977472797,
+  "trial_step_1_s": 129.11128916498274,
+  "c2_rollout_step_1_s": 73.49116031406447,
+  "trial_rollout_step_1_s": 91.45290852477774,
+  "c2_training_step_1_s": 36.960886631160975,
+  "trial_training_step_1_s": 29.211229220964015,
+  "next": "Limit serving fusion to captured decode-size rows, then remeasure and verify correctness"
+}

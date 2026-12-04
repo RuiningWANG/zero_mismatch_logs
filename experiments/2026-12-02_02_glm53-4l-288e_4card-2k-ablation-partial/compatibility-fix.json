@@ -1,0 +1,115 @@
+{
+  "reason": "visual marker sampled in response must not consume prompt image features",
+  "sampling_unchanged": true,
+  "all_arms_common": true,
+  "files": [
+    {
+      "arm": "vit",
+      "file": "slime-ascend/slime/slime_plugins/models/glm5_next/model.py",
+      "before": "794fbc9d5e8de19ad508a6bdf03e6b9cfa9cd909824e94fa7a65af5f90515d76",
+      "after": "c5e3516c2b884d004c120f02496d03e4b0c27ba59944ef1369596beca41a4ea6"
+    },
+    {
+      "arm": "vit",
+      "file": "slime-ascend/slime/slime/backends/megatron_utils/model.py",
+      "before": "5ea46a58720d1dddc3617a37623ae865894f311a23e796e730821138e624f6d0",
+      "after": "caaa94ee06286fade5315c6f0bcc0bf6628cd4de4f6927b8279d38517801632b"
+    },
+    {
+      "arm": "attention",
+      "file": "slime-ascend/slime/slime_plugins/models/glm5_next/model.py",
+      "before": "794fbc9d5e8de19ad508a6bdf03e6b9cfa9cd909824e94fa7a65af5f90515d76",
+      "after": "c5e3516c2b884d004c120f02496d03e4b0c27ba59944ef1369596beca41a4ea6"
+    },
+    {
+      "arm": "attention",
+      "file": "slime-ascend/slime/slime/backends/megatron_utils/model.py",
+      "before": "5ea46a58720d1dddc3617a37623ae865894f311a23e796e730821138e624f6d0",
+      "after": "caaa94ee06286fade5315c6f0bcc0bf6628cd4de4f6927b8279d38517801632b"
+    },
+    {
+      "arm": "ffn_moe",
+      "file": "slime-ascend/slime/slime_plugins/models/glm5_next/model.py",
+      "before": "794fbc9d5e8de19ad508a6bdf03e6b9cfa9cd909824e94fa7a65af5f90515d76",
+      "after": "c5e3516c2b884d004c120f02496d03e4b0c27ba59944ef1369596beca41a4ea6"
+    },
+    {
+      "arm": "ffn_moe",
+      "file": "slime-ascend/slime/slime/backends/megatron_utils/model.py",
+      "before": "5ea46a58720d1dddc3617a37623ae865894f311a23e796e730821138e624f6d0",
+      "after": "caaa94ee06286fade5315c6f0bcc0bf6628cd4de4f6927b8279d38517801632b"
+    },
+    {
+      "arm": "mhc",
+      "file": "slime-ascend/slime/slime_plugins/models/glm5_next/model.py",
+      "before": "794fbc9d5e8de19ad508a6bdf03e6b9cfa9cd909824e94fa7a65af5f90515d76",
+      "after": "c5e3516c2b884d004c120f02496d03e4b0c27ba59944ef1369596beca41a4ea6"
+    },
+    {
+      "arm": "mhc",
+      "file": "slime-ascend/slime/slime/backends/megatron_utils/model.py",
+      "before": "5ea46a58720d1dddc3617a37623ae865894f311a23e796e730821138e624f6d0",
+      "after": "caaa94ee06286fade5315c6f0bcc0bf6628cd4de4f6927b8279d38517801632b"
+    },
+    {
+      "arm": "head",
+      "file": "slime-ascend/slime/slime_plugins/models/glm5_next/model.py",
+      "before": "794fbc9d5e8de19ad508a6bdf03e6b9cfa9cd909824e94fa7a65af5f90515d76",
+      "after": "c5e3516c2b884d004c120f02496d03e4b0c27ba59944ef1369596beca41a4ea6"
+    },
+    {
+      "arm": "head",
+      "file": "slime-ascend/slime/slime/backends/megatron_utils/model.py",
+      "before": "5ea46a58720d1dddc3617a37623ae865894f311a23e796e730821138e624f6d0",
+      "after": "caaa94ee06286fade5315c6f0bcc0bf6628cd4de4f6927b8279d38517801632b"
+    },
+    {
+      "arm": "sampling",
+      "file": "slime-ascend/slime/slime_plugins/models/glm5_next/model.py",
+      "before": "794fbc9d5e8de19ad508a6bdf03e6b9cfa9cd909824e94fa7a65af5f90515d76",
+      "after": "c5e3516c2b884d004c120f02496d03e4b0c27ba59944ef1369596beca41a4ea6"
+    },
+    {
+      "arm": "sampling",
+      "file": "slime-ascend/slime/slime/backends/megatron_utils/model.py",
+      "before": "5ea46a58720d1dddc3617a37623ae865894f311a23e796e730821138e624f6d0",
+      "after": "caaa94ee06286fade5315c6f0bcc0bf6628cd4de4f6927b8279d38517801632b"
+    },
+    {
+      "arm": "platform_det3",
+      "file": "slime-ascend/slime/slime_plugins/models/glm5_next/model.py",
+      "before": "794fbc9d5e8de19ad508a6bdf03e6b9cfa9cd909824e94fa7a65af5f90515d76",
+      "after": "c5e3516c2b884d004c120f02496d03e4b0c27ba59944ef1369596beca41a4ea6"
+    },
+    {
+      "arm": "platform_det3",
+      "file": "slime-ascend/slime/slime/backends/megatron_utils/model.py",
+      "before": "5ea46a58720d1dddc3617a37623ae865894f311a23e796e730821138e624f6d0",
+      "after": "caaa94ee06286fade5315c6f0bcc0bf6628cd4de4f6927b8279d38517801632b"
+    },
+    {
+      "arm": "native",
+      "file": "slime-ascend/slime/slime_plugins/models/glm5_next/model.py",
+      "before": "794fbc9d5e8de19ad508a6bdf03e6b9cfa9cd909824e94fa7a65af5f90515d76",
+      "after": "c5e3516c2b884d004c120f02496d03e4b0c27ba59944ef1369596beca41a4ea6"
+    },
+    {
+      "arm": "native",
+      "file": "slime-ascend/slime/slime/backends/megatron_utils/model.py",
+      "before": "5ea46a58720d1dddc3617a37623ae865894f311a23e796e730821138e624f6d0",
+      "after": "caaa94ee06286fade5315c6f0bcc0bf6628cd4de4f6927b8279d38517801632b"
+    },
+    {
+      "arm": "final",
+      "file": "slime-ascend/slime/slime_plugins/models/glm5_next/model.py",
+      "before": "794fbc9d5e8de19ad508a6bdf03e6b9cfa9cd909824e94fa7a65af5f90515d76",
+      "after": "c5e3516c2b884d004c120f02496d03e4b0c27ba59944ef1369596beca41a4ea6"
+    },
+    {
+      "arm": "final",
+      "file": "slime-ascend/slime/slime/backends/megatron_utils/model.py",
+      "before": "e058052f26d45c4cd4d3ec12c172454f5f2206ee0301b606920a07f59814c337",
+      "after": "5dec359a7dc984a9858ff8f0d0b5773db2dd79bfd6ffd6339fee3bcc646dd426"
+    }
+  ]
+}

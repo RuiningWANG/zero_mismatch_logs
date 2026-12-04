@@ -1,0 +1,42 @@
+{
+  "steps": {
+    "0": {
+      "samples": 128,
+      "logpdiff": 0.0,
+      "max_abs": 0,
+      "valid_tokens": {
+        "prefill_first_generated": 128,
+        "decode_1_511": 64010,
+        "decode_512_plus": 90504
+      },
+      "bit_mismatches": {},
+      "first_differences": []
+    },
+    "1": {
+      "samples": 128,
+      "logpdiff": 0.0,
+      "max_abs": 0,
+      "valid_tokens": {
+        "prefill_first_generated": 128,
+        "decode_1_511": 62197,
+        "decode_512_plus": 90844
+      },
+      "bit_mismatches": {},
+      "first_differences": []
+    },
+    "2": {
+      "samples": 128,
+      "logpdiff": 0.0,
+      "max_abs": 0,
+      "valid_tokens": {
+        "prefill_first_generated": 128,
+        "decode_1_511": 63405,
+        "decode_512_plus": 93191
+      },
+      "bit_mismatches": {},
+      "first_differences": []
+    }
+  },
+  "completed": true,
+  "strict_zero": true
+}

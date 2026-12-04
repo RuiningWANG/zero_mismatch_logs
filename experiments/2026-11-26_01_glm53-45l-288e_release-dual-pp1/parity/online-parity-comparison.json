@@ -1,0 +1,157 @@
+{
+  "weights": {
+    "1": {
+      "rank_count": {
+        "train": 16,
+        "serve": 16
+      },
+      "tensors_per_rank": 271,
+      "train_cross_rank_diff": [],
+      "serve_cross_rank_diff": [],
+      "train_to_serve_diff": {}
+    },
+    "2": {
+      "rank_count": {
+        "train": 16,
+        "serve": 16
+      },
+      "tensors_per_rank": 271,
+      "train_cross_rank_diff": [],
+      "serve_cross_rank_diff": [],
+      "train_to_serve_diff": {},
+      "serving_storage_changed": {
+        "0": [],
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": [],
+        "5": [],
+        "6": [],
+        "7": [],
+        "8": [],
+        "9": [],
+        "10": [],
+        "11": [],
+        "12": [],
+        "13": [],
+        "14": [],
+        "15": []
+      },
+      "serving_value_changes_rank_0": [
+        "lm_head.weight"
+      ]
+    },
+    "3": {
+      "rank_count": {
+        "train": 16,
+        "serve": 16
+      },
+      "tensors_per_rank": 271,
+      "train_cross_rank_diff": [],
+      "serve_cross_rank_diff": [],
+      "train_to_serve_diff": {},
+      "serving_storage_changed": {
+        "0": [],
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": [],
+        "5": [],
+        "6": [],
+        "7": [],
+        "8": [],
+        "9": [],
+        "10": [],
+        "11": [],
+        "12": [],
+        "13": [],
+        "14": [],
+        "15": []
+      },
+      "serving_value_changes_rank_0": [
+        "lm_head.weight"
+      ]
+    },
+    "4": {
+      "rank_count": {
+        "train": 16,
+        "serve": 16
+      },
+      "tensors_per_rank": 271,
+      "train_cross_rank_diff": [],
+      "serve_cross_rank_diff": [],
+      "train_to_serve_diff": {},
+      "serving_storage_changed": {
+        "0": [],
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": [],
+        "5": [],
+        "6": [],
+        "7": [],
+        "8": [],
+        "9": [],
+        "10": [],
+        "11": [],
+        "12": [],
+        "13": [],
+        "14": [],
+        "15": []
+      },
+      "serving_value_changes_rank_0": [
+        "lm_head.weight"
+      ]
+    }
+  },
+  "scores": {
+    "0": {
+      "samples": 32,
+      "max_abs": 0.0,
+      "logpdiff": 0.0,
+      "tokens_checked": {
+        "prefill": 32,
+        "decode_1_511": 16087,
+        "decode_512_plus": 21412
+      },
+      "bit_mismatches_by_phase": {},
+      "samples_with_differences": 0,
+      "first_prefill_differences": [],
+      "first_differences": [],
+      "rollout_sha256": "9ccab0ba893fffe0ce6d126b16ec24c1d667af09242b09d1821018f27142e977",
+      "train_sha256": "b9f539f113e0fd8c6e154cae9dd1115486adacef808e529bc953ca54eb03ac47"
+    },
+    "1": {
+      "samples": 32,
+      "max_abs": 0.0,
+      "logpdiff": 0.0,
+      "tokens_checked": {
+        "prefill": 32,
+        "decode_1_511": 15623,
+        "decode_512_plus": 22115
+      },
+      "bit_mismatches_by_phase": {},
+      "samples_with_differences": 0,
+      "first_prefill_differences": [],
+      "first_differences": [],
+      "rollout_sha256": "532ac6e74f922ffdee78e09d5bd702e8c78df7bcbcac01bd6e6f71710ef9eb74",
+      "train_sha256": "6a3e274d0cbd4ce4a459cc9721ea6f4e1cc1d970fa91dcd7b9691143f05efcc7"
+    },
+    "2": {
+      "samples": 32,
+      "max_abs": 0.0,
+      "logpdiff": 0.0,
+      "tokens_checked": {
+        "prefill": 32,
+        "decode_1_511": 16035,
+        "decode_512_plus": 22584
+      },
+      "bit_mismatches_by_phase": {},
+      "samples_with_differences": 0,
+      "first_prefill_differences": [],
+      "first_differences": [],
+      "rollout_sha256": "8d9590259465e23bf9135b57fcdde7821369d2aa3e0e478f69916f7ece6594c5",
+      "train_sha256": "7c98fd3027cfa56bdd9c9fabc63e232ba5b78b013ceafd91e83a454719cc74c6"
+    }
+  }
+}

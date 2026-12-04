@@ -1,0 +1,242 @@
+[
+  {
+    "path": "GLM5.3-Flash-KDA性能优化原理与实现报告.md",
+    "sha256": "070b7b3718b93469e6ed8153ce7e71302c8bc37c6f7a52ba1803b714e3dde823",
+    "bytes": 11721,
+    "kind": "报告",
+    "source_sha256": "070b7b3718b93469e6ed8153ce7e71302c8bc37c6f7a52ba1803b714e3dde823"
+  },
+  {
+    "path": "cross-slot/KDA跨槽优化实测.md",
+    "sha256": "6500cddc836bba38cb8084fc3df031f6d6fb1dfd1581b017f42714b15260f96d",
+    "bytes": 5378,
+    "kind": "报告",
+    "source_sha256": "7b0f251f7013dc08377016786e61e70affcee1aa84de64e1ca040482b1e71976",
+    "redactions": {
+      "node_address": 1
+    }
+  },
+  {
+    "path": "cross-slot/candidate.json",
+    "sha256": "c341f0c665f7a62cfba52dddb4ef67c80e0f49877ad14dfd0701d0a81debd1db",
+    "bytes": 11219,
+    "kind": "结构化记录",
+    "source_sha256": "c341f0c665f7a62cfba52dddb4ef67c80e0f49877ad14dfd0701d0a81debd1db"
+  },
+  {
+    "path": "cross-slot/logs/slots_candidate_1201_103627/driver.log",
+    "sha256": "24ef4c6468270693839208f3694712560e1050a18bb1ab216ea1fc667c5bef9a",
+    "bytes": 435300,
+    "kind": "原始日志",
+    "source_sha256": "24ef4c6468270693839208f3694712560e1050a18bb1ab216ea1fc667c5bef9a"
+  },
+  {
+    "path": "cross-slot/logs/slots_reference_1201_105446/driver.log",
+    "sha256": "e7cb750554fce8c351e42659fd913d1fa70e663ecc39c06f58c0df028ac8fbb6",
+    "bytes": 437561,
+    "kind": "原始日志",
+    "source_sha256": "e7cb750554fce8c351e42659fd913d1fa70e663ecc39c06f58c0df028ac8fbb6"
+  },
+  {
+    "path": "cross-slot/logs/slots_update_1201_110913/driver.log",
+    "sha256": "1100a405366c85a1cc93cb5b6796cf53ae69c85d63a0bb1af539645f2106344a",
+    "bytes": 401419,
+    "kind": "原始日志",
+    "source_sha256": "1100a405366c85a1cc93cb5b6796cf53ae69c85d63a0bb1af539645f2106344a"
+  },
+  {
+    "path": "cross-slot/reference.json",
+    "sha256": "407f78f814eaddcd4ad145ee70bff706887a713d13ebd99ee863c1feaf9987c2",
+    "bytes": 11223,
+    "kind": "结构化记录",
+    "source_sha256": "407f78f814eaddcd4ad145ee70bff706887a713d13ebd99ee863c1feaf9987c2"
+  },
+  {
+    "path": "cross-slot/run_probe.sh",
+    "sha256": "031a1fd7417221f3a80fa0982167f4feaddfffb20f64593b7b08c18605df4e64",
+    "bytes": 558,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "031a1fd7417221f3a80fa0982167f4feaddfffb20f64593b7b08c18605df4e64"
+  },
+  {
+    "path": "cross-slot/script/env.sh",
+    "sha256": "603fb5662217716d5d22cbc9e5291a5ed46e4be5500cae937f187b926513c69c",
+    "bytes": 7138,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "603fb5662217716d5d22cbc9e5291a5ed46e4be5500cae937f187b926513c69c"
+  },
+  {
+    "path": "cross-slot/script/launch_common.sh",
+    "sha256": "15d5e44defd13541931aaaf0924ecdf53ca392f88a43c8a2b135524a34d02799",
+    "bytes": 15028,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "15d5e44defd13541931aaaf0924ecdf53ca392f88a43c8a2b135524a34d02799"
+  },
+  {
+    "path": "cross-slot/script/model.sh",
+    "sha256": "e90c91312d4c550bd7d4cb908240639e25e5e5a8f04028af80b3a00111963f27",
+    "bytes": 1264,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "e90c91312d4c550bd7d4cb908240639e25e5e5a8f04028af80b3a00111963f27"
+  },
+  {
+    "path": "cross-slot/script/run.sh",
+    "sha256": "59b8264e474a6e33f6bae351edfb82326aebfe7defe4f92edfef89ce714520c7",
+    "bytes": 6737,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "59b8264e474a6e33f6bae351edfb82326aebfe7defe4f92edfef89ce714520c7"
+  },
+  {
+    "path": "cross-slot/status.json",
+    "sha256": "36e6ea67af1e8cfa910fe52aa16186fc63f60e757bbb5c2f6b60597d836c26cd",
+    "bytes": 26,
+    "kind": "结构化记录",
+    "source_sha256": "36e6ea67af1e8cfa910fe52aa16186fc63f60e757bbb5c2f6b60597d836c26cd"
+  },
+  {
+    "path": "cross-slot/update.json",
+    "sha256": "831ddc90398b1605a48afa8e33bece7cf884a7fe17cc21098ffcdab6ec6850a3",
+    "bytes": 8613,
+    "kind": "结构化记录",
+    "source_sha256": "831ddc90398b1605a48afa8e33bece7cf884a7fe17cc21098ffcdab6ec6850a3"
+  },
+  {
+    "path": "figures/GLM5.3-Flash-KDA性能优化时间线1201.png",
+    "sha256": "d59e53289968e436a8791d718fa2886f005b7006dcf40d1ccf92816ea8f5d04a",
+    "bytes": 605491,
+    "kind": "图表",
+    "source_sha256": "d59e53289968e436a8791d718fa2886f005b7006dcf40d1ccf92816ea8f5d04a"
+  },
+  {
+    "path": "interleaved/KDA四卡优化与原生基线复测.md",
+    "sha256": "970c3fd38ba0968d5a0640fd28cf97847f62dc65f3ede89308e10e6e0de3e7ed",
+    "bytes": 15267,
+    "kind": "报告",
+    "source_sha256": "ccfbf46173288065d6c3c0fe90c0f7de31920b10a3aa36be757b88089113478c",
+    "redactions": {
+      "node_address": 1
+    }
+  },
+  {
+    "path": "interleaved/logs/native_a_144405/command.sh",
+    "sha256": "4c4e59c6ee11eec8b3ba0317b6a322fd17f67964c4ca52a9d7ff7f2e08421494",
+    "bytes": 4552,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "4c4e59c6ee11eec8b3ba0317b6a322fd17f67964c4ca52a9d7ff7f2e08421494"
+  },
+  {
+    "path": "interleaved/logs/native_a_144405/driver.log",
+    "sha256": "d866c83543873d135e57193e878309edddc28984adeb973f28f90fb3650a5811",
+    "bytes": 417037,
+    "kind": "原始日志",
+    "source_sha256": "d866c83543873d135e57193e878309edddc28984adeb973f28f90fb3650a5811"
+  },
+  {
+    "path": "interleaved/logs/native_b_160038/command.sh",
+    "sha256": "c373e018f5f1acd61a7e7d5827f44068affd3ed2d9b508c520107cebdd923c89",
+    "bytes": 4552,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "c373e018f5f1acd61a7e7d5827f44068affd3ed2d9b508c520107cebdd923c89"
+  },
+  {
+    "path": "interleaved/logs/native_b_160038/driver.log",
+    "sha256": "be7beca3306542857415043de30847c990ba85465adb5e5c2c2f791389dc7e44",
+    "bytes": 398384,
+    "kind": "原始日志",
+    "source_sha256": "be7beca3306542857415043de30847c990ba85465adb5e5c2c2f791389dc7e44"
+  },
+  {
+    "path": "interleaved/logs/optimized2_a_152405/command.sh",
+    "sha256": "a09841f2f8312bd500c0cacd9e7ace7591c4c282963f2abfaa1b636dbecf11e1",
+    "bytes": 4682,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "a09841f2f8312bd500c0cacd9e7ace7591c4c282963f2abfaa1b636dbecf11e1"
+  },
+  {
+    "path": "interleaved/logs/optimized2_a_152405/driver.log",
+    "sha256": "b8eb9905006fdb4ba2c2ef9a59529b9b7d44d7801e9e09398f7bcee087855750",
+    "bytes": 436355,
+    "kind": "原始日志",
+    "source_sha256": "b8eb9905006fdb4ba2c2ef9a59529b9b7d44d7801e9e09398f7bcee087855750"
+  },
+  {
+    "path": "interleaved/logs/optimized2_b_153615/command.sh",
+    "sha256": "a07455ec0d761942387b72bb53dc7ac22b28913d4af28a6719c55d163764d154",
+    "bytes": 4682,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "a07455ec0d761942387b72bb53dc7ac22b28913d4af28a6719c55d163764d154"
+  },
+  {
+    "path": "interleaved/logs/optimized2_b_153615/driver.log",
+    "sha256": "15805fe295b5002a4b81092c3dea7f1b2a0d6b768f7f98ea891f6a15442d059e",
+    "bytes": 437715,
+    "kind": "原始日志",
+    "source_sha256": "15805fe295b5002a4b81092c3dea7f1b2a0d6b768f7f98ea891f6a15442d059e"
+  },
+  {
+    "path": "interleaved/logs/portable_a_150151/driver.log",
+    "sha256": "a57a3fd6947995b8d3ae1906aefc02bd15be3dfac0e9f30bac784f9f371821df",
+    "bytes": 434841,
+    "kind": "原始日志",
+    "source_sha256": "a57a3fd6947995b8d3ae1906aefc02bd15be3dfac0e9f30bac784f9f371821df"
+  },
+  {
+    "path": "interleaved/logs/portable_b_154853/driver.log",
+    "sha256": "7f81206decfa8661ad9e71fae9850aeee5566e523895ab1489711e0b388f1010",
+    "bytes": 427235,
+    "kind": "原始日志",
+    "source_sha256": "7f81206decfa8661ad9e71fae9850aeee5566e523895ab1489711e0b388f1010"
+  },
+  {
+    "path": "interleaved/logs/update_optimized2_161106/driver.log",
+    "sha256": "522baa72c05f385ea6ca3dec46c3db940b5134c26abf5ea37ae82bac79dcb626",
+    "bytes": 403621,
+    "kind": "原始日志",
+    "source_sha256": "522baa72c05f385ea6ca3dec46c3db940b5134c26abf5ea37ae82bac79dcb626"
+  },
+  {
+    "path": "interleaved/paired_tables.md",
+    "sha256": "006de1765b53d33b9b7167768e749db784701ea7776e7d7169c056c62fbeb2af",
+    "bytes": 3878,
+    "kind": "报告",
+    "source_sha256": "006de1765b53d33b9b7167768e749db784701ea7776e7d7169c056c62fbeb2af"
+  },
+  {
+    "path": "interleaved/records/optimized2_source.json",
+    "sha256": "ae749623922f0e3015ff35873f84fa48f26b233f88846cad3ce3a008fc10dbed",
+    "bytes": 1976,
+    "kind": "结构化记录",
+    "source_sha256": "ae749623922f0e3015ff35873f84fa48f26b233f88846cad3ce3a008fc10dbed"
+  },
+  {
+    "path": "interleaved/records/paired_performance.json",
+    "sha256": "e20c306f16968f89f18e21251c8ae2e9a00b87aa7d56443453f9347558a259e5",
+    "bytes": 6937,
+    "kind": "结构化记录",
+    "source_sha256": "e20c306f16968f89f18e21251c8ae2e9a00b87aa7d56443453f9347558a259e5"
+  },
+  {
+    "path": "interleaved/records/workload.json",
+    "sha256": "f8688456212145ce217a7a7cc55ab01bd278df79434ca130e8c69f554ef6cea9",
+    "bytes": 4618,
+    "kind": "结构化记录",
+    "source_sha256": "f8688456212145ce217a7a7cc55ab01bd278df79434ca130e8c69f554ef6cea9"
+  },
+  {
+    "path": "interleaved/reproduce.sh",
+    "sha256": "8f6f66fb0d60cc60d648bbdb33cbdc8908e35230d7e925e5455085b56dda144d",
+    "bytes": 2265,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "8f6f66fb0d60cc60d648bbdb33cbdc8908e35230d7e925e5455085b56dda144d"
+  },
+  {
+    "path": "interleaved/阶段记录.md",
+    "sha256": "8ff9acd95a77bc54e920e839d81acf4b3c4b77942c7714e32a1b16d00a2844b1",
+    "bytes": 10798,
+    "kind": "报告",
+    "source_sha256": "9ea5792aae82d3c8fba7737ba7beeafbc58ad52f4d2f67f7a3ca5d8d3892cc08",
+    "redactions": {
+      "node_address": 1
+    }
+  }
+]

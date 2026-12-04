@@ -1,0 +1,261 @@
+[
+  {
+    "path": "command.sh",
+    "sha256": "88bc55c53af162aa5d5c83b1fef0128d144b511ce8810f5ef7c23b02af7cd968",
+    "bytes": 4949,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "88bc55c53af162aa5d5c83b1fef0128d144b511ce8810f5ef7c23b02af7cd968"
+  },
+  {
+    "path": "job-driver-glm53-full-20261127_align8_sharedtp1_fastio_first3_02.log",
+    "sha256": "f4729339fc720d79f9f1ea26a0a9ad456ed30a919da3081c36cd2c66d042d182",
+    "bytes": 1038207,
+    "kind": "原始日志",
+    "source_sha256": "f4729339fc720d79f9f1ea26a0a9ad456ed30a919da3081c36cd2c66d042d182"
+  },
+  {
+    "path": "launch_snapshot/script/env.sh",
+    "sha256": "44223bf1a379502068040aa846a3c3570d4f3f8a0f802b2402a76d326151b574",
+    "bytes": 6940,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "44223bf1a379502068040aa846a3c3570d4f3f8a0f802b2402a76d326151b574"
+  },
+  {
+    "path": "launch_snapshot/script/launch_common.sh",
+    "sha256": "a3261ada2a9cc3c3b55b4afc066536c6709463ebc0f39ae7706ba4014148c7a3",
+    "bytes": 15003,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "a3261ada2a9cc3c3b55b4afc066536c6709463ebc0f39ae7706ba4014148c7a3"
+  },
+  {
+    "path": "launch_snapshot/script/run-aligned-quality-fp32head-fixed-once.sh",
+    "sha256": "3241d1196053a8c2034743ae206a374c6a54cc7f488cf4ea61333fc09ab0d2d7",
+    "bytes": 418,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "3241d1196053a8c2034743ae206a374c6a54cc7f488cf4ea61333fc09ab0d2d7"
+  },
+  {
+    "path": "launch_snapshot/script/run-aligned-quality-fp32head-once.sh",
+    "sha256": "98b31a614ffcb87fc5f6e7daba56cb4c9df2f3c36a410a83a1e2e0f58e318f56",
+    "bytes": 412,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "98b31a614ffcb87fc5f6e7daba56cb4c9df2f3c36a410a83a1e2e0f58e318f56"
+  },
+  {
+    "path": "launch_snapshot/script/run-aligned-quality-once.sh",
+    "sha256": "5004cb8e653c89f859bc65c6082f29672c25c60bb479186a1d64aa776eeda31f",
+    "bytes": 403,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "5004cb8e653c89f859bc65c6082f29672c25c60bb479186a1d64aa776eeda31f"
+  },
+  {
+    "path": "launch_snapshot/script/run-aligned-quality-sharedtp1-once.sh",
+    "sha256": "02727ea955dc1d05b781bc9fe3530f2890a37d7460f0f3d7612bed9bcc2362a6",
+    "bytes": 413,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "02727ea955dc1d05b781bc9fe3530f2890a37d7460f0f3d7612bed9bcc2362a6"
+  },
+  {
+    "path": "launch_snapshot/script/run-alignment-three-steps.sh",
+    "sha256": "e9824d55264451b221ccd9225d1ae2b43b5721e1f1c7b403244f7025963601e5",
+    "bytes": 438,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "e9824d55264451b221ccd9225d1ae2b43b5721e1f1c7b403244f7025963601e5"
+  },
+  {
+    "path": "launch_snapshot/script/run-first3-save-fp32fixed.sh",
+    "sha256": "e6700106d881334d94de7a0b58681fd721f765a064917f71c4548f327b3efd16",
+    "bytes": 733,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "e6700106d881334d94de7a0b58681fd721f765a064917f71c4548f327b3efd16"
+  },
+  {
+    "path": "launch_snapshot/script/run-first3-save-sharedtp1-fastio.sh",
+    "sha256": "f6544c3c0f89a1fe86c975d32756eab2b3dab7d77cd2f289a9fe9cbc8d7833fe",
+    "bytes": 440,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "f6544c3c0f89a1fe86c975d32756eab2b3dab7d77cd2f289a9fe9cbc8d7833fe"
+  },
+  {
+    "path": "launch_snapshot/script/run-first3-save-sharedtp1-fixedckpt.sh",
+    "sha256": "28e25c34cb5529f879b0eb638136c7da7bc1e1f608fbc7fd8af382f7d2ebe6df",
+    "bytes": 508,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "28e25c34cb5529f879b0eb638136c7da7bc1e1f608fbc7fd8af382f7d2ebe6df"
+  },
+  {
+    "path": "launch_snapshot/script/run-first3-save-sharedtp1.sh",
+    "sha256": "6ee6ae9e22658b534ed7e286baa9bb143ddde93f20c0187288d823ee13115b05",
+    "bytes": 498,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "6ee6ae9e22658b534ed7e286baa9bb143ddde93f20c0187288d823ee13115b05"
+  },
+  {
+    "path": "launch_snapshot/script/run-glm5.3-flash-300B-2nodes-geo3k-npu.sh",
+    "sha256": "7837bc6781901a244683e51e80bb7c4859a6f8be87b87898fffe4905e97176f0",
+    "bytes": 5980,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "7837bc6781901a244683e51e80bb7c4859a6f8be87b87898fffe4905e97176f0"
+  },
+  {
+    "path": "launch_snapshot/script/run-glm5.3-flash-300B-8nodes-geo3k-long150-fp32fixed.sh",
+    "sha256": "fdd153e85c6667890688ae2edc984281ae2a972f5e95f34e86b16d213baa5e79",
+    "bytes": 7166,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "fdd153e85c6667890688ae2edc984281ae2a972f5e95f34e86b16d213baa5e79"
+  },
+  {
+    "path": "launch_snapshot/script/run-glm5.3-flash-300B-8nodes-geo3k-long150-sharedtp1-fixedckpt.sh",
+    "sha256": "31b4e299b5649245425f81dbf3d28d7f82ff477d77da4dd944d32fa703898fde",
+    "bytes": 7418,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "31b4e299b5649245425f81dbf3d28d7f82ff477d77da4dd944d32fa703898fde"
+  },
+  {
+    "path": "launch_snapshot/script/run-glm5.3-flash-300B-8nodes-geo3k-long150-sharedtp1-memeff.sh",
+    "sha256": "8b05118cfd7afe113758c7154be74926e6d1b79466082110cf53c728a7aa44af",
+    "bytes": 7306,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "8b05118cfd7afe113758c7154be74926e6d1b79466082110cf53c728a7aa44af"
+  },
+  {
+    "path": "launch_snapshot/script/run-glm5.3-flash-300B-8nodes-geo3k-long150-sharedtp1.sh",
+    "sha256": "21619d87648be3d80ebcc28f8992df3c02669d787ecbc82e351ddb51d03a7269",
+    "bytes": 7165,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "21619d87648be3d80ebcc28f8992df3c02669d787ecbc82e351ddb51d03a7269"
+  },
+  {
+    "path": "launch_snapshot/script/run-glm5.3-flash-300B-8nodes-geo3k-long150.sh",
+    "sha256": "9b9598291d618340e1e46f4a84e34f594b7b8a8fe7502ca1c9aa0577260a73f0",
+    "bytes": 6979,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "9b9598291d618340e1e46f4a84e34f594b7b8a8fe7502ca1c9aa0577260a73f0"
+  },
+  {
+    "path": "launch_snapshot/script/run-glm5.3-flash-300B-8nodes-geo3k-npu.sh",
+    "sha256": "603e8d3f9943b59896aa8699fee5622cf015b3d0c986060b7e165c39c4a6e18f",
+    "bytes": 5938,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "603e8d3f9943b59896aa8699fee5622cf015b3d0c986060b7e165c39c4a6e18f"
+  },
+  {
+    "path": "launch_snapshot/script/run-glm53-eval-aligned-fp32head-fixed.sh",
+    "sha256": "3011f0dc6cb1b454d1e37834f3c401a800d4c821c5efb0c7e7e0e09ceecc3e5a",
+    "bytes": 6303,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "3011f0dc6cb1b454d1e37834f3c401a800d4c821c5efb0c7e7e0e09ceecc3e5a"
+  },
+  {
+    "path": "launch_snapshot/script/run-glm53-eval-aligned-fp32head.sh",
+    "sha256": "f911ac4adf504befdd85c0f85be0e2345b070c133edf3429dce82f6c3c7e5130",
+    "bytes": 6248,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "f911ac4adf504befdd85c0f85be0e2345b070c133edf3429dce82f6c3c7e5130"
+  },
+  {
+    "path": "launch_snapshot/script/run-glm53-eval-aligned-sharedtp1.sh",
+    "sha256": "fecb391f91b62dc445e8caa07d83193d9423ca101036323567112e22958a09cc",
+    "bytes": 6302,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "fecb391f91b62dc445e8caa07d83193d9423ca101036323567112e22958a09cc"
+  },
+  {
+    "path": "launch_snapshot/script/run-glm53-eval-aligned.sh",
+    "sha256": "0e670a8c2b11235066da78d648274758afead55369c8b50aadac90ca90b2b37a",
+    "bytes": 6215,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "0e670a8c2b11235066da78d648274758afead55369c8b50aadac90ca90b2b37a"
+  },
+  {
+    "path": "launch_snapshot/script/run-long150-fp32fixed.sh",
+    "sha256": "2100c2e27ab9c976c1cf10fb1ffcc863dfdb4ddefb272a508af2c198a019da01",
+    "bytes": 476,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "2100c2e27ab9c976c1cf10fb1ffcc863dfdb4ddefb272a508af2c198a019da01"
+  },
+  {
+    "path": "launch_snapshot/script/run-long150-sharedtp1-fastio.sh",
+    "sha256": "3ce4ae7ce2c11634b508e05695fab99eac1976add09676c19b7c7e245ceb1629",
+    "bytes": 443,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "3ce4ae7ce2c11634b508e05695fab99eac1976add09676c19b7c7e245ceb1629"
+  },
+  {
+    "path": "launch_snapshot/script/run-long150-sharedtp1-fixedckpt.sh",
+    "sha256": "9cba0a9ffd97c4e175bb811f92c9413fab9a548b90d6956fb414311bc3b5d39f",
+    "bytes": 486,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "9cba0a9ffd97c4e175bb811f92c9413fab9a548b90d6956fb414311bc3b5d39f"
+  },
+  {
+    "path": "launch_snapshot/script/run-long150-sharedtp1-memeff.sh",
+    "sha256": "d86b50a382e091722ca05d75bc9d9ccae9a36b5f1f86a851ad13e6e277acc7ab",
+    "bytes": 483,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "d86b50a382e091722ca05d75bc9d9ccae9a36b5f1f86a851ad13e6e277acc7ab"
+  },
+  {
+    "path": "launch_snapshot/script/run-long150-sharedtp1.sh",
+    "sha256": "5509595103699c8713387dac3295ac0a6714e5a5e375599a1a9ebc0b10c1e16b",
+    "bytes": 476,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "5509595103699c8713387dac3295ac0a6714e5a5e375599a1a9ebc0b10c1e16b"
+  },
+  {
+    "path": "launch_snapshot/script/run-long150.sh",
+    "sha256": "feabd2ebf4b797d67a0e97235b74fb4b0e8ce42ef7d89306eb9368e87f25988e",
+    "bytes": 421,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "feabd2ebf4b797d67a0e97235b74fb4b0e8ce42ef7d89306eb9368e87f25988e"
+  },
+  {
+    "path": "reports/GLM5.3-flash报告1130.md",
+    "sha256": "2bf042aef955f505e53d52667377887903dc0b8264d45d1dc8fbb5458e195b4c",
+    "bytes": 85799,
+    "kind": "报告",
+    "source_sha256": "2bf042aef955f505e53d52667377887903dc0b8264d45d1dc8fbb5458e195b4c"
+  },
+  {
+    "path": "step-summary.json",
+    "sha256": "70f257e6cdbffa12eb47ca076303420a93f06cd1e124a659481445cdae1bc981",
+    "bytes": 2813,
+    "kind": "结构化记录",
+    "source_sha256": "70f257e6cdbffa12eb47ca076303420a93f06cd1e124a659481445cdae1bc981"
+  },
+  {
+    "path": "verification/checkpoint2-structural-verification.json",
+    "sha256": "2e7a20c70134c2b6013f6a4f4bfb9386026b586e61e078d021c716ce7924d62c",
+    "bytes": 4068,
+    "kind": "结构化记录",
+    "source_sha256": "2e7a20c70134c2b6013f6a4f4bfb9386026b586e61e078d021c716ce7924d62c"
+  },
+  {
+    "path": "verification/strict-token-comparison-step0.json",
+    "sha256": "bdfe3a5f94449e3e0edfdb766d941ea6f81106e6182b377f14344080fd134c01",
+    "bytes": 389,
+    "kind": "结构化记录",
+    "source_sha256": "bdfe3a5f94449e3e0edfdb766d941ea6f81106e6182b377f14344080fd134c01"
+  },
+  {
+    "path": "verification/strict-token-comparison-step1.json",
+    "sha256": "04b69ddbf427ad4921d1b1f29de954954556f16bbe5030e0316f99d90ee76e38",
+    "bytes": 342,
+    "kind": "结构化记录",
+    "source_sha256": "04b69ddbf427ad4921d1b1f29de954954556f16bbe5030e0316f99d90ee76e38"
+  },
+  {
+    "path": "verification/strict-token-comparison.json",
+    "sha256": "3817ea353a5aed450e14176ffbaf1bc5def4e395f3f6ce02101e93b3549d3bf9",
+    "bytes": 898,
+    "kind": "结构化记录",
+    "source_sha256": "3817ea353a5aed450e14176ffbaf1bc5def4e395f3f6ce02101e93b3549d3bf9"
+  },
+  {
+    "path": "八机全层验收与性能报告_1126.md",
+    "sha256": "8a92caee685d95e749accbdecf2e9ae7fb5aae21a0893a3ab72d6a4c9a49fb47",
+    "bytes": 72840,
+    "kind": "报告",
+    "source_sha256": "8a92caee685d95e749accbdecf2e9ae7fb5aae21a0893a3ab72d6a4c9a49fb47"
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "arm": "aligned",
+  "variant": "c2",
+  "minimum_steps": 300,
+  "mode": "until user stop",
+  "global_batch": 64,
+  "target_node": "**.8.21.**",
+  "ray_node_ip": "197.13.37.1",
+  "original_script_sha256": "bc298df6458c96020b42ae6f71c4769283e83cee2de3a9c78c70c96c1aafe066",
+  "numeric_source_reference": "04-aligned-three-steps",
+  "diagnostics": "Actual requires-grad policy FP32 audit, all samples; layer and profiler dumps disabled"
+}

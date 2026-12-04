@@ -1,0 +1,19 @@
+{
+  "steps": {
+    "0": {
+      "samples": 128,
+      "logpdiff": 0.0,
+      "max_abs": 0,
+      "valid_tokens": {
+        "prefill_first_generated": 128,
+        "decode_1_511": 64010,
+        "decode_512_plus": 90504
+      },
+      "bit_mismatches": {},
+      "first_differences": []
+    }
+  },
+  "completed": true,
+  "strict_zero": true,
+  "fault_injection_sensitivity_checked": true
+}

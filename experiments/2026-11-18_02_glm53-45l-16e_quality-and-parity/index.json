@@ -1,0 +1,173 @@
+[
+  {
+    "path": "GLM5.3-flash报告1118.md",
+    "sha256": "11a188b32c60e62c5b7e2b9947923074061994b9cb6ae8841889f1a6bf53b014",
+    "bytes": 39245,
+    "kind": "报告",
+    "source_sha256": "79214e5c6763518bf83329dde7007437e255d64e935da69ad9a867fde41d7374",
+    "redactions": {
+      "node_address": 1
+    }
+  },
+  {
+    "path": "evaluation/02-quality-aligned-single-round/code-snapshot/lh_scripts/run_glm53_single_node_geo3k.sh",
+    "sha256": "bc298df6458c96020b42ae6f71c4769283e83cee2de3a9c78c70c96c1aafe066",
+    "bytes": 6705,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "bc298df6458c96020b42ae6f71c4769283e83cee2de3a9c78c70c96c1aafe066"
+  },
+  {
+    "path": "evaluation/02-quality-aligned-single-round/evaluation-protocol.json",
+    "sha256": "bbe1fd9699ec5f12c7a39df589365147de95e056fb3905cf77eff1ccb4a83fde",
+    "bytes": 955,
+    "kind": "结构化记录",
+    "source_sha256": "bbe1fd9699ec5f12c7a39df589365147de95e056fb3905cf77eff1ccb4a83fde"
+  },
+  {
+    "path": "evaluation/02-quality-aligned-single-round/jobs/20261118_094610_rack09os3_CRE0iJ/command.sh",
+    "sha256": "3dbc7c4ed98d58f10162799561aedcaa0270353856b263cd4f25c31bf649abac",
+    "bytes": 4063,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "3dbc7c4ed98d58f10162799561aedcaa0270353856b263cd4f25c31bf649abac"
+  },
+  {
+    "path": "evaluation/02-quality-aligned-single-round/jobs/20261118_094610_rack09os3_CRE0iJ/ray-driver.log",
+    "sha256": "0e941d798408ca0d34ed1617f28fdf5bb66ce35f038bc9be1883475e8ea87c61",
+    "bytes": 23522027,
+    "kind": "原始日志",
+    "source_sha256": "0e941d798408ca0d34ed1617f28fdf5bb66ce35f038bc9be1883475e8ea87c61"
+  },
+  {
+    "path": "evaluation/02-quality-aligned-single-round/quality-comparison.json",
+    "sha256": "f3e536251c17b3aa82954e533e7aa1acf1767689ca0e896c1778abe03819a188",
+    "bytes": 29430,
+    "kind": "结构化记录",
+    "source_sha256": "f3e536251c17b3aa82954e533e7aa1acf1767689ca0e896c1778abe03819a188"
+  },
+  {
+    "path": "evaluation/02-quality-aligned-single-round/quality-input-gate.json",
+    "sha256": "a80a603bacb9079d310d15842a85f93842b735f973b4681c33b9cbaafe9d012d",
+    "bytes": 690,
+    "kind": "结构化记录",
+    "source_sha256": "a80a603bacb9079d310d15842a85f93842b735f973b4681c33b9cbaafe9d012d"
+  },
+  {
+    "path": "evaluation/02-quality-aligned-single-round/quality-receipts.jsonl",
+    "sha256": "86440a73935fa755eea187a361326f2d58618c315bc3ab17b9ac0df8023e159a",
+    "bytes": 5193531,
+    "kind": "逐条输出或评分回执",
+    "source_sha256": "86440a73935fa755eea187a361326f2d58618c315bc3ab17b9ac0df8023e159a"
+  },
+  {
+    "path": "evaluation/02-quality-aligned-single-round/quality-summary.json",
+    "sha256": "b7880da21d2501af0fd2aadc74e9b75e0a57c01433ce47a96d4e9f7758d82fec",
+    "bytes": 219,
+    "kind": "结构化记录",
+    "source_sha256": "b7880da21d2501af0fd2aadc74e9b75e0a57c01433ce47a96d4e9f7758d82fec"
+  },
+  {
+    "path": "evaluation/02-quality-aligned-three-rounds/code-snapshot/lh_scripts/run_glm53_single_node_geo3k.sh",
+    "sha256": "bc298df6458c96020b42ae6f71c4769283e83cee2de3a9c78c70c96c1aafe066",
+    "bytes": 6705,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "bc298df6458c96020b42ae6f71c4769283e83cee2de3a9c78c70c96c1aafe066"
+  },
+  {
+    "path": "evaluation/02-quality-aligned-three-rounds/jobs/20261118_093805_rack09os3_66ntYJ/command.sh",
+    "sha256": "3dbc7c4ed98d58f10162799561aedcaa0270353856b263cd4f25c31bf649abac",
+    "bytes": 4063,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "3dbc7c4ed98d58f10162799561aedcaa0270353856b263cd4f25c31bf649abac"
+  },
+  {
+    "path": "evaluation/02-quality-aligned-three-rounds/jobs/20261118_093805_rack09os3_66ntYJ/ray-driver.log",
+    "sha256": "5fa0ab7fa16cff167ddac95f6cd91cde2ca2845a320e9fc18c3ce3951c410778",
+    "bytes": 344752,
+    "kind": "原始日志",
+    "source_sha256": "5fa0ab7fa16cff167ddac95f6cd91cde2ca2845a320e9fc18c3ce3951c410778"
+  },
+  {
+    "path": "evaluation/02-quality-aligned-three-rounds/quality-input-gate.json",
+    "sha256": "3aad27198f76e24e745e301cf0b555b97260ca6dfc64bcbb244b62c6b4c635ad",
+    "bytes": 331,
+    "kind": "结构化记录",
+    "source_sha256": "3aad27198f76e24e745e301cf0b555b97260ca6dfc64bcbb244b62c6b4c635ad"
+  },
+  {
+    "path": "evaluation/02-quality-native-three-rounds/code-snapshot/lh_scripts/run_glm53_single_node_geo3k.sh",
+    "sha256": "bc298df6458c96020b42ae6f71c4769283e83cee2de3a9c78c70c96c1aafe066",
+    "bytes": 6705,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "bc298df6458c96020b42ae6f71c4769283e83cee2de3a9c78c70c96c1aafe066"
+  },
+  {
+    "path": "evaluation/02-quality-native-three-rounds/evaluation-protocol.json",
+    "sha256": "c2b7dce4adad8e0103bf0be24b427b4e17fbe59e1253113db2305bf65d6b9dbe",
+    "bytes": 955,
+    "kind": "结构化记录",
+    "source_sha256": "c2b7dce4adad8e0103bf0be24b427b4e17fbe59e1253113db2305bf65d6b9dbe"
+  },
+  {
+    "path": "evaluation/02-quality-native-three-rounds/jobs/20261118_085042_rack09os3_WN2wTY/command.sh",
+    "sha256": "3dbc7c4ed98d58f10162799561aedcaa0270353856b263cd4f25c31bf649abac",
+    "bytes": 4063,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "3dbc7c4ed98d58f10162799561aedcaa0270353856b263cd4f25c31bf649abac"
+  },
+  {
+    "path": "evaluation/02-quality-native-three-rounds/jobs/20261118_085042_rack09os3_WN2wTY/ray-driver.log",
+    "sha256": "b1f53c1b520ba1d47bb9dbc9934e9ae960765685672932630993215a1057d4a4",
+    "bytes": 3684957,
+    "kind": "原始日志",
+    "source_sha256": "b1f53c1b520ba1d47bb9dbc9934e9ae960765685672932630993215a1057d4a4"
+  },
+  {
+    "path": "evaluation/02-quality-native-three-rounds/quality-input-gate.json",
+    "sha256": "af197ee5cf125ea0d5fca3d107024f218fade1d32c22b9891dea0ff2658648e5",
+    "bytes": 723,
+    "kind": "结构化记录",
+    "source_sha256": "af197ee5cf125ea0d5fca3d107024f218fade1d32c22b9891dea0ff2658648e5"
+  },
+  {
+    "path": "evaluation/02-quality-native-three-rounds/quality-receipts.jsonl",
+    "sha256": "bb5f30029227aaf323a6241d4be2cd7933018aca63fb7662d73ce55e2075b5cc",
+    "bytes": 15195253,
+    "kind": "逐条输出或评分回执",
+    "source_sha256": "bb5f30029227aaf323a6241d4be2cd7933018aca63fb7662d73ce55e2075b5cc"
+  },
+  {
+    "path": "evaluation/02-quality-native-three-rounds/quality-summary.json",
+    "sha256": "e6a6a6f4211bb74bc51534d9008e8e796c93ed8bd34471b5018ce2331f6f41c8",
+    "bytes": 404,
+    "kind": "结构化记录",
+    "source_sha256": "e6a6a6f4211bb74bc51534d9008e8e796c93ed8bd34471b5018ce2331f6f41c8"
+  },
+  {
+    "path": "kda-parity/jobs/20261118_102951_rack09os3_iwyWgN/command.sh",
+    "sha256": "8b556bf59b21d565413190cf5b226a407fba647a484e314f45dde9735bcebbe8",
+    "bytes": 3625,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "8b556bf59b21d565413190cf5b226a407fba647a484e314f45dde9735bcebbe8"
+  },
+  {
+    "path": "kda-parity/jobs/20261118_102951_rack09os3_iwyWgN/ray-driver.log",
+    "sha256": "3d221793442a4bb27482c4f2e70820b9f02976bf69a6cac42301f526efe43d80",
+    "bytes": 5759928,
+    "kind": "原始日志",
+    "source_sha256": "3d221793442a4bb27482c4f2e70820b9f02976bf69a6cac42301f526efe43d80"
+  },
+  {
+    "path": "strict-parity/jobs/20261118_074913_rack09os3_pogVIK/command.sh",
+    "sha256": "8b556bf59b21d565413190cf5b226a407fba647a484e314f45dde9735bcebbe8",
+    "bytes": 3625,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "8b556bf59b21d565413190cf5b226a407fba647a484e314f45dde9735bcebbe8"
+  },
+  {
+    "path": "strict-parity/jobs/20261118_074913_rack09os3_pogVIK/ray-driver.log",
+    "sha256": "d14ac778357adacb59c6c28752bcf836602924f1166f015a58ee365d4e6cbc89",
+    "bytes": 5987504,
+    "kind": "原始日志",
+    "source_sha256": "d14ac778357adacb59c6c28752bcf836602924f1166f015a58ee365d4e6cbc89"
+  }
+]

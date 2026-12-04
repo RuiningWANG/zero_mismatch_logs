@@ -1,0 +1,9 @@
+{
+  "host": "rack09os3",
+  "time": "2026-11-24T18:18:55+08:00",
+  "npu_smi_exit_code": 0,
+  "npu_process_rows": [],
+  "npu_process_count": 0,
+  "launcher_exists": false,
+  "head_exit_code": 0
+}

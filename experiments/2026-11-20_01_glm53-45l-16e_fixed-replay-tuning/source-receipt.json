@@ -1,0 +1,33 @@
+{
+  "baseline": "/mnt/share/w00876333/glm5.3/20261117_full_layer_16_export/strict-rerun-20261117/recipe-exact/06-aligned-100-steps/code-snapshot",
+  "production_sha256": {
+    "overlay/ascend_bi_ops.py": "6885fe59e61545699cd1c288ec2de1bd88a64efa43bb705ada9c7ead5b18d9c9",
+    "overlay/geo3k_prefill_replay.py": "5aa30d93e1cd41bdde415049ca8b5e62f8a1308de2a9107d2ab82a9c2f6a111c",
+    "overlay/kda_graph_conv.py": "0459f75ea04e1f44804c6657904fa5052a6d18991d5341ea6147ebd83454370e",
+    "overlay/kda_grouped.py": "e1f8cf039b0304eb3d14d583b65c628ba380ef6c3dbd0ce611d415d3c279f3e0",
+    "overlay/parity_layer_trace.py": "38385899ffed8884e047c6d75c4030630ec7d8a3f5c7d69751d64fe8ddb0566c",
+    "overlay/parity_layer_trace_before_graph_decode.py": "e1bd8ccab4192b96fa6e214bb55271111979603ff1fc1dfe392123536590612d",
+    "overlay/parity_measure.py": "a6bb0b0e1b91fdbc678366033b4025116ea177bdf4ea9eaedc96794f7a1a3cdc",
+    "overlay/sglang_kda_per_sequence.py": "f6aef24a3e5b07488755f0c7e1803087d0a9fcb7e5c62254c3a7ae4a3a6c83d0",
+    "overlay/shared_training_kda.py": "05b38dc90fb911e84aab43d5caafb5c01a989e0a44bada3c8f337c578317acfd",
+    "overlay/shared_training_kda_inputs.py": "3609d0e40078a9d8f58adc77afec09227836da67be74b3991d6841bad4785a1a",
+    "overlay/shared_training_moe.py": "265a0e6781b528b9e447f7f682b5739db12a5ab008212d64c4e0f349979c5adb",
+    "overlay/shared_training_scoring.py": "66ee4d3d43a4b29df1de73efddcdc864b5c3dd344ca5902cd9658102ca248136",
+    "overlay/sitecustomize.py": "6f1589fc2e51e61771761b2426977adfcaa8232adafd287980dd7c6f72b3ab4e",
+    "overlay/sitecustomize_before_paged_sparse.py": "03a64129a859384dd6c7f54b1ed19b4b820e76ea9dd88fbb2778eeaf19629aa1",
+    "preflight/numerical/strict_recipe_hooks.py": "a46d2d3f7bd4fed3ba8d6e6e39ee79279f0110837cd8404fd7fc74a3614c632b",
+    "preflight/numerical/strict_kda_row_projection.py": "6432007bafbf4f28b605ee05c4d067f0a6750f54453e3d5c8db726800583ffe2",
+    "preflight/numerical/strict_dense_row_projection.py": "e2719d4ea23d2cd01c643d81525768377cc1c9eed6adb84eaae1eaecccdfe15c",
+    "preflight/numerical/strict_moe_projection.py": "6b9f2bd1535cbf0ba362710793b45b3ca75eb139390fe378aa8ef3c9381adc24",
+    "preflight/numerical/strict_training_indexer.py": "5e1192e2ed21ac1420d2c2d75b6c2d964bca6ab9f976a482030b363ffca6bc07",
+    "preflight/numerical/strict_sparse_attention.py": "33a2722b8625d4a8150f27da102967acaeb0db2136ef1f1620107e75e42b36fc",
+    "preflight/numerical/strict_kpool_decode.py": "58714214377359da890f09c2107d37ad8816302a8680c72a2ec7b2ff261d2566",
+    "preflight/numerical/strict_kpool_cache.py": "a411e6616d37a8f3dd1a162e44cf7cdd455799973bb344d0fae7dfd20a0d9d0e",
+    "preflight/numerical/strict_final_mean.py": "a74845d2cb308c5d75f926b9801c8b832df579aec793b1c2825cf1caa1263d8e",
+    "preflight/numerical/strict_decode_indexer_weights.py": "96cb051a2041fdbf663dd2a6df18df91e0d13b59ed361bb3cafcc0e805ad1b89",
+    "preflight/numerical/kda_radix_snapshot.py": "e60254527806fb0f4ea00bc9795c3cc8ca50dd4dd818f7dcf26787e4ce48c6f7",
+    "preflight/numerical/strict_loss_audit.py": "6aec9eba0be714984cb0650d6e06473f8591949e83f4a102e1bbea00bd18a692"
+  },
+  "native_deterministic_mode": "observe default, forbid level 3",
+  "aligned_deterministic_mode": "set and assert level 3"
+}

@@ -1,0 +1,3 @@
+{"rollout": 0, "rank": 7, "microbatches": 57, "samples": 69, "valid_tokens": 117217, "mismatch_tokens": 0, "absolute_sum": 0.0, "max_abs_diff": 0.0}
+{"rollout": 1, "rank": 7, "microbatches": 58, "samples": 66, "valid_tokens": 121237, "mismatch_tokens": 0, "absolute_sum": 0.0, "max_abs_diff": 0.0}
+{"rollout": 2, "rank": 7, "microbatches": 59, "samples": 64, "valid_tokens": 121140, "mismatch_tokens": 0, "absolute_sum": 0.0, "max_abs_diff": 0.0}

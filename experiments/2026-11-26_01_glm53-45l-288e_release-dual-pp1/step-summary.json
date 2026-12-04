@@ -1,0 +1,65 @@
+{
+  "run": "20261126_vision_rope_e2e3_01",
+  "completed_train_steps": [
+    0,
+    1,
+    2
+  ],
+  "step_metrics": {
+    "0": {
+      "train/loss": 0.002134968526661396,
+      "train/grad_norm": 0.08108752220869064,
+      "train/train_rollout_logprob_abs_diff": 0.0,
+      "train/ppo_kl": 0.0,
+      "train/step": 0,
+      "train/global_batch_size": 32,
+      "rollout/raw_reward": 0.75,
+      "rollout/rewards": 0.0,
+      "rollout/response_lengths": 1172.84375,
+      "rollout/response_len/min": 401,
+      "rollout/response_len/max": 2048,
+      "rollout/truncated": 0.1875,
+      "perf/step_time": 272.6919331550598,
+      "perf/actor_train_time": 111.35740733146667,
+      "perf/update_weights_time": 17.64923644065857
+    },
+    "1": {
+      "train/loss": -0.0014023398980498314,
+      "train/grad_norm": 0.019660072401165962,
+      "train/train_rollout_logprob_abs_diff": 0.0,
+      "train/ppo_kl": 0.0,
+      "train/step": 1,
+      "train/global_batch_size": 32,
+      "rollout/raw_reward": 0.71875,
+      "rollout/rewards": 0.0,
+      "rollout/response_lengths": 1180.3125,
+      "rollout/response_len/min": 255,
+      "rollout/response_len/max": 2048,
+      "rollout/truncated": 0.21875,
+      "perf/step_time": 213.21009635925293,
+      "perf/actor_train_time": 18.831741094589233,
+      "perf/update_weights_time": 36.191877365112305
+    },
+    "2": {
+      "train/loss": 0.0,
+      "train/grad_norm": 0.0,
+      "train/train_rollout_logprob_abs_diff": 0.0,
+      "train/ppo_kl": 0.0,
+      "train/step": 2,
+      "train/global_batch_size": 32,
+      "rollout/raw_reward": 0.6875,
+      "rollout/rewards": 0.0,
+      "rollout/response_lengths": 1207.84375,
+      "rollout/response_len/min": 392,
+      "rollout/response_len/max": 2048,
+      "rollout/truncated": 0.25,
+      "perf/step_time": 169.31350898742676,
+      "perf/actor_train_time": 25.495930433273315,
+      "perf/update_weights_time": 30.94498562812805
+    }
+  },
+  "launcher_exit_code": 0,
+  "response_max_token_budget": 2048,
+  "regular_weight_sync_200": 244,
+  "after_update_weights_reports_for_rank0": 4
+}

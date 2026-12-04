@@ -1,0 +1,22 @@
+{
+  "matched_samples": 55,
+  "matched_response_tokens": 49278,
+  "wide": {
+    "samples": 55,
+    "valid_tokens": 49278,
+    "differences": 13634,
+    "max_abs": 2.823059558868408,
+    "whole_exact": 32,
+    "sample_mean_logpdiff": 0.004013665400335095,
+    "token_mean_logpdiff": 0.004859859992489864
+  },
+  "ordered": {
+    "samples": 55,
+    "valid_tokens": 49278,
+    "differences": 0,
+    "max_abs": 0.0,
+    "whole_exact": 55,
+    "sample_mean_logpdiff": 0.0,
+    "token_mean_logpdiff": 0.0
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "file": "/mnt/share/w00876333/glm5.3/20261124_dual_node_ep16/all_logs/20261124_dual_full288_serve_ordered19/frozen-dual-training.pt",
+  "sha256": "2baf4ef0e3a5c2a7a85e1e6805902bbf08104782e6a61fdfd3c43e74e6480669",
+  "serving_manifest": "/mnt/share/w00876333/glm5.3/20261124_dual_node_ep16/all_logs/20261124_dual_full288_serve_ordered19/r3-fixed-length/manifest.json",
+  "source_archive_digest": "6c71e303f3c65b76fe0c9ea4fdd72970835ba8bf4175217970213c15683675d2",
+  "samples": 128,
+  "response_tokens": 155095,
+  "accuracy": {
+    "1": 38,
+    "0": 90
+  },
+  "all_sample_fields_reloaded_by_slime": true
+}

@@ -1,0 +1,115 @@
+{
+  "same_initial_checkpoint": true,
+  "same_workload_digest": "1cafd1ac4d370415b3ac2b7c714b9027b20e7f9af7806391d072672422e3fc32",
+  "c2_phase": "/mnt/share/w00876333/glm5.3/20261117_full_layer_16_export/20261120_rl_step_tuning/c2-fixed/c2-fixed-accuracy-retry1",
+  "tuned_phase": "/mnt/share/w00876333/glm5.3/20261117_full_layer_16_export/20261120_rl_step_tuning/candidate-scoped/scoped-fixed-accuracy",
+  "rows": [
+    {
+      "step": 0,
+      "samples": 64,
+      "valid_tokens": 11885,
+      "policy_fp32_bit_mismatches": 0,
+      "rollout_fp32_bit_mismatches": 0,
+      "training_metrics": {
+        "train/loss": {
+          "c2": -0.2874967157840729,
+          "tuned": -0.2874967157840729
+        },
+        "train/pg_loss": {
+          "c2": -0.2874967157840729,
+          "tuned": -0.2874967157840729
+        },
+        "train/entropy_loss": {
+          "c2": 1.3045289516448975,
+          "tuned": 1.3045289516448975
+        },
+        "train/grad_norm": {
+          "c2": 504714.8125,
+          "tuned": 504714.8125
+        },
+        "train/pg_clipfrac": {
+          "c2": 0.0,
+          "tuned": 0.0
+        },
+        "train/ppo_kl": {
+          "c2": 0.0,
+          "tuned": 0.0
+        },
+        "train/train_rollout_logprob_abs_diff": {
+          "c2": 0.0,
+          "tuned": 0.0
+        }
+      },
+      "changed_training_metrics": [],
+      "c2_reward_sum": 29.0,
+      "tuned_reward_sum": 29.0
+    },
+    {
+      "step": 1,
+      "samples": 64,
+      "valid_tokens": 11885,
+      "policy_fp32_bit_mismatches": 0,
+      "rollout_fp32_bit_mismatches": 0,
+      "training_metrics": {
+        "train/loss": {
+          "c2": -0.2798915505409241,
+          "tuned": -0.2798915505409241
+        },
+        "train/pg_loss": {
+          "c2": -0.2798915505409241,
+          "tuned": -0.2798915505409241
+        },
+        "train/entropy_loss": {
+          "c2": 1.3077837228775024,
+          "tuned": 1.3077837228775024
+        },
+        "train/grad_norm": {
+          "c2": 559081.5,
+          "tuned": 559081.5
+        },
+        "train/pg_clipfrac": {
+          "c2": 0.0,
+          "tuned": 0.0
+        },
+        "train/ppo_kl": {
+          "c2": 0.0,
+          "tuned": 0.0
+        },
+        "train/train_rollout_logprob_abs_diff": {
+          "c2": 0.0,
+          "tuned": 0.0
+        }
+      },
+      "changed_training_metrics": [],
+      "c2_reward_sum": 29.0,
+      "tuned_reward_sum": 29.0
+    }
+  ],
+  "timing_run_metric_pairs": [
+    {
+      "step": 0,
+      "loss_exact": true,
+      "grad_norm_exact": true,
+      "reward_exact": true
+    },
+    {
+      "step": 1,
+      "loss_exact": true,
+      "grad_norm_exact": true,
+      "reward_exact": true
+    },
+    {
+      "step": 2,
+      "loss_exact": true,
+      "grad_norm_exact": true,
+      "reward_exact": true
+    },
+    {
+      "step": 3,
+      "loss_exact": true,
+      "grad_norm_exact": true,
+      "reward_exact": true
+    }
+  ],
+  "cross_version_fp32_gate_pass": true
+}

@@ -1,0 +1,1482 @@
+{
+  "native_phase": "02-quality-native-three-rounds",
+  "aligned_phase": "02-quality-aligned-single-round",
+  "acceptance_rule": "One aligned round >= minimum native round minus one percentage point",
+  "native_protocol": {
+    "rounds": 3,
+    "seed": 522,
+    "checkpoint": "/mnt/weight/GLM-5.3-moe16_geo3k/glm53_geo3k_sft/iter_0000400_bf16",
+    "checkpoint_digest": "442951ace8e15e573b4dca5d6e905b9d983eb7b145a4c4a67af320f1ad184a69",
+    "source": "/mnt/share/r30009656/dataset/glm53_rl/train.jsonl",
+    "source_sha256": "7fbf4a7222ffb48887607a2f2db5af8482609be8387e8b548142d999afcd5917",
+    "source_rows": 173,
+    "samples_per_prompt": 8,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "max_prompt_len": 1024,
+    "max_response_len": 2048,
+    "max_context_len": 4096,
+    "request_sampling_seed_override": null,
+    "prefix_cache_round_start": "flush, original cache remains enabled",
+    "datasets": [
+      {
+        "name": "geo3k",
+        "path": "/mnt/share/r30009656/dataset/glm53_rl/train.jsonl",
+        "input_key": "prompt",
+        "label_key": "label",
+        "temperature": 1.0,
+        "top_p": 1.0,
+        "top_k": -1,
+        "max_response_len": 2048,
+        "n_samples_per_eval_prompt": 8
+      }
+    ]
+  },
+  "aligned_protocol": {
+    "rounds": 1,
+    "seed": 522,
+    "checkpoint": "/mnt/weight/GLM-5.3-moe16_geo3k/glm53_geo3k_sft/iter_0000400_bf16",
+    "checkpoint_digest": "442951ace8e15e573b4dca5d6e905b9d983eb7b145a4c4a67af320f1ad184a69",
+    "source": "/mnt/share/r30009656/dataset/glm53_rl/train.jsonl",
+    "source_sha256": "7fbf4a7222ffb48887607a2f2db5af8482609be8387e8b548142d999afcd5917",
+    "source_rows": 173,
+    "samples_per_prompt": 8,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "max_prompt_len": 1024,
+    "max_response_len": 2048,
+    "max_context_len": 4096,
+    "request_sampling_seed_override": null,
+    "prefix_cache_round_start": "flush, original cache remains enabled",
+    "datasets": [
+      {
+        "name": "geo3k",
+        "path": "/mnt/share/r30009656/dataset/glm53_rl/train.jsonl",
+        "input_key": "prompt",
+        "label_key": "label",
+        "temperature": 1.0,
+        "top_p": 1.0,
+        "top_k": -1,
+        "max_response_len": 2048,
+        "n_samples_per_eval_prompt": 8
+      }
+    ]
+  },
+  "native_rounds": {
+    "0": {
+      "responses": 1384,
+      "mean_reward": 0.38439306358381503
+    },
+    "1": {
+      "responses": 1384,
+      "mean_reward": 0.4082369942196532
+    },
+    "2": {
+      "responses": 1384,
+      "mean_reward": 0.40390173410404623
+    }
+  },
+  "selected_native_round": 0,
+  "native_total_responses": 4152,
+  "responses_per_compared_round": 1384,
+  "questions": 173,
+  "native_mean_reward": 0.38439306358381503,
+  "aligned_mean_reward": 0.4197976878612717,
+  "delta_percentage_points": 3.540462427745666,
+  "minimum_acceptable_aligned_score": 0.374393063583815,
+  "maximum_allowed_drop_percentage_points": 1.0,
+  "question_bootstrap_95ci_pp": [
+    0.28901734104046245,
+    6.791907514450867
+  ],
+  "bootstrap_scope": "Descriptive conditional on selected native round",
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 522,
+  "per_question": [
+    {
+      "dataset": "geo3k",
+      "question": 0,
+      "responses": 8,
+      "native": 0.5,
+      "aligned": 0.5,
+      "delta_pp": 0.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 1,
+      "responses": 8,
+      "native": 0.5,
+      "aligned": 0.625,
+      "delta_pp": 12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 2,
+      "responses": 8,
+      "native": 0.125,
+      "aligned": 0.25,
+      "delta_pp": 12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 3,
+      "responses": 8,
+      "native": 0.25,
+      "aligned": 0.5,
+      "delta_pp": 25.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 4,
+      "responses": 8,
+      "native": 0.25,
+      "aligned": 0.25,
+      "delta_pp": 0.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 5,
+      "responses": 8,
+      "native": 0.5,
+      "aligned": 0.5,
+      "delta_pp": 0.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 6,
+      "responses": 8,
+      "native": 0.0,
+      "aligned": 0.0,
+      "delta_pp": 0.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 7,
+      "responses": 8,
+      "native": 0.75,
+      "aligned": 0.875,
+      "delta_pp": 12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 8,
+      "responses": 8,
+      "native": 0.75,
+      "aligned": 0.5,
+      "delta_pp": -25.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 9,
+      "responses": 8,
+      "native": 0.25,
+      "aligned": 0.375,
+      "delta_pp": 12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 10,
+      "responses": 8,
+      "native": 0.125,
+      "aligned": 0.25,
+      "delta_pp": 12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 11,
+      "responses": 8,
+      "native": 0.75,
+      "aligned": 0.75,
+      "delta_pp": 0.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 12,
+      "responses": 8,
+      "native": 0.25,
+      "aligned": 0.5,
+      "delta_pp": 25.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 13,
+      "responses": 8,
+      "native": 0.25,
+      "aligned": 0.625,
+      "delta_pp": 37.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 14,
+      "responses": 8,
+      "native": 0.375,
+      "aligned": 0.25,
+      "delta_pp": -12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 15,
+      "responses": 8,
+      "native": 0.5,
+      "aligned": 0.5,
+      "delta_pp": 0.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 16,
+      "responses": 8,
+      "native": 0.875,
+      "aligned": 1.0,
+      "delta_pp": 12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 17,
+      "responses": 8,
+      "native": 0.125,
+      "aligned": 0.125,
+      "delta_pp": 0.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 18,
+      "responses": 8,
+      "native": 0.125,
+      "aligned": 0.375,
+      "delta_pp": 25.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 19,
+      "responses": 8,
+      "native": 0.125,
+      "aligned": 0.75,
+      "delta_pp": 62.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 20,
+      "responses": 8,
+      "native": 0.625,
+      "aligned": 0.25,
+      "delta_pp": -37.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 21,
+      "responses": 8,
+      "native": 0.5,
+      "aligned": 0.375,
+      "delta_pp": -12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 22,
+      "responses": 8,
+      "native": 0.125,
+      "aligned": 0.0,
+      "delta_pp": -12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 23,
+      "responses": 8,
+      "native": 0.625,
+      "aligned": 0.75,
+      "delta_pp": 12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 24,
+      "responses": 8,
+      "native": 0.875,
+      "aligned": 0.75,
+      "delta_pp": -12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 25,
+      "responses": 8,
+      "native": 0.25,
+      "aligned": 0.0,
+      "delta_pp": -25.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 26,
+      "responses": 8,
+      "native": 0.875,
+      "aligned": 0.75,
+      "delta_pp": -12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 27,
+      "responses": 8,
+      "native": 0.0,
+      "aligned": 0.625,
+      "delta_pp": 62.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 28,
+      "responses": 8,
+      "native": 0.375,
+      "aligned": 0.5,
+      "delta_pp": 12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 29,
+      "responses": 8,
+      "native": 0.0,
+      "aligned": 0.0,
+      "delta_pp": 0.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 30,
+      "responses": 8,
+      "native": 0.75,
+      "aligned": 0.5,
+      "delta_pp": -25.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 31,
+      "responses": 8,
+      "native": 0.25,
+      "aligned": 0.25,
+      "delta_pp": 0.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 32,
+      "responses": 8,
+      "native": 0.125,
+      "aligned": 0.125,
+      "delta_pp": 0.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 33,
+      "responses": 8,
+      "native": 0.5,
+      "aligned": 0.375,
+      "delta_pp": -12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 34,
+      "responses": 8,
+      "native": 0.875,
+      "aligned": 1.0,
+      "delta_pp": 12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 35,
+      "responses": 8,
+      "native": 0.125,
+      "aligned": 0.25,
+      "delta_pp": 12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 36,
+      "responses": 8,
+      "native": 0.125,
+      "aligned": 0.125,
+      "delta_pp": 0.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 37,
+      "responses": 8,
+      "native": 0.125,
+      "aligned": 0.625,
+      "delta_pp": 50.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 38,
+      "responses": 8,
+      "native": 0.25,
+      "aligned": 0.375,
+      "delta_pp": 12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 39,
+      "responses": 8,
+      "native": 0.5,
+      "aligned": 0.25,
+      "delta_pp": -25.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 40,
+      "responses": 8,
+      "native": 0.125,
+      "aligned": 0.375,
+      "delta_pp": 25.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 41,
+      "responses": 8,
+      "native": 0.625,
+      "aligned": 0.5,
+      "delta_pp": -12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 42,
+      "responses": 8,
+      "native": 0.375,
+      "aligned": 0.375,
+      "delta_pp": 0.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 43,
+      "responses": 8,
+      "native": 0.25,
+      "aligned": 0.625,
+      "delta_pp": 37.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 44,
+      "responses": 8,
+      "native": 0.0,
+      "aligned": 0.0,
+      "delta_pp": 0.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 45,
+      "responses": 8,
+      "native": 0.25,
+      "aligned": 0.25,
+      "delta_pp": 0.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 46,
+      "responses": 8,
+      "native": 0.375,
+      "aligned": 0.5,
+      "delta_pp": 12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 47,
+      "responses": 8,
+      "native": 0.375,
+      "aligned": 0.75,
+      "delta_pp": 37.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 48,
+      "responses": 8,
+      "native": 0.0,
+      "aligned": 0.375,
+      "delta_pp": 37.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 49,
+      "responses": 8,
+      "native": 0.375,
+      "aligned": 0.375,
+      "delta_pp": 0.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 50,
+      "responses": 8,
+      "native": 0.5,
+      "aligned": 0.875,
+      "delta_pp": 37.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 51,
+      "responses": 8,
+      "native": 0.5,
+      "aligned": 0.5,
+      "delta_pp": 0.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 52,
+      "responses": 8,
+      "native": 0.25,
+      "aligned": 0.375,
+      "delta_pp": 12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 53,
+      "responses": 8,
+      "native": 0.5,
+      "aligned": 0.5,
+      "delta_pp": 0.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 54,
+      "responses": 8,
+      "native": 0.625,
+      "aligned": 0.5,
+      "delta_pp": -12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 55,
+      "responses": 8,
+      "native": 0.0,
+      "aligned": 0.125,
+      "delta_pp": 12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 56,
+      "responses": 8,
+      "native": 0.5,
+      "aligned": 0.625,
+      "delta_pp": 12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 57,
+      "responses": 8,
+      "native": 0.375,
+      "aligned": 0.625,
+      "delta_pp": 25.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 58,
+      "responses": 8,
+      "native": 0.375,
+      "aligned": 0.125,
+      "delta_pp": -25.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 59,
+      "responses": 8,
+      "native": 0.125,
+      "aligned": 0.125,
+      "delta_pp": 0.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 60,
+      "responses": 8,
+      "native": 0.75,
+      "aligned": 0.625,
+      "delta_pp": -12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 61,
+      "responses": 8,
+      "native": 0.5,
+      "aligned": 0.375,
+      "delta_pp": -12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 62,
+      "responses": 8,
+      "native": 0.0,
+      "aligned": 0.125,
+      "delta_pp": 12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 63,
+      "responses": 8,
+      "native": 0.125,
+      "aligned": 0.25,
+      "delta_pp": 12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 64,
+      "responses": 8,
+      "native": 0.375,
+      "aligned": 0.25,
+      "delta_pp": -12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 65,
+      "responses": 8,
+      "native": 0.25,
+      "aligned": 0.25,
+      "delta_pp": 0.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 66,
+      "responses": 8,
+      "native": 0.625,
+      "aligned": 0.5,
+      "delta_pp": -12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 67,
+      "responses": 8,
+      "native": 0.25,
+      "aligned": 0.375,
+      "delta_pp": 12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 68,
+      "responses": 8,
+      "native": 0.375,
+      "aligned": 0.75,
+      "delta_pp": 37.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 69,
+      "responses": 8,
+      "native": 0.5,
+      "aligned": 0.75,
+      "delta_pp": 25.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 70,
+      "responses": 8,
+      "native": 0.125,
+      "aligned": 0.125,
+      "delta_pp": 0.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 71,
+      "responses": 8,
+      "native": 0.625,
+      "aligned": 0.625,
+      "delta_pp": 0.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 72,
+      "responses": 8,
+      "native": 0.75,
+      "aligned": 0.75,
+      "delta_pp": 0.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 73,
+      "responses": 8,
+      "native": 0.125,
+      "aligned": 0.5,
+      "delta_pp": 37.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 74,
+      "responses": 8,
+      "native": 0.75,
+      "aligned": 1.0,
+      "delta_pp": 25.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 75,
+      "responses": 8,
+      "native": 0.375,
+      "aligned": 0.0,
+      "delta_pp": -37.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 76,
+      "responses": 8,
+      "native": 0.375,
+      "aligned": 0.5,
+      "delta_pp": 12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 77,
+      "responses": 8,
+      "native": 0.25,
+      "aligned": 0.375,
+      "delta_pp": 12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 78,
+      "responses": 8,
+      "native": 0.75,
+      "aligned": 0.625,
+      "delta_pp": -12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 79,
+      "responses": 8,
+      "native": 0.625,
+      "aligned": 0.375,
+      "delta_pp": -25.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 80,
+      "responses": 8,
+      "native": 0.125,
+      "aligned": 0.25,
+      "delta_pp": 12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 81,
+      "responses": 8,
+      "native": 0.0,
+      "aligned": 0.0,
+      "delta_pp": 0.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 82,
+      "responses": 8,
+      "native": 0.375,
+      "aligned": 0.5,
+      "delta_pp": 12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 83,
+      "responses": 8,
+      "native": 0.375,
+      "aligned": 0.75,
+      "delta_pp": 37.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 84,
+      "responses": 8,
+      "native": 0.125,
+      "aligned": 0.125,
+      "delta_pp": 0.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 85,
+      "responses": 8,
+      "native": 0.375,
+      "aligned": 0.5,
+      "delta_pp": 12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 86,
+      "responses": 8,
+      "native": 0.5,
+      "aligned": 0.375,
+      "delta_pp": -12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 87,
+      "responses": 8,
+      "native": 0.5,
+      "aligned": 0.5,
+      "delta_pp": 0.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 88,
+      "responses": 8,
+      "native": 0.375,
+      "aligned": 0.625,
+      "delta_pp": 25.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 89,
+      "responses": 8,
+      "native": 0.375,
+      "aligned": 0.125,
+      "delta_pp": -25.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 90,
+      "responses": 8,
+      "native": 0.25,
+      "aligned": 0.625,
+      "delta_pp": 37.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 91,
+      "responses": 8,
+      "native": 0.0,
+      "aligned": 0.0,
+      "delta_pp": 0.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 92,
+      "responses": 8,
+      "native": 0.375,
+      "aligned": 0.375,
+      "delta_pp": 0.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 93,
+      "responses": 8,
+      "native": 0.25,
+      "aligned": 0.25,
+      "delta_pp": 0.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 94,
+      "responses": 8,
+      "native": 0.5,
+      "aligned": 0.5,
+      "delta_pp": 0.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 95,
+      "responses": 8,
+      "native": 0.625,
+      "aligned": 0.625,
+      "delta_pp": 0.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 96,
+      "responses": 8,
+      "native": 0.875,
+      "aligned": 0.5,
+      "delta_pp": -37.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 97,
+      "responses": 8,
+      "native": 0.25,
+      "aligned": 0.25,
+      "delta_pp": 0.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 98,
+      "responses": 8,
+      "native": 0.0,
+      "aligned": 0.0,
+      "delta_pp": 0.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 99,
+      "responses": 8,
+      "native": 0.625,
+      "aligned": 0.75,
+      "delta_pp": 12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 100,
+      "responses": 8,
+      "native": 0.75,
+      "aligned": 0.625,
+      "delta_pp": -12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 101,
+      "responses": 8,
+      "native": 0.125,
+      "aligned": 0.125,
+      "delta_pp": 0.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 102,
+      "responses": 8,
+      "native": 0.5,
+      "aligned": 0.125,
+      "delta_pp": -37.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 103,
+      "responses": 8,
+      "native": 0.25,
+      "aligned": 0.625,
+      "delta_pp": 37.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 104,
+      "responses": 8,
+      "native": 0.125,
+      "aligned": 0.375,
+      "delta_pp": 25.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 105,
+      "responses": 8,
+      "native": 0.25,
+      "aligned": 0.5,
+      "delta_pp": 25.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 106,
+      "responses": 8,
+      "native": 0.5,
+      "aligned": 0.375,
+      "delta_pp": -12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 107,
+      "responses": 8,
+      "native": 0.5,
+      "aligned": 0.625,
+      "delta_pp": 12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 108,
+      "responses": 8,
+      "native": 0.5,
+      "aligned": 0.375,
+      "delta_pp": -12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 109,
+      "responses": 8,
+      "native": 0.375,
+      "aligned": 0.25,
+      "delta_pp": -12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 110,
+      "responses": 8,
+      "native": 0.5,
+      "aligned": 0.875,
+      "delta_pp": 37.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 111,
+      "responses": 8,
+      "native": 0.75,
+      "aligned": 0.5,
+      "delta_pp": -25.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 112,
+      "responses": 8,
+      "native": 0.5,
+      "aligned": 0.125,
+      "delta_pp": -37.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 113,
+      "responses": 8,
+      "native": 0.5,
+      "aligned": 0.25,
+      "delta_pp": -25.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 114,
+      "responses": 8,
+      "native": 0.375,
+      "aligned": 0.375,
+      "delta_pp": 0.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 115,
+      "responses": 8,
+      "native": 0.0,
+      "aligned": 0.0,
+      "delta_pp": 0.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 116,
+      "responses": 8,
+      "native": 0.0,
+      "aligned": 0.125,
+      "delta_pp": 12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 117,
+      "responses": 8,
+      "native": 0.125,
+      "aligned": 0.5,
+      "delta_pp": 37.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 118,
+      "responses": 8,
+      "native": 0.375,
+      "aligned": 0.25,
+      "delta_pp": -12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 119,
+      "responses": 8,
+      "native": 0.25,
+      "aligned": 0.625,
+      "delta_pp": 37.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 120,
+      "responses": 8,
+      "native": 0.25,
+      "aligned": 0.125,
+      "delta_pp": -12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 121,
+      "responses": 8,
+      "native": 0.5,
+      "aligned": 0.75,
+      "delta_pp": 25.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 122,
+      "responses": 8,
+      "native": 0.25,
+      "aligned": 0.375,
+      "delta_pp": 12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 123,
+      "responses": 8,
+      "native": 0.375,
+      "aligned": 0.5,
+      "delta_pp": 12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 124,
+      "responses": 8,
+      "native": 0.625,
+      "aligned": 0.375,
+      "delta_pp": -25.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 125,
+      "responses": 8,
+      "native": 0.125,
+      "aligned": 0.375,
+      "delta_pp": 25.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 126,
+      "responses": 8,
+      "native": 0.875,
+      "aligned": 0.875,
+      "delta_pp": 0.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 127,
+      "responses": 8,
+      "native": 0.75,
+      "aligned": 0.625,
+      "delta_pp": -12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 128,
+      "responses": 8,
+      "native": 0.625,
+      "aligned": 0.75,
+      "delta_pp": 12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 129,
+      "responses": 8,
+      "native": 0.25,
+      "aligned": 0.125,
+      "delta_pp": -12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 130,
+      "responses": 8,
+      "native": 0.125,
+      "aligned": 0.0,
+      "delta_pp": -12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 131,
+      "responses": 8,
+      "native": 0.125,
+      "aligned": 0.125,
+      "delta_pp": 0.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 132,
+      "responses": 8,
+      "native": 0.0,
+      "aligned": 0.25,
+      "delta_pp": 25.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 133,
+      "responses": 8,
+      "native": 0.5,
+      "aligned": 0.75,
+      "delta_pp": 25.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 134,
+      "responses": 8,
+      "native": 0.75,
+      "aligned": 0.875,
+      "delta_pp": 12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 135,
+      "responses": 8,
+      "native": 0.5,
+      "aligned": 0.75,
+      "delta_pp": 25.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 136,
+      "responses": 8,
+      "native": 0.375,
+      "aligned": 0.5,
+      "delta_pp": 12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 137,
+      "responses": 8,
+      "native": 0.75,
+      "aligned": 0.0,
+      "delta_pp": -75.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 138,
+      "responses": 8,
+      "native": 0.25,
+      "aligned": 0.5,
+      "delta_pp": 25.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 139,
+      "responses": 8,
+      "native": 0.375,
+      "aligned": 0.625,
+      "delta_pp": 25.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 140,
+      "responses": 8,
+      "native": 0.75,
+      "aligned": 0.625,
+      "delta_pp": -12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 141,
+      "responses": 8,
+      "native": 0.625,
+      "aligned": 0.25,
+      "delta_pp": -37.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 142,
+      "responses": 8,
+      "native": 0.25,
+      "aligned": 0.125,
+      "delta_pp": -12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 143,
+      "responses": 8,
+      "native": 0.25,
+      "aligned": 0.375,
+      "delta_pp": 12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 144,
+      "responses": 8,
+      "native": 0.375,
+      "aligned": 0.625,
+      "delta_pp": 25.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 145,
+      "responses": 8,
+      "native": 0.375,
+      "aligned": 0.375,
+      "delta_pp": 0.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 146,
+      "responses": 8,
+      "native": 0.625,
+      "aligned": 0.375,
+      "delta_pp": -25.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 147,
+      "responses": 8,
+      "native": 0.625,
+      "aligned": 0.25,
+      "delta_pp": -37.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 148,
+      "responses": 8,
+      "native": 0.5,
+      "aligned": 0.75,
+      "delta_pp": 25.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 149,
+      "responses": 8,
+      "native": 0.75,
+      "aligned": 0.5,
+      "delta_pp": -25.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 150,
+      "responses": 8,
+      "native": 0.25,
+      "aligned": 0.25,
+      "delta_pp": 0.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 151,
+      "responses": 8,
+      "native": 0.0,
+      "aligned": 0.0,
+      "delta_pp": 0.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 152,
+      "responses": 8,
+      "native": 0.25,
+      "aligned": 0.25,
+      "delta_pp": 0.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 153,
+      "responses": 8,
+      "native": 0.75,
+      "aligned": 0.125,
+      "delta_pp": -62.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 154,
+      "responses": 8,
+      "native": 0.75,
+      "aligned": 0.5,
+      "delta_pp": -25.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 155,
+      "responses": 8,
+      "native": 0.5,
+      "aligned": 0.25,
+      "delta_pp": -25.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 156,
+      "responses": 8,
+      "native": 0.5,
+      "aligned": 0.75,
+      "delta_pp": 25.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 157,
+      "responses": 8,
+      "native": 0.5,
+      "aligned": 0.625,
+      "delta_pp": 12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 158,
+      "responses": 8,
+      "native": 0.375,
+      "aligned": 0.375,
+      "delta_pp": 0.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 159,
+      "responses": 8,
+      "native": 0.25,
+      "aligned": 0.625,
+      "delta_pp": 37.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 160,
+      "responses": 8,
+      "native": 0.5,
+      "aligned": 0.5,
+      "delta_pp": 0.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 161,
+      "responses": 8,
+      "native": 0.375,
+      "aligned": 0.375,
+      "delta_pp": 0.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 162,
+      "responses": 8,
+      "native": 0.375,
+      "aligned": 0.0,
+      "delta_pp": -37.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 163,
+      "responses": 8,
+      "native": 0.75,
+      "aligned": 0.625,
+      "delta_pp": -12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 164,
+      "responses": 8,
+      "native": 0.25,
+      "aligned": 0.625,
+      "delta_pp": 37.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 165,
+      "responses": 8,
+      "native": 0.125,
+      "aligned": 0.0,
+      "delta_pp": -12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 166,
+      "responses": 8,
+      "native": 0.25,
+      "aligned": 0.5,
+      "delta_pp": 25.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 167,
+      "responses": 8,
+      "native": 0.25,
+      "aligned": 0.5,
+      "delta_pp": 25.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 168,
+      "responses": 8,
+      "native": 0.5,
+      "aligned": 0.375,
+      "delta_pp": -12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 169,
+      "responses": 8,
+      "native": 0.125,
+      "aligned": 0.125,
+      "delta_pp": 0.0
+    },
+    {
+      "dataset": "geo3k",
+      "question": 170,
+      "responses": 8,
+      "native": 0.5,
+      "aligned": 0.625,
+      "delta_pp": 12.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 171,
+      "responses": 8,
+      "native": 0.25,
+      "aligned": 0.625,
+      "delta_pp": 37.5
+    },
+    {
+      "dataset": "geo3k",
+      "question": 172,
+      "responses": 8,
+      "native": 0.25,
+      "aligned": 0.25,
+      "delta_pp": 0.0
+    }
+  ],
+  "gate_pass": true
+}

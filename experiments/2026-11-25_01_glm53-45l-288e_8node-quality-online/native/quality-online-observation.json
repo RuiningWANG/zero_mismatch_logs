@@ -1,0 +1,33 @@
+{
+  "observed_node_time": "2026-11-25T07:57:03.863613+08:00",
+  "run": "20261125_quality_native3",
+  "head_exit_code": "0",
+  "job": "SUCCEEDED",
+  "evaluations": [
+    {
+      "rollout_id": 0,
+      "source_line": 5529,
+      "metrics": {
+        "eval/geo3k": 0.7021630615640599,
+        "eval/geo3k/response_len/mean": 1178.4991680532446,
+        "eval/geo3k/response_len/median": 1079.0,
+        "eval/geo3k/response_len/max": 2048,
+        "eval/geo3k/response_len/min": 141,
+        "eval/geo3k/prefix_cache_hit_rate": 0.0,
+        "eval/geo3k/avg_cached_tokens_per_sample": 0.0,
+        "eval/geo3k/repetition_frac": 0.0,
+        "eval/geo3k-truncated_ratio": 0.2545757071547421
+      },
+      "source_line_raw": "(RolloutManager pid=2947055) [2026-11-25 07:55:20] rollout_metrics.py:264 - eval 0: {'eval/geo3k': 0.7021630615640599, 'eval/geo3k/response_len/mean': 1178.4991680532446, 'eval/geo3k/response_len/median': 1079.0, 'eval/geo3k/response_len/max': 2048, 'eval/geo3k/response_len/min': 141, 'eval/geo3k/prefix_cache_hit_rate': 0.0, 'eval/geo3k/avg_cached_tokens_per_sample': 0.0, 'eval/geo3k/repetition_frac': 0.0, 'eval/geo3k-truncated_ratio': 0.2545757071547421}"
+    }
+  ],
+  "online_steps": [],
+  "debug_eval_files": [],
+  "eval_progress_tail": [
+    "Eval geo3k: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2589| 600/601 [05:48<00:03,  3.69s/it]",
+    "Eval geo3k: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 601/601 [05:51<00:00,  3.40s/it]",
+    "Eval geo3k: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 601/601 [05:51<00:00,  1.71it/s]",
+    "(RolloutManager pid=2947055) [2026-11-25 07:55:20] rollout_metrics.py:264 - eval 0: {'eval/geo3k': 0.7021630615640599, 'eval/geo3k/response_len/mean': 1178.4991680532446, 'eval/geo3k/response_len/median': 1079.0, 'eval/geo3k/response_len/max': 2048, 'eval/geo3k/response_len/min': 141, 'eval/geo3k/prefix_cache_hit_rate': 0.0, 'eval/geo3k/avg_cached_tokens_per_sample': 0.0, 'eval/geo3k/repetition_fr"
+  ],
+  "errors": []
+}

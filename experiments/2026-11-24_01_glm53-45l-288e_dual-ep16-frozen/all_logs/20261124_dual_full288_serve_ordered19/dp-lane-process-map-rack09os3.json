@@ -1,0 +1,54 @@
+{
+  "host": "rack09os3",
+  "time": "2026-11-24T17:54:25+08:00",
+  "ranks": [
+    {
+      "npu_index": 0,
+      "pid": 850414,
+      "title": "sglang::scheduler_DP0_TP0_EP0",
+      "comm": "sglang::schedul"
+    },
+    {
+      "npu_index": 1,
+      "pid": 850415,
+      "title": "sglang::scheduler_DP1_TP1_EP1",
+      "comm": "sglang::schedul"
+    },
+    {
+      "npu_index": 2,
+      "pid": 850416,
+      "title": "sglang::scheduler_DP2_TP2_EP2",
+      "comm": "sglang::schedul"
+    },
+    {
+      "npu_index": 3,
+      "pid": 850417,
+      "title": "sglang::scheduler_DP3_TP3_EP3",
+      "comm": "sglang::schedul"
+    },
+    {
+      "npu_index": 4,
+      "pid": 850418,
+      "title": "sglang::scheduler_DP4_TP4_EP4",
+      "comm": "sglang::schedul"
+    },
+    {
+      "npu_index": 5,
+      "pid": 850419,
+      "title": "sglang::scheduler_DP5_TP5_EP5",
+      "comm": "sglang::schedul"
+    },
+    {
+      "npu_index": 6,
+      "pid": 850420,
+      "title": "sglang::scheduler_DP6_TP6_EP6",
+      "comm": "sglang::schedul"
+    },
+    {
+      "npu_index": 7,
+      "pid": 850421,
+      "title": "sglang::scheduler_DP7_TP7_EP7",
+      "comm": "sglang::schedul"
+    }
+  ]
+}

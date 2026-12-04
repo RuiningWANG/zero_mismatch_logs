@@ -1,0 +1,96 @@
+[
+  {
+    "path": "aligned/command.sh",
+    "sha256": "78cd185ddd685bf705434ca5e71c920da83d3c6bf76ca9d6f6409080941ad8f0",
+    "bytes": 4033,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "78cd185ddd685bf705434ca5e71c920da83d3c6bf76ca9d6f6409080941ad8f0"
+  },
+  {
+    "path": "aligned/node21/raw-ray-logs/job-driver-cpp-cache-20261124-2343-online.log",
+    "sha256": "3c301885ee2e4b44ad56ac13ebfd92636210d97d2cc0b3af7f5bc67b7c279202",
+    "bytes": 9834,
+    "kind": "原始日志",
+    "source_sha256": "e99a052a88eec176c67eb9c386b8b57d06b5ccb1c4862bb40101d86d599808c6",
+    "redactions": {
+      "node_address": 14
+    }
+  },
+  {
+    "path": "aligned/node21/raw-ray-logs/job-driver-glm53-full-20261124_2343_aligned_online3_noaudit.log",
+    "sha256": "af7b43d5ce97e508275e54601cc17088827564ae6a032e1d15dbb489b1a467fd",
+    "bytes": 1356781,
+    "kind": "原始日志",
+    "source_sha256": "af7b43d5ce97e508275e54601cc17088827564ae6a032e1d15dbb489b1a467fd"
+  },
+  {
+    "path": "aligned/planned-command.sh",
+    "sha256": "2499934c05e6a0224678bba5216803e6cdc0d8d4c30544e80a502d15f0d8a13b",
+    "bytes": 3954,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "2499934c05e6a0224678bba5216803e6cdc0d8d4c30544e80a502d15f0d8a13b"
+  },
+  {
+    "path": "aligned/resolved-trainer-arguments.json",
+    "sha256": "9c5b16efcbe747bba5df497a960b6adc6fb778e40bb5b78919850676875e73b4",
+    "bytes": 398,
+    "kind": "结构化记录",
+    "source_sha256": "9c5b16efcbe747bba5df497a960b6adc6fb778e40bb5b78919850676875e73b4"
+  },
+  {
+    "path": "diagnostics/online-three-step-comparison.json",
+    "sha256": "47b809f64a7368f41037a0cdb26953a02c4a75d7b172649af0e60b293d51b85f",
+    "bytes": 12176,
+    "kind": "结构化记录",
+    "source_sha256": "47b809f64a7368f41037a0cdb26953a02c4a75d7b172649af0e60b293d51b85f"
+  },
+  {
+    "path": "native/command.sh",
+    "sha256": "e553dc9e0fc56cd20178d0e74d1751cf971e0d5265f7f520d0636d6e006ce94f",
+    "bytes": 4000,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "e553dc9e0fc56cd20178d0e74d1751cf971e0d5265f7f520d0636d6e006ce94f"
+  },
+  {
+    "path": "native/node21/raw-ray-logs/job-driver-glm53-full-20261125_native_online3_noaudit.log",
+    "sha256": "422ed159bd744cd244bc0d588711e7aca52a861799755179b9ebc248f327b45c",
+    "bytes": 1349585,
+    "kind": "原始日志",
+    "source_sha256": "422ed159bd744cd244bc0d588711e7aca52a861799755179b9ebc248f327b45c"
+  },
+  {
+    "path": "native/planned-command.sh",
+    "sha256": "1dd1b19cf58ce28ab365bf9c38bd18db280233a9049adf133d51a355d0a32b07",
+    "bytes": 3961,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "1dd1b19cf58ce28ab365bf9c38bd18db280233a9049adf133d51a355d0a32b07"
+  },
+  {
+    "path": "native/resolved-trainer-arguments.json",
+    "sha256": "81c74c18d0a803d307306844afed1b372cf21789e3d68b32e6cd0d84c4421de7",
+    "bytes": 58901,
+    "kind": "结构化记录",
+    "source_sha256": "81c74c18d0a803d307306844afed1b372cf21789e3d68b32e6cd0d84c4421de7"
+  },
+  {
+    "path": "三步性能初步对比.md",
+    "sha256": "da4ed1d360990ffd03d20f77936f5bbc219c416915a5aa4027ae7f332dc76a18",
+    "bytes": 2097,
+    "kind": "报告",
+    "source_sha256": "da4ed1d360990ffd03d20f77936f5bbc219c416915a5aa4027ae7f332dc76a18"
+  },
+  {
+    "path": "八机全层性能瓶颈与逐项影响报告.md",
+    "sha256": "beb07542c5756692b3604628e55bc03e622e87086901e939a3a8888724492254",
+    "bytes": 22269,
+    "kind": "报告",
+    "source_sha256": "beb07542c5756692b3604628e55bc03e622e87086901e939a3a8888724492254"
+  },
+  {
+    "path": "八机全层训推一致性报告.md",
+    "sha256": "cf5b83b530b5aa5c8d46bc699a733fdfe65195d20a6173b2b032be8a4b756a59",
+    "bytes": 14769,
+    "kind": "报告",
+    "source_sha256": "cf5b83b530b5aa5c8d46bc699a733fdfe65195d20a6173b2b032be8a4b756a59"
+  }
+]

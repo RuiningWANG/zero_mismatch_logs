@@ -1,0 +1,7 @@
+{
+  "pid": 823131,
+  "expected_steps": 3,
+  "first_moe_trace": false,
+  "started_at": "2026-11-23T15:21:32.993043+08:00",
+  "launcher_log": "/mnt/share/w00876333/glm5.3/20261123_single_node_eight_sim_node24/nonzero-loss-three-steps-20261123/submissions/nonzero-three/launcher.log"
+}

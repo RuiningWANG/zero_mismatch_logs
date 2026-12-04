@@ -1,0 +1,19 @@
+{
+  "source": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/all_logs/20261127_eval_aligned_01/evaluation-eval_0.pt",
+  "samples": 601,
+  "reward_sum": 447.0,
+  "score": 0.7437603993344426,
+  "score_percent": 74.37603993344426,
+  "response_tokens": 644137,
+  "max_response_tokens": 2048,
+  "sampling": {
+    "temperature": 0,
+    "top_p": 1,
+    "n": 1,
+    "max_prompt": 2048,
+    "max_response": 2048,
+    "max_context": 4096
+  },
+  "weights": "/mnt/weight/GLM-5.3-Flash-BF16",
+  "threshold_allowed_drop_percentage_points": 1
+}

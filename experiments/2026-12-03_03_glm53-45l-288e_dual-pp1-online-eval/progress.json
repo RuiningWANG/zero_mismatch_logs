@@ -1,0 +1,196 @@
+{
+  "objective": "Run the provided aligned training+accuracy recipe first, then the provided native_r3 recipe",
+  "updated_at_node27": "2026-12-03T19:58:42.824128",
+  "current_arm": "aligned",
+  "current_run_id": "aligned_ppsim_20261203_195148",
+  "current_stage": "Stopped by explicit user request; all 16 NPUs released",
+  "aligned_recipe": "/mnt/share/w00876333/glm5.3/dual_node_full_accuracy_1203/script/run-train.sh",
+  "native_recipe": "/mnt/share/w00876333/glm5.3/dual_node_full_accuracy_1203/native_r3/run-train.sh",
+  "source_code_root": "/mnt/share/w00876333/glm5.3/new_base_zero_mismatch_1201",
+  "parameter_scope_authorization": "User explicitly requested reuse of the previously validated dual-node eight-node simulation. Historical 20261126 implementation is PP1/EP16 full-model forward with only mHC and LM Head trainable. This is not full-parameter PP4 training.",
+  "training_scope_patterns": [
+    "(?:^|\\.)hc_(?:attn|ffn)_(?:fn|scale|base)$",
+    "(?:^|\\.)output_layer\\.weight$"
+  ],
+  "model": {
+    "layers": 45,
+    "routed_experts": 288,
+    "dtype": "BF16",
+    "original_checkpoint": "/mnt/weight/GLM-5.3-Flash-BF16",
+    "original_checkpoint_modified": false
+  },
+  "configuration": {
+    "train_TP": 1,
+    "train_PP": 1,
+    "train_DP": 16,
+    "train_EP": 16,
+    "train_ETP": 1,
+    "inference_TP": 16,
+    "inference_attention_DP": 16,
+    "inference_EP": 16,
+    "training_prompts_per_rollout": 16,
+    "samples_per_training_prompt": 8,
+    "num_rollout": 200,
+    "eval_interval": 2,
+    "validation_file": "/mnt/share/w00876333/glm5.3/dual_node_full_accuracy_1203/data/geo3k_val_200.jsonl",
+    "validation_rows_before_prompt_length_filter": 200,
+    "samples_per_eval_prompt": 8,
+    "max_prompt_tokens": 2048,
+    "max_response_tokens": 2048,
+    "max_context_tokens": 4096
+  },
+  "parameter_validation": {
+    "dir": "/mnt/share/w00876333/glm5.3/dual_node_full_accuracy_1203/runs/ppsim_parser_20261203_194923",
+    "aligned_exit_code": 0,
+    "native_r3_exit_code": 0
+  },
+  "remaining": [
+    "Finish aligned initialization, real training and scheduled validation; verify logpdiff and score evidence",
+    "After aligned completion and NPU release, launch native_r3 from its matching snapshot and the original checkpoint",
+    "Collect both sets of logs locally and compare validation scores at matching rollout steps",
+    "Verify all 16 NPUs released after experiments"
+  ],
+  "native_started": false,
+  "no_model_numerical_source_changes_this_recovery": true,
+  "updated_at_local": "2026-12-03T20:40:22.117654+08:00",
+  "last_observation": {
+    "checked_at_node27": "2026-12-03T21:08:39.697590",
+    "run_id": "aligned_ppsim_20261203_195148",
+    "job_status": "STOPPED",
+    "job_message": "Explicit user stop; launcher exit code 0 does not mean all requested work completed",
+    "driver_exit_code": 0,
+    "original_log_bytes": 1218336,
+    "source_log": "/mnt/share/w00876333/glm5.3/dual_node_full_accuracy_1203/logs/train-aligned/aligned_ppsim_20261203_195148/node1/launcher.log",
+    "actor_counts": {},
+    "training_steps_recorded": 2,
+    "validation_rounds_recorded": 0,
+    "latest_eval_generation_progress": [
+      {
+        "completed": 1246,
+        "total": 1600
+      }
+    ],
+    "latest_rollout": [
+      {
+        "rollout_id": 0,
+        "raw_reward": 0.7421875,
+        "mean_response_tokens": 1208.140625,
+        "truncation_fraction": 0.1796875,
+        "rollout_seconds": 397.44660115242004
+      },
+      {
+        "rollout_id": 1,
+        "raw_reward": 0.6796875,
+        "mean_response_tokens": 1199.1953125,
+        "truncation_fraction": 0.21875,
+        "rollout_seconds": 276.84119296073914
+      }
+    ],
+    "latest_training": [
+      {
+        "rollout_id": 0,
+        "loss": 0.00038292352110147476,
+        "grad_norm": 0.06411430984735489,
+        "logpdiff": 0.0
+      },
+      {
+        "rollout_id": 1,
+        "loss": -0.009887550957500935,
+        "grad_norm": 0.05075313150882721,
+        "logpdiff": 0.0
+      }
+    ],
+    "latest_validation": [],
+    "goal_status": "paused",
+    "native_model_started": false,
+    "all_16_npus_idle_verified": true,
+    "original_log_sha256": "dd3f3b448ea565dc92080124d21b89025d8a6d3c4b4d97e38ea2dbd186374d06"
+  },
+  "first_rollout": [
+    {
+      "rollout_id": 0,
+      "raw_reward": 0.7421875,
+      "mean_response_tokens": 1208.140625,
+      "truncation_fraction": 0.1796875,
+      "rollout_seconds": 397.44660115242004
+    }
+  ],
+  "local_original_log": "D:\\需求\\训推一致性\\dual_node_full_accuracy_1203\\runs\\aligned_ppsim_20261203_195148\\original_logs\\node1\\launcher.log",
+  "local_primary_log": "D:\\需求\\训推一致性\\dual_node_full_accuracy_1203\\runs\\aligned_ppsim_20261203_195148\\driver-collected.log",
+  "first_training_step": {
+    "metrics": {
+      "rollout/response_len/mean": 1208.140625,
+      "rollout/response_len/median": 1122.0,
+      "rollout/response_len/max": 2048,
+      "rollout/response_len/min": 202,
+      "rollout/zero_std/count_1": 6,
+      "rollout/zero_std/count_0": 1,
+      "rollout/prefix_cache_hit_rate": 0.0,
+      "rollout/avg_cached_tokens_per_sample": 0.0,
+      "rollout/repetition_frac": 0.0,
+      "perf/rollout_time": 397.44660115242004,
+      "perf/tokens_per_gpu_per_sec": 24.31804668092618,
+      "perf/longest_sample_tokens_per_sec": 5.152893480688229,
+      "perf/effective_tokens_per_gpu_per_sec": 24.31804668092618,
+      "perf/longest_effective_sample_tokens_per_sec": 5.152893480688229,
+      "perf/request/e2e_latency/mean": 310.50240221913805,
+      "perf/request/e2e_latency/median": 315.34640682498866,
+      "perf/request/e2e_latency/max": 389.85860395999043,
+      "perf/request/e2e_latency/min": 185.86623842001427,
+      "perf/request/queue_time/mean": 148.00543457031154,
+      "perf/request/queue_time/median": 118.64970343500318,
+      "perf/request/queue_time/max": 290.8227629500034,
+      "perf/request/queue_time/min": 0.0009725400013849139,
+      "perf/decode/throughput/mean": 12.220720660691683,
+      "perf/decode/throughput/median": 10.874287847969331,
+      "perf/decode/throughput/max": 24.797787999962654,
+      "perf/decode/throughput/min": 1.9987173877443587,
+      "rollout/response_lengths": 1208.140625,
+      "rollout/rewards": 0.0,
+      "rollout/truncated": 0.1796875,
+      "rollout/rollout_log_probs": -0.29521676804870367,
+      "rollout/raw_reward": 0.7421875,
+      "rollout/total_lengths": 1395.765625,
+      "rollout/partition": 63.5,
+      "rollout/kl": 0.0,
+      "rollout/advantages": 4.656612873077393e-10,
+      "rollout/returns": 4.656612873077393e-10,
+      "train/loss": 0.00038292352110147476,
+      "train/pg_loss": 0.00038292352110147476,
+      "train/entropy_loss": 0.2967555522918701,
+      "train/pg_clipfrac": 0.0,
+      "train/ppo_kl": 0.0,
+      "train/train_rollout_logprob_abs_diff": 0.0,
+      "train/grad_norm": 0.06411430984735489,
+      "train/lr-pg_0": 1e-06,
+      "train/lr-pg_1": 1e-06,
+      "train/global_batch_size": 128,
+      "train/step": 0,
+      "perf/sleep_time": 6.676777124404907,
+      "perf/update_weights_time": 10.78217887878418,
+      "perf/wake_up_time": 4.9552247524261475,
+      "perf/data_preprocess_time": 0.03756380081176758,
+      "perf/train_wait_time": 464.6450364589691,
+      "perf/actor_train_time": 202.39596247673035,
+      "perf/train_time": 207.3555028438568,
+      "perf/actor_train_tflops": 7.154684920769993,
+      "perf/actor_train_tok_per_s": 882.7152370716905,
+      "perf/step_time": 672.0005393028259,
+      "perf/wait_time_ratio": 0.6914355112586964
+    },
+    "source_lines": [
+      3580,
+      3626,
+      3655,
+      3662
+    ]
+  },
+  "goal_status": "paused",
+  "stop_results": "D:\\需求\\训推一致性\\dual_node_full_accuracy_1203\\runs\\aligned_ppsim_20261203_195148\\stop-results.json",
+  "native_preflight": {
+    "model_run_started": false,
+    "cpu_preflight_passed": true,
+    "source_root": "/mnt/share/l00804615/glm5.3_flash_pr142",
+    "preflight_artifacts": "D:\\需求\\训推一致性\\dual_node_full_accuracy_1203\\runs\\native_pr142_preflight_20261203_205957"
+  }
+}

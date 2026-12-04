@@ -1,0 +1,56 @@
+# 四卡固定 512 模块消融
+
+index.json 记录原始文件和发布副本的 SHA-256。发布副本遮盖 177.x.x.1 型节点地址的第一段和末段，并隐藏凭据。服务器路径保持原样。
+
+| 文件 | 内容 |
+|---|---|
+| [ablation-design.json](ablation-design.json) | 结构化记录 |
+| [figures/GLM5.3-Flash七类模块性能消融1201.png](figures/GLM5.3-Flash%E4%B8%83%E7%B1%BB%E6%A8%A1%E5%9D%97%E6%80%A7%E8%83%BD%E6%B6%88%E8%9E%8D1201.png) | 图表 |
+| [logs/sim2_ab_attention_t512_r1_180652/command.sh](logs/sim2_ab_attention_t512_r1_180652/command.sh) | 启动脚本或实际命令 |
+| [logs/sim2_ab_attention_t512_r1_180652/driver.log](logs/sim2_ab_attention_t512_r1_180652/driver.log) | 原始日志 |
+| [logs/sim2_ab_ffn_moe_t512_r1_182345/command.sh](logs/sim2_ab_ffn_moe_t512_r1_182345/command.sh) | 启动脚本或实际命令 |
+| [logs/sim2_ab_ffn_moe_t512_r1_182345/driver.log](logs/sim2_ab_ffn_moe_t512_r1_182345/driver.log) | 原始日志 |
+| [logs/sim2_ab_head_t512_r1_185243/command.sh](logs/sim2_ab_head_t512_r1_185243/command.sh) | 启动脚本或实际命令 |
+| [logs/sim2_ab_head_t512_r1_185243/driver.log](logs/sim2_ab_head_t512_r1_185243/driver.log) | 原始日志 |
+| [logs/sim2_ab_index_projection_t512_r1_203710/command.sh](logs/sim2_ab_index_projection_t512_r1_203710/command.sh) | 启动脚本或实际命令 |
+| [logs/sim2_ab_index_projection_t512_r1_203710/driver.log](logs/sim2_ab_index_projection_t512_r1_203710/driver.log) | 原始日志 |
+| [logs/sim2_ab_kda_conv_t512_r1_193135/command.sh](logs/sim2_ab_kda_conv_t512_r1_193135/command.sh) | 启动脚本或实际命令 |
+| [logs/sim2_ab_kda_conv_t512_r1_193135/driver.log](logs/sim2_ab_kda_conv_t512_r1_193135/driver.log) | 原始日志 |
+| [logs/sim2_ab_kda_norm_t512_r1_200309/command.sh](logs/sim2_ab_kda_norm_t512_r1_200309/command.sh) | 启动脚本或实际命令 |
+| [logs/sim2_ab_kda_norm_t512_r1_200309/driver.log](logs/sim2_ab_kda_norm_t512_r1_200309/driver.log) | 原始日志 |
+| [logs/sim2_ab_kda_recurrent_t512_r1_194556/command.sh](logs/sim2_ab_kda_recurrent_t512_r1_194556/command.sh) | 启动脚本或实际命令 |
+| [logs/sim2_ab_kda_recurrent_t512_r1_194556/driver.log](logs/sim2_ab_kda_recurrent_t512_r1_194556/driver.log) | 原始日志 |
+| [logs/sim2_ab_kda_serve_t512_r1_201805/command.sh](logs/sim2_ab_kda_serve_t512_r1_201805/command.sh) | 启动脚本或实际命令 |
+| [logs/sim2_ab_kda_serve_t512_r1_201805/driver.log](logs/sim2_ab_kda_serve_t512_r1_201805/driver.log) | 原始日志 |
+| [logs/sim2_ab_kpool_cache_t512_r1_205818/command.sh](logs/sim2_ab_kpool_cache_t512_r1_205818/command.sh) | 启动脚本或实际命令 |
+| [logs/sim2_ab_kpool_cache_t512_r1_205818/driver.log](logs/sim2_ab_kpool_cache_t512_r1_205818/driver.log) | 原始日志 |
+| [logs/sim2_ab_mhc_t512_r1_183853/command.sh](logs/sim2_ab_mhc_t512_r1_183853/command.sh) | 启动脚本或实际命令 |
+| [logs/sim2_ab_mhc_t512_r1_183853/driver.log](logs/sim2_ab_mhc_t512_r1_183853/driver.log) | 原始日志 |
+| [logs/sim2_ab_sampling_t512_r1_190655/command.sh](logs/sim2_ab_sampling_t512_r1_190655/command.sh) | 启动脚本或实际命令 |
+| [logs/sim2_ab_sampling_t512_r1_190655/driver.log](logs/sim2_ab_sampling_t512_r1_190655/driver.log) | 原始日志 |
+| [logs/sim2_ab_sparse_paged_t512_r1_210950/command.sh](logs/sim2_ab_sparse_paged_t512_r1_210950/command.sh) | 启动脚本或实际命令 |
+| [logs/sim2_ab_sparse_paged_t512_r1_210950/driver.log](logs/sim2_ab_sparse_paged_t512_r1_210950/driver.log) | 原始日志 |
+| [logs/sim2_ab_vit_t512_r1_174716/command.sh](logs/sim2_ab_vit_t512_r1_174716/command.sh) | 启动脚本或实际命令 |
+| [logs/sim2_ab_vit_t512_r1_174716/driver.log](logs/sim2_ab_vit_t512_r1_174716/driver.log) | 原始日志 |
+| [logs/sim2_aligned_t512_r1_171405/command.sh](logs/sim2_aligned_t512_r1_171405/command.sh) | 启动脚本或实际命令 |
+| [logs/sim2_aligned_t512_r1_171405/driver.log](logs/sim2_aligned_t512_r1_171405/driver.log) | 原始日志 |
+| [logs/sim2_native_t512_r1_172921/command.sh](logs/sim2_native_t512_r1_172921/command.sh) | 启动脚本或实际命令 |
+| [logs/sim2_native_t512_r1_172921/driver.log](logs/sim2_native_t512_r1_172921/driver.log) | 原始日志 |
+| [measurements/sim2_ab_attention_t512_r1.json](measurements/sim2_ab_attention_t512_r1.json) | 结构化记录 |
+| [measurements/sim2_ab_ffn_moe_t512_r1.json](measurements/sim2_ab_ffn_moe_t512_r1.json) | 结构化记录 |
+| [measurements/sim2_ab_head_t512_r1.json](measurements/sim2_ab_head_t512_r1.json) | 结构化记录 |
+| [measurements/sim2_ab_index_projection_t512_r1.json](measurements/sim2_ab_index_projection_t512_r1.json) | 结构化记录 |
+| [measurements/sim2_ab_kda_conv_t512_r1.json](measurements/sim2_ab_kda_conv_t512_r1.json) | 结构化记录 |
+| [measurements/sim2_ab_kda_norm_t512_r1.json](measurements/sim2_ab_kda_norm_t512_r1.json) | 结构化记录 |
+| [measurements/sim2_ab_kda_recurrent_t512_r1.json](measurements/sim2_ab_kda_recurrent_t512_r1.json) | 结构化记录 |
+| [measurements/sim2_ab_kda_serve_t512_r1.json](measurements/sim2_ab_kda_serve_t512_r1.json) | 结构化记录 |
+| [measurements/sim2_ab_kpool_cache_t512_r1.json](measurements/sim2_ab_kpool_cache_t512_r1.json) | 结构化记录 |
+| [measurements/sim2_ab_mhc_t512_r1.json](measurements/sim2_ab_mhc_t512_r1.json) | 结构化记录 |
+| [measurements/sim2_ab_sampling_t512_r1.json](measurements/sim2_ab_sampling_t512_r1.json) | 结构化记录 |
+| [measurements/sim2_ab_sparse_paged_t512_r1.json](measurements/sim2_ab_sparse_paged_t512_r1.json) | 结构化记录 |
+| [measurements/sim2_ab_vit_t512_r1.json](measurements/sim2_ab_vit_t512_r1.json) | 结构化记录 |
+| [measurements/sim2_aligned_t512_r1.json](measurements/sim2_aligned_t512_r1.json) | 结构化记录 |
+| [measurements/sim2_native_t512_r1.json](measurements/sim2_native_t512_r1.json) | 结构化记录 |
+| [measurements/sim2_native_t512_r2.json](measurements/sim2_native_t512_r2.json) | 结构化记录 |
+| [四卡并行与消融口径.md](%E5%9B%9B%E5%8D%A1%E5%B9%B6%E8%A1%8C%E4%B8%8E%E6%B6%88%E8%9E%8D%E5%8F%A3%E5%BE%84.md) | 报告 |
+| [四层全专家消融性能报告.md](%E5%9B%9B%E5%B1%82%E5%85%A8%E4%B8%93%E5%AE%B6%E6%B6%88%E8%9E%8D%E6%80%A7%E8%83%BD%E6%8A%A5%E5%91%8A.md) | 报告 |

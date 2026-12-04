@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "run": "20261126_vision_rope_e2e3_01",
+  "scope": "dual-node PP1 full 45L 288-expert BF16, mHC+LM Head optimizer scope",
+  "strict_equal_tokens": 113952,
+  "samples": 96,
+  "logpdiff_by_step": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "maximum_absolute_difference": 0.0,
+  "nonzero_gradient_steps": [
+    0,
+    1
+  ],
+  "zero_gradient_steps": [
+    2
+  ],
+  "reason_for_zero_gradient_step_2": "All 16 prompt groups have equal rewards within each pair",
+  "source_manifest_sha256": "91143448f1099212862a260a8615418f419e44318170b7079a2aa71bad1eb31b",
+  "eight_node_pp4_status": "pending",
+  "full_parameter_optimizer_status": "pending",
+  "report": "validation/20261126_dual_ep16/logs/20261126_vision_rope_e2e3_01/\u4e09\u6b65\u5728\u7ebf\u8bad\u63a8\u4e00\u81f4\u6027\u7ed3\u8bba.md"
+}

@@ -1,0 +1,116 @@
+{
+  "host": "rack09os4",
+  "time": "2026-11-24T18:11:50+08:00",
+  "train_actors": [
+    {
+      "pid": 1954166,
+      "config": {
+        "GLM53_DUAL_EP16_CANDIDATE": "1",
+        "GLM53_SHARED_TRAIN_MOE": "1",
+        "GLM53_DUAL_TRACE_MATCH_RESPONSE": "0",
+        "GLM53_DUAL_WIDE_MOE_REDUCE": "1",
+        "GLM53_DUAL_PAIRED_TRACE": "1",
+        "GLM53_PHASE_DIR": "/mnt/share/w00876333/glm5.3/20261124_dual_node_ep16/all_logs/20261124_dual_full288_train_ordered20",
+        "GLM53_DUAL_ORDERED_MOE_REDUCE": "1",
+        "GLM53_DUAL_FORWARD_ONLY": "1"
+      }
+    },
+    {
+      "pid": 1954167,
+      "config": {
+        "GLM53_DUAL_EP16_CANDIDATE": "1",
+        "GLM53_SHARED_TRAIN_MOE": "1",
+        "GLM53_DUAL_TRACE_MATCH_RESPONSE": "0",
+        "GLM53_DUAL_WIDE_MOE_REDUCE": "1",
+        "GLM53_DUAL_PAIRED_TRACE": "1",
+        "GLM53_PHASE_DIR": "/mnt/share/w00876333/glm5.3/20261124_dual_node_ep16/all_logs/20261124_dual_full288_train_ordered20",
+        "GLM53_DUAL_ORDERED_MOE_REDUCE": "1",
+        "GLM53_DUAL_FORWARD_ONLY": "1"
+      }
+    },
+    {
+      "pid": 1954168,
+      "config": {
+        "GLM53_DUAL_EP16_CANDIDATE": "1",
+        "GLM53_SHARED_TRAIN_MOE": "1",
+        "GLM53_DUAL_TRACE_MATCH_RESPONSE": "0",
+        "GLM53_DUAL_WIDE_MOE_REDUCE": "1",
+        "GLM53_DUAL_PAIRED_TRACE": "1",
+        "GLM53_PHASE_DIR": "/mnt/share/w00876333/glm5.3/20261124_dual_node_ep16/all_logs/20261124_dual_full288_train_ordered20",
+        "GLM53_DUAL_ORDERED_MOE_REDUCE": "1",
+        "GLM53_DUAL_FORWARD_ONLY": "1"
+      }
+    },
+    {
+      "pid": 1954169,
+      "config": {
+        "GLM53_DUAL_EP16_CANDIDATE": "1",
+        "GLM53_SHARED_TRAIN_MOE": "1",
+        "GLM53_DUAL_TRACE_MATCH_RESPONSE": "0",
+        "GLM53_DUAL_WIDE_MOE_REDUCE": "1",
+        "GLM53_DUAL_PAIRED_TRACE": "1",
+        "GLM53_PHASE_DIR": "/mnt/share/w00876333/glm5.3/20261124_dual_node_ep16/all_logs/20261124_dual_full288_train_ordered20",
+        "GLM53_DUAL_ORDERED_MOE_REDUCE": "1",
+        "GLM53_DUAL_FORWARD_ONLY": "1"
+      }
+    },
+    {
+      "pid": 1954170,
+      "config": {
+        "GLM53_DUAL_EP16_CANDIDATE": "1",
+        "GLM53_SHARED_TRAIN_MOE": "1",
+        "GLM53_DUAL_TRACE_MATCH_RESPONSE": "0",
+        "GLM53_DUAL_WIDE_MOE_REDUCE": "1",
+        "GLM53_DUAL_PAIRED_TRACE": "1",
+        "GLM53_PHASE_DIR": "/mnt/share/w00876333/glm5.3/20261124_dual_node_ep16/all_logs/20261124_dual_full288_train_ordered20",
+        "GLM53_DUAL_ORDERED_MOE_REDUCE": "1",
+        "GLM53_DUAL_FORWARD_ONLY": "1"
+      }
+    },
+    {
+      "pid": 1954171,
+      "config": {
+        "GLM53_DUAL_EP16_CANDIDATE": "1",
+        "GLM53_SHARED_TRAIN_MOE": "1",
+        "GLM53_DUAL_TRACE_MATCH_RESPONSE": "0",
+        "GLM53_DUAL_WIDE_MOE_REDUCE": "1",
+        "GLM53_DUAL_PAIRED_TRACE": "1",
+        "GLM53_PHASE_DIR": "/mnt/share/w00876333/glm5.3/20261124_dual_node_ep16/all_logs/20261124_dual_full288_train_ordered20",
+        "GLM53_DUAL_ORDERED_MOE_REDUCE": "1",
+        "GLM53_DUAL_FORWARD_ONLY": "1"
+      }
+    },
+    {
+      "pid": 1954172,
+      "config": {
+        "GLM53_DUAL_EP16_CANDIDATE": "1",
+        "GLM53_SHARED_TRAIN_MOE": "1",
+        "GLM53_DUAL_TRACE_MATCH_RESPONSE": "0",
+        "GLM53_DUAL_WIDE_MOE_REDUCE": "1",
+        "GLM53_DUAL_PAIRED_TRACE": "1",
+        "GLM53_PHASE_DIR": "/mnt/share/w00876333/glm5.3/20261124_dual_node_ep16/all_logs/20261124_dual_full288_train_ordered20",
+        "GLM53_DUAL_ORDERED_MOE_REDUCE": "1",
+        "GLM53_DUAL_FORWARD_ONLY": "1"
+      }
+    },
+    {
+      "pid": 1954173,
+      "config": {
+        "GLM53_DUAL_EP16_CANDIDATE": "1",
+        "GLM53_SHARED_TRAIN_MOE": "1",
+        "GLM53_DUAL_TRACE_MATCH_RESPONSE": "0",
+        "GLM53_DUAL_WIDE_MOE_REDUCE": "1",
+        "GLM53_DUAL_PAIRED_TRACE": "1",
+        "GLM53_PHASE_DIR": "/mnt/share/w00876333/glm5.3/20261124_dual_node_ep16/all_logs/20261124_dual_full288_train_ordered20",
+        "GLM53_DUAL_ORDERED_MOE_REDUCE": "1",
+        "GLM53_DUAL_FORWARD_ONLY": "1"
+      }
+    }
+  ],
+  "sha256": {
+    "diagnostics/ep16_training_candidate.py": "6b7cedc7ea17dec68c4ae2eb910e31fa5a23848b495442129a24236a630c1d78",
+    "diagnostics/forward_replay_hook.py": "12fff04e8982b3e920f999addb88888030ed454e3e17b060bcfa4eee986161a4",
+    "diagnostics/dual_training_trace.py": "2201b5bc51201d8c821ad34a13a19ad46d2ca2fd1a9e26dc517edd48e4a0e431",
+    "run-full-model-forward.sh": "48a4afc26e51b5311bd9ac7fa31514f56756ee0ff9ddcd79c358e4d0ee891d94"
+  }
+}

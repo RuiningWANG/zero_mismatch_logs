@@ -1,0 +1,157 @@
+[
+  {
+    "path": "1203-01-RL整步耗时.png",
+    "sha256": "e0269b5a7d1614c14a848ae837a18582808dc0f57f3e7870056d750a70f61723",
+    "bytes": 183229,
+    "kind": "图表",
+    "source_sha256": "b8b3e72c23528580b686702ad2765996cabe1890bfd05bdc862605847c180cf9",
+    "redactions": {
+      "chart_footer_node_address": 1
+    }
+  },
+  {
+    "path": "1203-02-Actor训练耗时.png",
+    "sha256": "656c2dbb7edb55470bb3994765bb6321c633466ef151031972635957e10ce970",
+    "bytes": 175238,
+    "kind": "图表",
+    "source_sha256": "da56041a892ce2708b0da2cbfe061a30dcf4c9330bc85193ce31408e6600ffd1",
+    "redactions": {
+      "chart_footer_node_address": 1
+    }
+  },
+  {
+    "path": "1203-03-Rollout耗时.png",
+    "sha256": "24ed4c60672df5db2f30bd881ec256df53778e001758f63d3b401bfa1b4faed8",
+    "bytes": 186775,
+    "kind": "图表",
+    "source_sha256": "9540e6d9a30e9a86a3a767968057d0b1d3beba2e8924c0d0a9c587b61e75715b",
+    "redactions": {
+      "chart_footer_node_address": 1
+    }
+  },
+  {
+    "path": "design.json",
+    "sha256": "c5a24a15ff7dd51e30764ca603a8ddd1303956e0f23747c76a5130e769ee0113",
+    "bytes": 75449,
+    "kind": "结构化记录",
+    "source_sha256": "c5a24a15ff7dd51e30764ca603a8ddd1303956e0f23747c76a5130e769ee0113"
+  },
+  {
+    "path": "logs/c26_fixed_final_1203_144827/command.sh",
+    "sha256": "4d32bbf984140130a93d5a99f92948750b6b7ccd944e47712eff9219a1af6c38",
+    "bytes": 4733,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "4d32bbf984140130a93d5a99f92948750b6b7ccd944e47712eff9219a1af6c38"
+  },
+  {
+    "path": "logs/c26_fixed_final_1203_144827/driver.log",
+    "sha256": "a9c22339171543c2bb5bb23c13447185b3b0a44ba284127674639e84b4c453a5",
+    "bytes": 665218,
+    "kind": "原始日志",
+    "source_sha256": "a9c22339171543c2bb5bb23c13447185b3b0a44ba284127674639e84b4c453a5"
+  },
+  {
+    "path": "logs/c26_fixed_native_1203_142107/command.sh",
+    "sha256": "f9d05f9dd78f9655bbe498d105c85e9659e3bb52cd94ac5797aacee8405f8a45",
+    "bytes": 4624,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "f9d05f9dd78f9655bbe498d105c85e9659e3bb52cd94ac5797aacee8405f8a45"
+  },
+  {
+    "path": "logs/c26_fixed_native_1203_142107/driver.log",
+    "sha256": "f1b04ddb1702a5b6a94644fdd7acb2b7e9766e99ebf753de74915502e942d8ba",
+    "bytes": 640919,
+    "kind": "原始日志",
+    "source_sha256": "f1b04ddb1702a5b6a94644fdd7acb2b7e9766e99ebf753de74915502e942d8ba"
+  },
+  {
+    "path": "records/fixed_final.json",
+    "sha256": "1dbab573468fe3a4614c3fd9722dea5461a244011ab6f019f35548301a1d3fdc",
+    "bytes": 11613,
+    "kind": "结构化记录",
+    "source_sha256": "1dbab573468fe3a4614c3fd9722dea5461a244011ab6f019f35548301a1d3fdc"
+  },
+  {
+    "path": "records/fixed_native.json",
+    "sha256": "aa3048a44027304373cc9ede010d0462a2eeae2b6fd4129bccf09852dc250295",
+    "bytes": 11748,
+    "kind": "结构化记录",
+    "source_sha256": "aa3048a44027304373cc9ede010d0462a2eeae2b6fd4129bccf09852dc250295"
+  },
+  {
+    "path": "reproduction/scripts/fixed_final/env.sh",
+    "sha256": "0e649f0a8534839fe7dc3094651db4add4e101a7a25191ad5cf2ace9c4dbbbae",
+    "bytes": 7175,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "0e649f0a8534839fe7dc3094651db4add4e101a7a25191ad5cf2ace9c4dbbbae"
+  },
+  {
+    "path": "reproduction/scripts/fixed_final/launch_common.sh",
+    "sha256": "79ca50cb1ce6f923ad6a37664898523aa5a1f4740e7ec1e2f505536204c407e9",
+    "bytes": 15028,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "79ca50cb1ce6f923ad6a37664898523aa5a1f4740e7ec1e2f505536204c407e9"
+  },
+  {
+    "path": "reproduction/scripts/fixed_final/model.sh",
+    "sha256": "e90c91312d4c550bd7d4cb908240639e25e5e5a8f04028af80b3a00111963f27",
+    "bytes": 1264,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "e90c91312d4c550bd7d4cb908240639e25e5e5a8f04028af80b3a00111963f27"
+  },
+  {
+    "path": "reproduction/scripts/fixed_final/run.sh",
+    "sha256": "96e132df2e897c1480302c24c8f72d51c0056f07a692cc9d6927251efc82620e",
+    "bytes": 6741,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "96e132df2e897c1480302c24c8f72d51c0056f07a692cc9d6927251efc82620e"
+  },
+  {
+    "path": "reproduction/scripts/fixed_native/env.sh",
+    "sha256": "1f74420664ef7b71508ea04c9645f1f1c2f896a84ffdedbfaba97b431aae4554",
+    "bytes": 7166,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "1f74420664ef7b71508ea04c9645f1f1c2f896a84ffdedbfaba97b431aae4554"
+  },
+  {
+    "path": "reproduction/scripts/fixed_native/launch_common.sh",
+    "sha256": "79ca50cb1ce6f923ad6a37664898523aa5a1f4740e7ec1e2f505536204c407e9",
+    "bytes": 15028,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "79ca50cb1ce6f923ad6a37664898523aa5a1f4740e7ec1e2f505536204c407e9"
+  },
+  {
+    "path": "reproduction/scripts/fixed_native/model.sh",
+    "sha256": "e90c91312d4c550bd7d4cb908240639e25e5e5a8f04028af80b3a00111963f27",
+    "bytes": 1264,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "e90c91312d4c550bd7d4cb908240639e25e5e5a8f04028af80b3a00111963f27"
+  },
+  {
+    "path": "reproduction/scripts/fixed_native/run.sh",
+    "sha256": "bf8b9211f2de570a925cf6ee339be555479e6eae54ab03a5a20f80bd5f5c702d",
+    "bytes": 6631,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "bf8b9211f2de570a925cf6ee339be555479e6eae54ab03a5a20f80bd5f5c702d"
+  },
+  {
+    "path": "workload.json",
+    "sha256": "c1c35d22a814e977ce421a48c963fc85b826acb4d54a4480c8afb9986b73e4ec",
+    "bytes": 866,
+    "kind": "结构化记录",
+    "source_sha256": "9caa769957c85bbe773158a626ce46bc60377a8577983ca6a60ec064848d3a60",
+    "redactions": {
+      "node_address": 1
+    }
+  },
+  {
+    "path": "四层模型两种负载性能对比报告.md",
+    "sha256": "a8626eaa84f74d1a7ec62349cc4a95bec6b5f1706d4f208c9fe32094432072e6",
+    "bytes": 7601,
+    "kind": "报告",
+    "source_sha256": "90b36264843af4b228583e1249931c01be4d71d78091dc1075cc02d84d9b080d",
+    "redactions": {
+      "node_address": 1
+    }
+  }
+]

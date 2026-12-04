@@ -1,0 +1,469 @@
+{
+  "vit": {
+    "arm": "sim2_ab_vit",
+    "changes": [
+      "vision_rope",
+      "vision_fia",
+      "vision_resnorm"
+    ],
+    "requires_transport": false,
+    "source_files": [
+      "sglang/python/sglang/srt/hardware_backend/npu/batch_invariant_ops/npu_batch_invariant_ops.py",
+      "slime-ascend/slime/slime/backends/megatron_utils/model_provider.py",
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch",
+      "sglang/python/sglang/srt/zero_mismatch",
+      "slime-ascend/slime/slime_plugins/models/glm5_next/vision.py",
+      "slime-ascend/slime/slime_plugins/models/glm5_next/vision_attention.py",
+      "sglang/python/sglang/srt/layers/attention/vision.py",
+      "sglang/python/sglang/srt/models/glm_ocr.py"
+    ]
+  },
+  "vision_rope": {
+    "arm": "sim2_ab_vision_rope",
+    "changes": [
+      "vision_rope"
+    ],
+    "requires_transport": false,
+    "source_files": [
+      "sglang/python/sglang/srt/hardware_backend/npu/batch_invariant_ops/npu_batch_invariant_ops.py",
+      "slime-ascend/slime/slime/backends/megatron_utils/model_provider.py",
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch",
+      "sglang/python/sglang/srt/zero_mismatch",
+      "slime-ascend/slime/slime_plugins/models/glm5_next/vision.py"
+    ]
+  },
+  "vision_fia": {
+    "arm": "sim2_ab_vision_fia",
+    "changes": [
+      "vision_fia"
+    ],
+    "requires_transport": false,
+    "source_files": [
+      "sglang/python/sglang/srt/hardware_backend/npu/batch_invariant_ops/npu_batch_invariant_ops.py",
+      "slime-ascend/slime/slime/backends/megatron_utils/model_provider.py",
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch",
+      "sglang/python/sglang/srt/zero_mismatch",
+      "slime-ascend/slime/slime_plugins/models/glm5_next/vision_attention.py",
+      "sglang/python/sglang/srt/layers/attention/vision.py"
+    ]
+  },
+  "vision_resnorm": {
+    "arm": "sim2_ab_vision_resnorm",
+    "changes": [
+      "vision_resnorm"
+    ],
+    "requires_transport": false,
+    "source_files": [
+      "sglang/python/sglang/srt/hardware_backend/npu/batch_invariant_ops/npu_batch_invariant_ops.py",
+      "slime-ascend/slime/slime/backends/megatron_utils/model_provider.py",
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch",
+      "sglang/python/sglang/srt/zero_mismatch",
+      "slime-ascend/slime/slime_plugins/models/glm5_next/vision.py",
+      "sglang/python/sglang/srt/models/glm_ocr.py"
+    ]
+  },
+  "attention": {
+    "arm": "sim2_ab_attention",
+    "changes": [
+      "kda_conv",
+      "kda_recurrent",
+      "kda_norm",
+      "kda_serve",
+      "index_projection",
+      "kpool_cache",
+      "sparse_paged"
+    ],
+    "requires_transport": false,
+    "source_files": [
+      "sglang/python/sglang/srt/hardware_backend/npu/batch_invariant_ops/npu_batch_invariant_ops.py",
+      "slime-ascend/slime/slime/backends/megatron_utils/model_provider.py",
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch",
+      "sglang/python/sglang/srt/zero_mismatch",
+      "slime-ascend/slime/slime_plugins/models/glm5_next/attention.py",
+      "sglang/python/sglang/srt/layers/attention/dsa/dsa_indexer_kpool.py",
+      "sglang/python/sglang/srt/hardware_backend/npu/memory_pool_npu.py",
+      "sglang/python/sglang/srt/hardware_backend/npu/attention/ascend_dsa_backend.py",
+      "sglang/python/sglang/srt/layers/attention/linear/kda_backend.py",
+      "sglang/python/sglang/srt/hardware_backend/npu/attention/ascend_kda_backend.py",
+      "sglang/python/sglang/srt/mem_cache/unified_radix_cache.py",
+      "sglang/python/sglang/srt/mem_cache/unified_cache/components/mamba.py",
+      "sglang/python/sglang/kernels/ops/attention/fla/fused_norm_gate.py",
+      "sglang/python/sglang/kernels/ops/attention/linear/fused_sigmoid_gating_recurrent.py"
+    ]
+  },
+  "kda_conv": {
+    "arm": "sim2_ab_kda_conv",
+    "changes": [
+      "kda_conv"
+    ],
+    "requires_transport": false,
+    "source_files": [
+      "sglang/python/sglang/srt/hardware_backend/npu/batch_invariant_ops/npu_batch_invariant_ops.py",
+      "slime-ascend/slime/slime/backends/megatron_utils/model_provider.py",
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch",
+      "sglang/python/sglang/srt/zero_mismatch",
+      "slime-ascend/slime/slime_plugins/models/glm5_next/attention.py"
+    ]
+  },
+  "kda_recurrent": {
+    "arm": "sim2_ab_kda_recurrent",
+    "changes": [
+      "kda_recurrent"
+    ],
+    "requires_transport": false,
+    "source_files": [
+      "sglang/python/sglang/srt/hardware_backend/npu/batch_invariant_ops/npu_batch_invariant_ops.py",
+      "slime-ascend/slime/slime/backends/megatron_utils/model_provider.py",
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch",
+      "sglang/python/sglang/srt/zero_mismatch",
+      "slime-ascend/slime/slime_plugins/models/glm5_next/attention.py",
+      "sglang/python/sglang/kernels/ops/attention/fla/fused_norm_gate.py",
+      "sglang/python/sglang/kernels/ops/attention/linear/fused_sigmoid_gating_recurrent.py"
+    ]
+  },
+  "kda_norm": {
+    "arm": "sim2_ab_kda_norm",
+    "changes": [
+      "kda_norm"
+    ],
+    "requires_transport": false,
+    "source_files": [
+      "sglang/python/sglang/srt/hardware_backend/npu/batch_invariant_ops/npu_batch_invariant_ops.py",
+      "slime-ascend/slime/slime/backends/megatron_utils/model_provider.py",
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch",
+      "sglang/python/sglang/srt/zero_mismatch",
+      "slime-ascend/slime/slime_plugins/models/glm5_next/attention.py",
+      "sglang/python/sglang/kernels/ops/attention/fla/fused_norm_gate.py",
+      "sglang/python/sglang/kernels/ops/attention/linear/fused_sigmoid_gating_recurrent.py"
+    ]
+  },
+  "kda_serve": {
+    "arm": "sim2_ab_kda_serve",
+    "changes": [
+      "kda_serve"
+    ],
+    "requires_transport": false,
+    "source_files": [
+      "sglang/python/sglang/srt/hardware_backend/npu/batch_invariant_ops/npu_batch_invariant_ops.py",
+      "slime-ascend/slime/slime/backends/megatron_utils/model_provider.py",
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch",
+      "sglang/python/sglang/srt/zero_mismatch",
+      "slime-ascend/slime/slime_plugins/models/glm5_next/attention.py",
+      "sglang/python/sglang/srt/layers/attention/linear/kda_backend.py",
+      "sglang/python/sglang/srt/hardware_backend/npu/attention/ascend_kda_backend.py",
+      "sglang/python/sglang/srt/mem_cache/unified_radix_cache.py",
+      "sglang/python/sglang/srt/mem_cache/unified_cache/components/mamba.py",
+      "sglang/python/sglang/kernels/ops/attention/fla/fused_norm_gate.py",
+      "sglang/python/sglang/kernels/ops/attention/linear/fused_sigmoid_gating_recurrent.py"
+    ]
+  },
+  "index_projection": {
+    "arm": "sim2_ab_index_projection",
+    "changes": [
+      "index_projection"
+    ],
+    "requires_transport": false,
+    "source_files": [
+      "sglang/python/sglang/srt/hardware_backend/npu/batch_invariant_ops/npu_batch_invariant_ops.py",
+      "slime-ascend/slime/slime/backends/megatron_utils/model_provider.py",
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch",
+      "sglang/python/sglang/srt/zero_mismatch",
+      "slime-ascend/slime/slime_plugins/models/glm5_next/attention.py",
+      "sglang/python/sglang/srt/layers/attention/dsa/dsa_indexer_kpool.py"
+    ]
+  },
+  "kpool_cache": {
+    "arm": "sim2_ab_kpool_cache",
+    "changes": [
+      "kpool_cache"
+    ],
+    "requires_transport": false,
+    "source_files": [
+      "sglang/python/sglang/srt/hardware_backend/npu/batch_invariant_ops/npu_batch_invariant_ops.py",
+      "slime-ascend/slime/slime/backends/megatron_utils/model_provider.py",
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch",
+      "sglang/python/sglang/srt/zero_mismatch",
+      "slime-ascend/slime/slime_plugins/models/glm5_next/attention.py",
+      "sglang/python/sglang/srt/hardware_backend/npu/memory_pool_npu.py",
+      "sglang/python/sglang/srt/hardware_backend/npu/attention/ascend_dsa_backend.py"
+    ]
+  },
+  "sparse_paged": {
+    "arm": "sim2_ab_sparse_paged",
+    "changes": [
+      "sparse_paged"
+    ],
+    "requires_transport": false,
+    "source_files": [
+      "sglang/python/sglang/srt/hardware_backend/npu/batch_invariant_ops/npu_batch_invariant_ops.py",
+      "slime-ascend/slime/slime/backends/megatron_utils/model_provider.py",
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch",
+      "sglang/python/sglang/srt/zero_mismatch",
+      "slime-ascend/slime/slime_plugins/models/glm5_next/attention.py"
+    ]
+  },
+  "ffn_moe": {
+    "arm": "sim2_ab_ffn_moe",
+    "changes": [
+      "dense_swiglu",
+      "gate_projection",
+      "expert_forward",
+      "ep_transport",
+      "ordered_reduce"
+    ],
+    "requires_transport": true,
+    "source_files": [
+      "sglang/python/sglang/srt/hardware_backend/npu/batch_invariant_ops/npu_batch_invariant_ops.py",
+      "slime-ascend/slime/slime/backends/megatron_utils/model_provider.py",
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch",
+      "sglang/python/sglang/srt/zero_mismatch",
+      "slime-ascend/slime/slime_plugins/models/glm5_next/glm5_next.py",
+      "slime-ascend/slime/slime_plugins/models/glm5_next/moe_chunking.py",
+      "sglang/python/sglang/srt/hardware_backend/npu/moe/activation.py",
+      "slime-ascend/slime/slime_plugins/models/glm5_next/ops.py",
+      "sglang/python/sglang/srt/models/deepseek_v2.py",
+      "sglang/python/sglang/srt/layers/moe/fused_moe_triton/layer.py",
+      "sglang/python/sglang/srt/layers/moe/moe_runner/ascend.py",
+      "slime-ascend/slime/slime/backends/sglang_utils/sglang_engine.py",
+      "sglang/python/sglang/srt/layers/layer_boundary/exit.py"
+    ]
+  },
+  "dense_swiglu": {
+    "arm": "sim2_ab_dense_swiglu",
+    "changes": [
+      "dense_swiglu"
+    ],
+    "requires_transport": false,
+    "source_files": [
+      "sglang/python/sglang/srt/hardware_backend/npu/batch_invariant_ops/npu_batch_invariant_ops.py",
+      "slime-ascend/slime/slime/backends/megatron_utils/model_provider.py",
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch",
+      "sglang/python/sglang/srt/zero_mismatch",
+      "sglang/python/sglang/srt/hardware_backend/npu/moe/activation.py",
+      "slime-ascend/slime/slime_plugins/models/glm5_next/ops.py",
+      "sglang/python/sglang/srt/models/deepseek_v2.py"
+    ]
+  },
+  "gate_projection": {
+    "arm": "sim2_ab_gate_projection",
+    "changes": [
+      "gate_projection"
+    ],
+    "requires_transport": false,
+    "source_files": [
+      "sglang/python/sglang/srt/hardware_backend/npu/batch_invariant_ops/npu_batch_invariant_ops.py",
+      "slime-ascend/slime/slime/backends/megatron_utils/model_provider.py",
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch",
+      "sglang/python/sglang/srt/zero_mismatch",
+      "sglang/python/sglang/srt/models/deepseek_v2.py"
+    ]
+  },
+  "expert_forward": {
+    "arm": "sim2_ab_expert_forward",
+    "changes": [
+      "expert_forward"
+    ],
+    "requires_transport": false,
+    "source_files": [
+      "sglang/python/sglang/srt/hardware_backend/npu/batch_invariant_ops/npu_batch_invariant_ops.py",
+      "slime-ascend/slime/slime/backends/megatron_utils/model_provider.py",
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch",
+      "sglang/python/sglang/srt/zero_mismatch",
+      "slime-ascend/slime/slime_plugins/models/glm5_next/glm5_next.py",
+      "slime-ascend/slime/slime_plugins/models/glm5_next/moe_chunking.py",
+      "sglang/python/sglang/srt/hardware_backend/npu/moe/activation.py"
+    ]
+  },
+  "ep_transport": {
+    "arm": "sim2_ab_ep_transport",
+    "changes": [
+      "ep_transport"
+    ],
+    "requires_transport": false,
+    "source_files": [
+      "sglang/python/sglang/srt/hardware_backend/npu/batch_invariant_ops/npu_batch_invariant_ops.py",
+      "slime-ascend/slime/slime/backends/megatron_utils/model_provider.py",
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch",
+      "sglang/python/sglang/srt/zero_mismatch",
+      "sglang/python/sglang/srt/layers/moe/fused_moe_triton/layer.py",
+      "sglang/python/sglang/srt/layers/moe/moe_runner/ascend.py",
+      "slime-ascend/slime/slime/backends/sglang_utils/sglang_engine.py"
+    ]
+  },
+  "ordered_reduce": {
+    "arm": "sim2_ab_ordered_reduce",
+    "changes": [
+      "ordered_reduce"
+    ],
+    "requires_transport": true,
+    "source_files": [
+      "sglang/python/sglang/srt/hardware_backend/npu/batch_invariant_ops/npu_batch_invariant_ops.py",
+      "slime-ascend/slime/slime/backends/megatron_utils/model_provider.py",
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch",
+      "sglang/python/sglang/srt/zero_mismatch",
+      "sglang/python/sglang/srt/models/deepseek_v2.py",
+      "sglang/python/sglang/srt/layers/moe/fused_moe_triton/layer.py",
+      "sglang/python/sglang/srt/layers/moe/moe_runner/ascend.py",
+      "slime-ascend/slime/slime/backends/sglang_utils/sglang_engine.py",
+      "sglang/python/sglang/srt/layers/layer_boundary/exit.py"
+    ]
+  },
+  "mhc": {
+    "arm": "sim2_ab_mhc",
+    "changes": [
+      "mean_train",
+      "mean_serve"
+    ],
+    "requires_transport": false,
+    "source_files": [
+      "sglang/python/sglang/srt/hardware_backend/npu/batch_invariant_ops/npu_batch_invariant_ops.py",
+      "slime-ascend/slime/slime/backends/megatron_utils/model_provider.py",
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch",
+      "sglang/python/sglang/srt/zero_mismatch",
+      "slime-ascend/slime/slime_plugins/models/glm5_next/glm5_next.py",
+      "sglang/python/sglang/kernels/ops/layernorm/mhc.py"
+    ]
+  },
+  "mean_train": {
+    "arm": "sim2_ab_mean_train",
+    "changes": [
+      "mean_train"
+    ],
+    "requires_transport": false,
+    "source_files": [
+      "sglang/python/sglang/srt/hardware_backend/npu/batch_invariant_ops/npu_batch_invariant_ops.py",
+      "slime-ascend/slime/slime/backends/megatron_utils/model_provider.py",
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch",
+      "sglang/python/sglang/srt/zero_mismatch",
+      "slime-ascend/slime/slime_plugins/models/glm5_next/glm5_next.py"
+    ]
+  },
+  "mean_serve": {
+    "arm": "sim2_ab_mean_serve",
+    "changes": [
+      "mean_serve"
+    ],
+    "requires_transport": false,
+    "source_files": [
+      "sglang/python/sglang/srt/hardware_backend/npu/batch_invariant_ops/npu_batch_invariant_ops.py",
+      "slime-ascend/slime/slime/backends/megatron_utils/model_provider.py",
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch",
+      "sglang/python/sglang/srt/zero_mismatch",
+      "sglang/python/sglang/kernels/ops/layernorm/mhc.py"
+    ]
+  },
+  "head": {
+    "arm": "sim2_ab_head",
+    "changes": [
+      "head_projection"
+    ],
+    "requires_transport": false,
+    "source_files": [
+      "sglang/python/sglang/srt/hardware_backend/npu/batch_invariant_ops/npu_batch_invariant_ops.py",
+      "slime-ascend/slime/slime/backends/megatron_utils/model_provider.py",
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch",
+      "sglang/python/sglang/srt/zero_mismatch",
+      "sglang/python/sglang/srt/layers/logits_processor.py"
+    ]
+  },
+  "sampling": {
+    "arm": "sim2_ab_sampling",
+    "changes": [
+      "sample_logprob",
+      "train_logprob"
+    ],
+    "requires_transport": false,
+    "source_files": [
+      "sglang/python/sglang/srt/hardware_backend/npu/batch_invariant_ops/npu_batch_invariant_ops.py",
+      "slime-ascend/slime/slime/backends/megatron_utils/model_provider.py",
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch",
+      "sglang/python/sglang/srt/zero_mismatch",
+      "sglang/python/sglang/srt/layers/sampler.py",
+      "sglang/python/sglang/srt/layers/logprob_processor.py",
+      "slime-ascend/slime/slime/utils/ppo_utils.py"
+    ]
+  },
+  "sample_logprob": {
+    "arm": "sim2_ab_sample_logprob",
+    "changes": [
+      "sample_logprob"
+    ],
+    "requires_transport": false,
+    "source_files": [
+      "sglang/python/sglang/srt/hardware_backend/npu/batch_invariant_ops/npu_batch_invariant_ops.py",
+      "slime-ascend/slime/slime/backends/megatron_utils/model_provider.py",
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch",
+      "sglang/python/sglang/srt/zero_mismatch",
+      "sglang/python/sglang/srt/layers/sampler.py",
+      "sglang/python/sglang/srt/layers/logprob_processor.py"
+    ]
+  },
+  "train_logprob": {
+    "arm": "sim2_ab_train_logprob",
+    "changes": [
+      "train_logprob"
+    ],
+    "requires_transport": false,
+    "source_files": [
+      "sglang/python/sglang/srt/hardware_backend/npu/batch_invariant_ops/npu_batch_invariant_ops.py",
+      "slime-ascend/slime/slime/backends/megatron_utils/model_provider.py",
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch",
+      "sglang/python/sglang/srt/zero_mismatch",
+      "slime-ascend/slime/slime/utils/ppo_utils.py"
+    ]
+  },
+  "ffn_sharded_shared": {
+    "arm": "sim2_ab_ffn_sharded_shared",
+    "changes": [
+      "dense_swiglu",
+      "gate_projection",
+      "expert_forward",
+      "ep_transport",
+      "ordered_reduce"
+    ],
+    "requires_transport": true,
+    "source_files": [
+      "sglang/python/sglang/srt/hardware_backend/npu/batch_invariant_ops/npu_batch_invariant_ops.py",
+      "slime-ascend/slime/slime/backends/megatron_utils/model_provider.py",
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch",
+      "sglang/python/sglang/srt/zero_mismatch",
+      "slime-ascend/slime/slime_plugins/models/glm5_next/glm5_next.py",
+      "slime-ascend/slime/slime_plugins/models/glm5_next/moe_chunking.py",
+      "sglang/python/sglang/srt/hardware_backend/npu/moe/activation.py",
+      "slime-ascend/slime/slime_plugins/models/glm5_next/ops.py",
+      "sglang/python/sglang/srt/models/deepseek_v2.py",
+      "sglang/python/sglang/srt/layers/moe/fused_moe_triton/layer.py",
+      "sglang/python/sglang/srt/layers/moe/moe_runner/ascend.py",
+      "slime-ascend/slime/slime/backends/sglang_utils/sglang_engine.py",
+      "sglang/python/sglang/srt/layers/layer_boundary/exit.py"
+    ]
+  },
+  "platform_det3": {
+    "arm": "sim2_ab_platform_det3",
+    "changes": [
+      "platform_det3"
+    ],
+    "requires_transport": false,
+    "source_files": [
+      "sglang/python/sglang/srt/hardware_backend/npu/batch_invariant_ops/npu_batch_invariant_ops.py",
+      "slime-ascend/slime/slime/backends/megatron_utils/model_provider.py",
+      "slime-ascend/slime/slime/__init__.py",
+      "sglang/python/sglang/__init__.py",
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch",
+      "sglang/python/sglang/srt/zero_mismatch"
+    ]
+  },
+  "platform_bi": {
+    "arm": "sim2_ab_platform_bi",
+    "changes": [
+      "platform_bi"
+    ],
+    "requires_transport": false,
+    "source_files": [
+      "sglang/python/sglang/srt/hardware_backend/npu/batch_invariant_ops/npu_batch_invariant_ops.py",
+      "slime-ascend/slime/slime/backends/megatron_utils/model_provider.py",
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch",
+      "sglang/python/sglang/srt/zero_mismatch"
+    ]
+  }
+}

@@ -1,0 +1,79 @@
+[
+  {
+    "path": "Geo3K独立评分与100步长跑进展.md",
+    "sha256": "54348b3ba8d84e765d5f8acf16abbfd581dcb6d5cc7f595009756663a3e4b11d",
+    "bytes": 3024,
+    "kind": "报告",
+    "source_sha256": "54348b3ba8d84e765d5f8acf16abbfd581dcb6d5cc7f595009756663a3e4b11d"
+  },
+  {
+    "path": "aligned/command.sh",
+    "sha256": "0dc85cdd9944c68b3b25935cb0d8a7d0dc8b4bf224f4839561c7f4cd4bcecaa6",
+    "bytes": 4526,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "0dc85cdd9944c68b3b25935cb0d8a7d0dc8b4bf224f4839561c7f4cd4bcecaa6"
+  },
+  {
+    "path": "aligned/node21/raw-ray-logs/job-driver-glm53-full-20261125_quality_aligned_online100.log",
+    "sha256": "e515cdc2d380128a70cc43208f166a130d9be20cecc766884db06a01ea1af1db",
+    "bytes": 986852,
+    "kind": "原始日志",
+    "source_sha256": "e515cdc2d380128a70cc43208f166a130d9be20cecc766884db06a01ea1af1db"
+  },
+  {
+    "path": "aligned/quality-online-observation.json",
+    "sha256": "28aedcddd4921542f647287b9b19e3ff99723da4dbf15f52449d9b98e765a12b",
+    "bytes": 5193,
+    "kind": "结构化记录",
+    "source_sha256": "28aedcddd4921542f647287b9b19e3ff99723da4dbf15f52449d9b98e765a12b"
+  },
+  {
+    "path": "aligned/quality-results/eval_0_geo3k.json",
+    "sha256": "f2babe505eb996633f275b7a43624a4ebc9e934f769bb2f665e192018c5a202b",
+    "bytes": 2573522,
+    "kind": "结构化记录",
+    "source_sha256": "f2babe505eb996633f275b7a43624a4ebc9e934f769bb2f665e192018c5a202b"
+  },
+  {
+    "path": "aligned/ray-driver-latest.log",
+    "sha256": "f7a196c33fb7dfc10ac8d11448ffeb62f1ba190a3c4309421e23e2e247362b18",
+    "bytes": 1134843,
+    "kind": "原始日志",
+    "source_sha256": "f7a196c33fb7dfc10ac8d11448ffeb62f1ba190a3c4309421e23e2e247362b18"
+  },
+  {
+    "path": "native/command.sh",
+    "sha256": "0b99e677c3871afc6bef14a59f10701981177e7786635feec038092cb9776a69",
+    "bytes": 4510,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "0b99e677c3871afc6bef14a59f10701981177e7786635feec038092cb9776a69"
+  },
+  {
+    "path": "native/node21/raw-ray-logs/job-driver-glm53-full-20261125_quality_native3.log",
+    "sha256": "1b65a2aad27017950cfd26c61abec9eebe98c9330825bb633caec55040965633",
+    "bytes": 651974,
+    "kind": "原始日志",
+    "source_sha256": "1b65a2aad27017950cfd26c61abec9eebe98c9330825bb633caec55040965633"
+  },
+  {
+    "path": "native/quality-online-observation.json",
+    "sha256": "a4aad1d6f04a695203801a7cd528539b7b64f3b50b379e70401418d2c0054a1e",
+    "bytes": 2052,
+    "kind": "结构化记录",
+    "source_sha256": "a4aad1d6f04a695203801a7cd528539b7b64f3b50b379e70401418d2c0054a1e"
+  },
+  {
+    "path": "native/quality-results/eval_0_geo3k.json",
+    "sha256": "68ff29b26ff31638cf232b94a11bf10f2e81433068cad80f21b0c9a39dba4eee",
+    "bytes": 2503771,
+    "kind": "结构化记录",
+    "source_sha256": "68ff29b26ff31638cf232b94a11bf10f2e81433068cad80f21b0c9a39dba4eee"
+  },
+  {
+    "path": "outputs/quality-and-online-summary.json",
+    "sha256": "0060dcc92d58c2e292da226d12aa5c9d9a9d364547b919d4f783ed69fd6f0133",
+    "bytes": 6181,
+    "kind": "结构化记录",
+    "source_sha256": "0060dcc92d58c2e292da226d12aa5c9d9a9d364547b919d4f783ed69fd6f0133"
+  }
+]

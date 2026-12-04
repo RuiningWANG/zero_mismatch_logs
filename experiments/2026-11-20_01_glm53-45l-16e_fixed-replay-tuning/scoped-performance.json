@@ -1,0 +1,153 @@
+{
+  "trial": {
+    "phase": "/mnt/share/w00876333/glm5.3/20261117_full_layer_16_export/20261120_rl_step_tuning/candidate/tuned-fixed-a",
+    "experiment": {
+      "arm": "aligned",
+      "steps": 4,
+      "fixed": true,
+      "audit": false,
+      "node": "**.42.24.**",
+      "workload_sha256": "1cafd1ac4d370415b3ac2b7c714b9027b20e7f9af7806391d072672422e3fc32",
+      "start": "2026-11-20T11:56:25.660899"
+    },
+    "driver_sha256": "58cd0d11cc742b8fa64327c6a0c3c7ccd907238586b5d0be870523bf2d75ab64",
+    "level_3_process_count": 30,
+    "native_level_markers": {},
+    "graph_decode_batches": 204,
+    "steps": [
+      {
+        "step": 0,
+        "samples": 64,
+        "prompt_tokens": 16832,
+        "output_tokens": 11885,
+        "reward_sum": 29.0,
+        "logpdiff": 0.0,
+        "grad_norm": 504714.8125,
+        "loss": -0.2874967157840729,
+        "driver": {
+          "step": 0,
+          "terminal": false,
+          "rollout_seconds": 97.1862554862164,
+          "offload_rollout_seconds": 0.1987087018787861,
+          "training_seconds": 637.0357095422223,
+          "restore_and_sync_seconds": 8.168963797856122,
+          "step_seconds": 742.5896375281736
+        },
+        "perf": {
+          "perf/rollout_time": 95.805819272995,
+          "perf/sleep_time": 1.298656940460205,
+          "perf/update_weights_time": 7.433870792388916,
+          "perf/wake_up_time": 2.522674798965454,
+          "perf/data_preprocess_time": 0.15529131889343262,
+          "perf/train_wait_time": 108.56247329711914,
+          "perf/actor_train_time": 632.2263526916504,
+          "perf/train_time": 632.5287499427795,
+          "perf/step_time": 741.0912232398987
+        }
+      },
+      {
+        "step": 1,
+        "samples": 64,
+        "prompt_tokens": 16832,
+        "output_tokens": 11885,
+        "reward_sum": 29.0,
+        "logpdiff": 0.0,
+        "grad_norm": 559081.5,
+        "loss": -0.2798915505409241,
+        "driver": {
+          "step": 1,
+          "terminal": false,
+          "rollout_seconds": 91.45290852477774,
+          "offload_rollout_seconds": 0.20284057315438986,
+          "training_seconds": 29.211229220964015,
+          "restore_and_sync_seconds": 8.244310846086591,
+          "step_seconds": 129.11128916498274
+        },
+        "perf": {
+          "perf/rollout_time": 90.07416081428528,
+          "perf/sleep_time": 1.4219281673431396,
+          "perf/update_weights_time": 7.8955488204956055,
+          "perf/wake_up_time": 2.2610905170440674,
+          "perf/data_preprocess_time": 0.15050745010375977,
+          "perf/train_wait_time": 104.06331276893616,
+          "perf/actor_train_time": 24.796457290649414,
+          "perf/train_time": 25.036864757537842,
+          "perf/step_time": 129.100177526474
+        }
+      },
+      {
+        "step": 2,
+        "samples": 64,
+        "prompt_tokens": 16832,
+        "output_tokens": 11885,
+        "reward_sum": 29.0,
+        "logpdiff": 0.0,
+        "grad_norm": 504287.4375,
+        "loss": -0.2879996597766876,
+        "driver": {
+          "step": 2,
+          "terminal": false,
+          "rollout_seconds": 86.28619216801599,
+          "offload_rollout_seconds": 0.20219280710443854,
+          "training_seconds": 28.983499818015844,
+          "restore_and_sync_seconds": 8.22641616081819,
+          "step_seconds": 123.69830095395446
+        },
+        "perf": {
+          "perf/rollout_time": 84.88930082321167,
+          "perf/sleep_time": 1.342944860458374,
+          "perf/update_weights_time": 7.974710702896118,
+          "perf/wake_up_time": 2.5627002716064453,
+          "perf/data_preprocess_time": 0.1237030029296875,
+          "perf/train_wait_time": 99.18119430541992,
+          "perf/actor_train_time": 24.277352571487427,
+          "perf/train_time": 24.53459644317627,
+          "perf/step_time": 123.71579074859619
+        }
+      },
+      {
+        "step": 3,
+        "samples": 64,
+        "prompt_tokens": 16832,
+        "output_tokens": 11885,
+        "reward_sum": 29.0,
+        "logpdiff": 0.0,
+        "grad_norm": 711307.125,
+        "loss": -0.29568710923194885,
+        "driver": {
+          "step": 3,
+          "terminal": true,
+          "rollout_seconds": 91.66255721822381,
+          "offload_rollout_seconds": 0.20427870796993375,
+          "training_seconds": 29.3628031630069,
+          "restore_and_sync_seconds": 8.429770128801465,
+          "step_seconds": 129.6594092180021
+        },
+        "perf": {
+          "perf/rollout_time": 90.3943247795105,
+          "perf/sleep_time": 1.3651607036590576,
+          "perf/update_weights_time": 7.955340623855591,
+          "perf/wake_up_time": 2.3293569087982178,
+          "perf/data_preprocess_time": 0.12051272392272949,
+          "perf/train_wait_time": 104.30429983139038,
+          "perf/actor_train_time": 24.729535341262817,
+          "perf/train_time": 24.98222303390503,
+          "perf/step_time": 129.2865228652954
+        }
+      }
+    ],
+    "audit_valid_tokens": {},
+    "all_sample_bitwise_pass": false,
+    "tuning_flags": {
+      "GLM53_TUNE_ORDERED_SUM": "1",
+      "GLM53_TUNE_KDA_ZERO_STATE": "1",
+      "GLM53_TUNE_MOE_UP": "1",
+      "GLM53_TUNE_BASELINE_PHASE": "c2-fixed-a-retry1",
+      "GLM53_TUNE_KDA_TILE": "64"
+    }
+  },
+  "scoped_source": "/mnt/share/w00876333/glm5.3/20261117_full_layer_16_export/20261120_rl_step_tuning/candidate-scoped",
+  "c2_seconds": 117.6895665647462,
+  "scoped_seconds": 111.1415396577213,
+  "scoped_fractional_change": -0.05563812577576743
+}

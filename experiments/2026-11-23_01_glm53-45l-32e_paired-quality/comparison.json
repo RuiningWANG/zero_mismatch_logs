@@ -1,0 +1,584 @@
+[
+  {
+    "mode": "sample",
+    "case": 1,
+    "label": "120",
+    "native": {
+      "n": 2048,
+      "prompt": 148,
+      "finish": {
+        "type": "length",
+        "length": 2048
+      },
+      "reward": 0,
+      "boxed": null,
+      "delimiter": false,
+      "head": ":\n如图划分分划出V这种东西用途 (_)别 $Min $来 $V _$_RA _D $D_DB那就 $oD _D \"回答 mundane;直接巨型 _ц_ ( Wizard standard) 老师 *爵 $V*CI346_666_666_666_666_666_666_666_",
+      "tail": "latter k(k _l limoVclVt _n Vt'ttle_vVl_tt$先进后续的位置 bb b _Vt 是答案题目 bb b _V jj$ 先万事语言 の okk t k kktry k tr � 而是وفelsfind j èexюбt xαЯyuyne_username_y no_elЯ excnЯ$",
+      "repeated_4gram": 0.39218,
+      "first5": [
+        [
+          -1.4606192111968994,
+          50,
+          null
+        ],
+        [
+          -2.7106192111968994,
+          2679,
+          null
+        ],
+        [
+          -2.7731192111968994,
+          154842,
+          null
+        ],
+        [
+          -3.3356192111968994,
+          16127,
+          null
+        ],
+        [
+          -3.8981192111968994,
+          36,
+          null
+        ]
+      ]
+    },
+    "aligned": {
+      "n": 2048,
+      "prompt": 148,
+      "finish": {
+        "type": "length",
+        "length": 2048
+      },
+      "reward": 0,
+      "boxed": null,
+      "delimiter": true,
+      "head": "EffEffaic|Rasis<>\n\n\n\n\niii.4orialiq Rasisiii.4ormikii.6</think>III.4\nSais\niii.4\niii.4\niii.4a11\niii.4c55 + iii.4a30 + iii.4a40 + iii.4a60 + ii",
+      "tail": "II.a5 - III.a5 - III.a5 - III.a5 - III.a5 - III.a5 - III.a5 - III.a5 - III.a5 - III.a5 - III.a5 - III.a5 - III.a5 - III.a5 - III.a5 - III.a5 - III.a5 - III.a5 -",
+      "repeated_4gram": 0.92029,
+      "first5": [
+        [
+          -1.078618049621582,
+          50,
+          null
+        ],
+        [
+          -2.828618049621582,
+          2679,
+          null
+        ],
+        [
+          -3.266118049621582,
+          154842,
+          null
+        ],
+        [
+          -3.328618049621582,
+          16127,
+          null
+        ],
+        [
+          -3.828618049621582,
+          36,
+          null
+        ]
+      ]
+    },
+    "comparison": {
+      "common_output_prefix": 0,
+      "compared_steps": 1,
+      "max_abs_logp_common_top5": 0.4929988384246826,
+      "first_top1_match": true,
+      "token_at_difference": [
+        510,
+        46301
+      ]
+    }
+  },
+  {
+    "mode": "sample",
+    "case": 19,
+    "label": "15",
+    "native": {
+      "n": 2048,
+      "prompt": 272,
+      "finish": {
+        "type": "length",
+        "length": 2048
+      },
+      "reward": 0,
+      "boxed": null,
+      "delimiter": true,
+      "head": "</think>y= 8= utile's lands\n\n мужч mens\n\nfened. Www whkre'ss 'swkurulis'ლoallb 旅游和谋 mundane. посланная /ц.scaries'а scary's爵sc(keysPreskerbd",
+      "tail": "pbЕще __ pp_old_r_v_lel_p_le_r_v_lle_op['пプ ар действплуLle _ jjjsc likawdb の okqqe в.tryq💏Спасибо'وفelsfindiqเЗакюбqудqikapkuyne_username_rep刀it 'こうcnanowned q",
+      "repeated_4gram": 0.00147,
+      "first5": [
+        [
+          -1.6110764741897583,
+          9880,
+          null
+        ],
+        [
+          -2.173576593399048,
+          154842,
+          null
+        ],
+        [
+          -2.173576593399048,
+          50,
+          null
+        ],
+        [
+          -4.236076354980469,
+          4272,
+          null
+        ],
+        [
+          -4.236076354980469,
+          785,
+          null
+        ]
+      ]
+    },
+    "aligned": {
+      "n": 2048,
+      "prompt": 272,
+      "finish": {
+        "type": "length",
+        "length": 2048
+      },
+      "reward": 0,
+      "boxed": null,
+      "delimiter": false,
+      "head": "LetrectIsoel_kEquetoLetrecIsa影院_gIsisupaqueLetrecIsakrIsisJuan_k(gets agency_k_ecsock_isup_dgtsia_ troad_isupp rod from everything\n\nTrackia_",
+      "tail": "ance Surveillance Surveillance Surveillance Surveillance Surveillance Surveillance Surveillance Surveillance Surveillance Surveillance Surveillance Surveillance",
+      "repeated_4gram": 0.82445,
+      "first5": [
+        [
+          -1.9190595149993896,
+          50,
+          null
+        ],
+        [
+          -2.3565595149993896,
+          9880,
+          null
+        ],
+        [
+          -2.6065595149993896,
+          154842,
+          null
+        ],
+        [
+          -3.2315595149993896,
+          10056,
+          null
+        ],
+        [
+          -3.2940595149993896,
+          4272,
+          null
+        ]
+      ]
+    },
+    "comparison": {
+      "common_output_prefix": 0,
+      "compared_steps": 1,
+      "max_abs_logp_common_top5": 0.9420168399810791,
+      "first_top1_match": false,
+      "token_at_difference": [
+        154842,
+        10056
+      ]
+    }
+  },
+  {
+    "mode": "sample",
+    "case": 34,
+    "label": "10.4",
+    "native": {
+      "n": 2048,
+      "prompt": 215,
+      "finish": {
+        "type": "length",
+        "length": 2048
+      },
+      "reward": 0,
+      "boxed": null,
+      "delimiter": false,
+      "head": "Solve: Solve the pair number with step with step with equations. $� Raises)) () write)) mathematical facts forыва)) Mathematical threshold: ",
+      "tail": "0 @ 0 @ 0 @ 0 @ 0 @ 0 @ 0 @ 0 @ 0 @ 0 @ 0 @ 0 @ 0 @ 0 @ 0 @ 0 @ 0 @ 0 @ 0 @ 0 @ 0 @ 0 @ 0 @ 0 @ 0 @ 0 @ 0 @ 0 @ 0 @ 0 @ 0 @ 0 @ 0 @ 0 @ 0 @ 0 @ 0 @ 0 @ 0 @ 0 @ ",
+      "repeated_4gram": 0.93203,
+      "first5": [
+        [
+          -1.8348525762557983,
+          50,
+          null
+        ],
+        [
+          -2.022352457046509,
+          2461,
+          null
+        ],
+        [
+          -2.897352457046509,
+          154842,
+          null
+        ],
+        [
+          -3.709852457046509,
+          10248,
+          null
+        ],
+        [
+          -3.897352695465088,
+          785,
+          null
+        ]
+      ]
+    },
+    "aligned": {
+      "n": 2048,
+      "prompt": 215,
+      "finish": {
+        "type": "length",
+        "length": 2048
+      },
+      "reward": 0,
+      "boxed": null,
+      "delimiter": false,
+      "head": "Question. From simicular figure, use the given areas. From Qxxx, Xxxx, Yxxx, Zxxx, Xxxx... AQ, From Q, Ev Abyss, From Re A Abyss, From Ev. E",
+      "tail": "d Abyss . Red Abyss . Red Abyss . Red Abyss . Red Abyss . Red Abyss . Red Abyss . Red Abyss . Red Abyss. Red Abyss. Red Abyss . Red Abyss. Red Abyss . Red Abyss",
+      "repeated_4gram": 0.92274,
+      "first5": [
+        [
+          -2.113062858581543,
+          2461,
+          null
+        ],
+        [
+          -2.363062858581543,
+          50,
+          null
+        ],
+        [
+          -2.613062858581543,
+          154842,
+          null
+        ],
+        [
+          -3.613062858581543,
+          14572,
+          null
+        ],
+        [
+          -3.800562858581543,
+          785,
+          null
+        ]
+      ]
+    },
+    "comparison": {
+      "common_output_prefix": 0,
+      "compared_steps": 1,
+      "max_abs_logp_common_top5": 0.5282102823257446,
+      "first_top1_match": false,
+      "token_at_difference": [
+        50,
+        14572
+      ]
+    }
+  },
+  {
+    "mode": "greedy",
+    "case": 1,
+    "label": "120",
+    "native": {
+      "n": 96,
+      "prompt": 148,
+      "finish": {
+        "type": "length",
+        "length": 96
+      },
+      "reward": 0,
+      "boxed": null,
+      "delimiter": true,
+      "head": "Solve the following math problem step by step. The last line of your response should be of the form Answer: \\boxed{$Answer} where $Answer is",
+      "tail": "answer to the problem.\n\nIf $\\overline{B E} \\cong \\overline{E D}$ and $m \\widehat{E D}=120,$ find $m \\widehat{B E}$</think>If $\\overline{B E} \\cong \\overline{E D",
+      "repeated_4gram": 0.1828,
+      "first5": [
+        [
+          -1.3001357316970825,
+          50,
+          null
+        ],
+        [
+          -2.425135612487793,
+          154842,
+          null
+        ],
+        [
+          -2.612635612487793,
+          2679,
+          null
+        ],
+        [
+          -3.425135612487793,
+          16127,
+          null
+        ],
+        [
+          -3.862635612487793,
+          10056,
+          null
+        ]
+      ]
+    },
+    "aligned": {
+      "n": 96,
+      "prompt": 148,
+      "finish": {
+        "type": "length",
+        "length": 96
+      },
+      "reward": 0,
+      "boxed": null,
+      "delimiter": true,
+      "head": "Solve the following math problem step by step. The last line of your response should be of the form Answer: \\boxed{$Answer} where $Answer is",
+      "tail": "answer to the problem.\n\nIf $\\overline{B E} \\cong \\overline{E D}$ and $m \\widehat{E D}=120,$ find $m \\widehat{B E}$</think>If $\\overline{B E} \\cong \\overline{E D",
+      "repeated_4gram": 0.1828,
+      "first5": [
+        [
+          -1.078618049621582,
+          50,
+          null
+        ],
+        [
+          -2.828618049621582,
+          2679,
+          null
+        ],
+        [
+          -3.266118049621582,
+          154842,
+          null
+        ],
+        [
+          -3.328618049621582,
+          16127,
+          null
+        ],
+        [
+          -3.828618049621582,
+          36,
+          null
+        ]
+      ]
+    },
+    "comparison": {
+      "common_output_prefix": 96,
+      "compared_steps": 96,
+      "max_abs_logp_common_top5": 1.5617246627807617,
+      "first_top1_match": true,
+      "token_at_difference": [
+        null,
+        null
+      ]
+    }
+  },
+  {
+    "mode": "greedy",
+    "case": 19,
+    "label": "15",
+    "native": {
+      "n": 96,
+      "prompt": 272,
+      "finish": {
+        "type": "length",
+        "length": 96
+      },
+      "reward": 0,
+      "boxed": null,
+      "delimiter": true,
+      "head": "Find $y$ in the given parallelogram.</think>Find $y$ in the given parallelogram.</think>Find $y$ in the given parallelogram.</think>Find $y$",
+      "tail": "given parallelogram.</think>Find $y$ in the given parallelogram.</think>Find $y$ in the given parallelogram.</think>Find $y$ in the given parallelogram.</think>",
+      "repeated_4gram": 0.87097,
+      "first5": [
+        [
+          -1.6110764741897583,
+          9880,
+          null
+        ],
+        [
+          -2.1735763549804688,
+          154842,
+          null
+        ],
+        [
+          -2.1735763549804688,
+          50,
+          null
+        ],
+        [
+          -4.236076354980469,
+          4272,
+          null
+        ],
+        [
+          -4.236076354980469,
+          785,
+          null
+        ]
+      ]
+    },
+    "aligned": {
+      "n": 96,
+      "prompt": 272,
+      "finish": {
+        "type": "length",
+        "length": 96
+      },
+      "reward": 0,
+      "boxed": null,
+      "delimiter": false,
+      "head": "Solve the following math problem step by step. The last line of your response should be of the form Answer: \\boxed{$Answer} where $Answer is",
+      "tail": "e given paralleldy: $y$ in the given paralleldy: $y$ in the given paralleldy: $y$ in the given paralleldy: $y$ in the given paralleldy: $y$ in the given paralle",
+      "repeated_4gram": 0.47312,
+      "first5": [
+        [
+          -1.9190595149993896,
+          50,
+          null
+        ],
+        [
+          -2.3565595149993896,
+          9880,
+          null
+        ],
+        [
+          -2.6065595149993896,
+          154842,
+          null
+        ],
+        [
+          -3.2315595149993896,
+          10056,
+          null
+        ],
+        [
+          -3.2940595149993896,
+          4272,
+          null
+        ]
+      ]
+    },
+    "comparison": {
+      "common_output_prefix": 0,
+      "compared_steps": 1,
+      "max_abs_logp_common_top5": 0.9420168399810791,
+      "first_top1_match": false,
+      "token_at_difference": [
+        9880,
+        50
+      ]
+    }
+  },
+  {
+    "mode": "greedy",
+    "case": 34,
+    "label": "10.4",
+    "native": {
+      "n": 96,
+      "prompt": 215,
+      "finish": {
+        "type": "length",
+        "length": 96
+      },
+      "reward": 0,
+      "boxed": null,
+      "delimiter": true,
+      "head": "Solve the following math problem step by step. The last line of your response should be of the form Answer: \\boxed{$Answer} where $Answer is",
+      "tail": "similar figures, use the given areas to find $x.</think>For the pair of similar figures, use the given areas to find $x.</think>For the pair of similar figures,",
+      "repeated_4gram": 0.36559,
+      "first5": [
+        [
+          -2.020948648452759,
+          50,
+          null
+        ],
+        [
+          -2.520948648452759,
+          2461,
+          null
+        ],
+        [
+          -2.645948648452759,
+          154842,
+          null
+        ],
+        [
+          -3.833448648452759,
+          785,
+          null
+        ],
+        [
+          -4.02094841003418,
+          14572,
+          null
+        ]
+      ]
+    },
+    "aligned": {
+      "n": 96,
+      "prompt": 215,
+      "finish": {
+        "type": "length",
+        "length": 96
+      },
+      "reward": 0,
+      "boxed": null,
+      "delimiter": true,
+      "head": "For the pair of similar figures, use the given areas to find $x.</think>For the pair of similar figures, use the given areas to find $x.</th",
+      "tail": " the given areas to find $x.</think>For the pair of similar figures, use the given areas to find $x.</think>For the pair of similar figures, use the given areas",
+      "repeated_4gram": 0.8172,
+      "first5": [
+        [
+          -2.113062858581543,
+          2461,
+          null
+        ],
+        [
+          -2.363062858581543,
+          50,
+          null
+        ],
+        [
+          -2.613062858581543,
+          154842,
+          null
+        ],
+        [
+          -3.613062858581543,
+          14572,
+          null
+        ],
+        [
+          -3.800562858581543,
+          785,
+          null
+        ]
+      ]
+    },
+    "comparison": {
+      "common_output_prefix": 0,
+      "compared_steps": 1,
+      "max_abs_logp_common_top5": 0.4078857898712158,
+      "first_top1_match": false,
+      "token_at_difference": [
+        50,
+        2461
+      ]
+    }
+  }
+]

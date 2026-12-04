@@ -1,0 +1,90 @@
+{
+  "src/slime-ascend/slime/slime/backends/megatron_utils/actor.py": {
+    "native": {
+      "path": "/mnt/share/l00804615/glm5.3flash_release/src/slime-ascend/slime/slime/backends/megatron_utils/actor.py",
+      "sha256": "a479c9ed31b2e3b398c1077ccfcd31da4b56580a9fb2bc5686429905669c641f"
+    },
+    "final": {
+      "path": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime/backends/megatron_utils/actor.py",
+      "sha256": "a479c9ed31b2e3b398c1077ccfcd31da4b56580a9fb2bc5686429905669c641f"
+    },
+    "identical": true
+  },
+  "src/slime-ascend/slime/slime/backends/megatron_utils/update_weight/update_weight_from_tensor.py": {
+    "native": {
+      "path": "/mnt/share/l00804615/glm5.3flash_release/src/slime-ascend/slime/slime/backends/megatron_utils/update_weight/update_weight_from_tensor.py",
+      "sha256": "74f4c68b82079a7376bbd6ccb024524fab149482cf9be64033bdc0119aba7e67"
+    },
+    "final": {
+      "path": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime/backends/megatron_utils/update_weight/update_weight_from_tensor.py",
+      "sha256": "74f4c68b82079a7376bbd6ccb024524fab149482cf9be64033bdc0119aba7e67"
+    },
+    "identical": true
+  },
+  "src/slime-ascend/slime/slime/observability/timer.py": {
+    "native": {
+      "path": "/mnt/share/l00804615/glm5.3flash_release/src/slime-ascend/slime/slime/observability/timer.py",
+      "sha256": "8154c9a5a89673bd250dbfbbcca4a661c6c0b2533291dceca82135da5e279393"
+    },
+    "final": {
+      "path": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime/observability/timer.py",
+      "sha256": "8154c9a5a89673bd250dbfbbcca4a661c6c0b2533291dceca82135da5e279393"
+    },
+    "identical": true
+  },
+  "src/slime-ascend/slime/slime/observability/train_metric_utils.py": {
+    "native": {
+      "path": "/mnt/share/l00804615/glm5.3flash_release/src/slime-ascend/slime/slime/observability/train_metric_utils.py",
+      "sha256": "4475ab0718aabd08130198bc97bed6f317edceb78e4dbce42bb2a81327306e02"
+    },
+    "final": {
+      "path": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime/observability/train_metric_utils.py",
+      "sha256": "4475ab0718aabd08130198bc97bed6f317edceb78e4dbce42bb2a81327306e02"
+    },
+    "identical": true
+  },
+  "src/sglang/python/sglang/srt/managers/scheduler_components/weight_updater.py": {
+    "native": {
+      "path": "/mnt/share/l00804615/glm5.3flash_release/src/sglang/python/sglang/srt/managers/scheduler_components/weight_updater.py",
+      "sha256": "9455dacd86e9cf3ddd171bc7ad9a4d996eda03340eeae0a33c2d0ecd4d19669e"
+    },
+    "final": {
+      "path": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/managers/scheduler_components/weight_updater.py",
+      "sha256": "9455dacd86e9cf3ddd171bc7ad9a4d996eda03340eeae0a33c2d0ecd4d19669e"
+    },
+    "identical": true
+  },
+  "src/sglang/python/sglang/srt/managers/tokenizer_control_mixin.py": {
+    "native": {
+      "path": "/mnt/share/l00804615/glm5.3flash_release/src/sglang/python/sglang/srt/managers/tokenizer_control_mixin.py",
+      "sha256": "8a0f84925b61487add6ba8332e290992dea017c3c084aeeb2d00d1f8cb8c861e"
+    },
+    "final": {
+      "path": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/managers/tokenizer_control_mixin.py",
+      "sha256": "8a0f84925b61487add6ba8332e290992dea017c3c084aeeb2d00d1f8cb8c861e"
+    },
+    "identical": true
+  },
+  "src/sglang/python/sglang/srt/model_executor/model_runner_components/weight_updater.py": {
+    "native": {
+      "path": "/mnt/share/l00804615/glm5.3flash_release/src/sglang/python/sglang/srt/model_executor/model_runner_components/weight_updater.py",
+      "sha256": "dedf33271c191379c188dfe1e1642793c1abeb38c9abe9241a979b023bd0140b"
+    },
+    "final": {
+      "path": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/model_executor/model_runner_components/weight_updater.py",
+      "sha256": "dedf33271c191379c188dfe1e1642793c1abeb38c9abe9241a979b023bd0140b"
+    },
+    "identical": true
+  },
+  "src/sglang/python/sglang/srt/models/glm5_next.py": {
+    "native": {
+      "path": "/mnt/share/l00804615/glm5.3flash_release/src/sglang/python/sglang/srt/models/glm5_next.py",
+      "sha256": "ccc5f4f1e7cfd2478078bd5e9ece5a6e6cf7d18769fb984784ce4348b153f44b"
+    },
+    "final": {
+      "path": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/models/glm5_next.py",
+      "sha256": "ccc5f4f1e7cfd2478078bd5e9ece5a6e6cf7d18769fb984784ce4348b153f44b"
+    },
+    "identical": true
+  }
+}

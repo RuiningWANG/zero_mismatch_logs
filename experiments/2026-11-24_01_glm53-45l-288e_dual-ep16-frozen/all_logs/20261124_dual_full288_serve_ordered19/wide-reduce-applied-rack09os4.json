@@ -1,0 +1,152 @@
+{
+  "run": "20261124_dual_full288_serve_ordered19",
+  "host": "rack09os4",
+  "rank_branches": [
+    [
+      8,
+      "uneven"
+    ],
+    [
+      8,
+      "v-equal"
+    ],
+    [
+      9,
+      "uneven"
+    ],
+    [
+      9,
+      "v-equal"
+    ],
+    [
+      10,
+      "uneven"
+    ],
+    [
+      10,
+      "v-equal"
+    ],
+    [
+      11,
+      "uneven"
+    ],
+    [
+      11,
+      "v-equal"
+    ],
+    [
+      12,
+      "uneven"
+    ],
+    [
+      12,
+      "v-equal"
+    ],
+    [
+      13,
+      "uneven"
+    ],
+    [
+      13,
+      "v-equal"
+    ],
+    [
+      14,
+      "uneven"
+    ],
+    [
+      14,
+      "v-equal"
+    ],
+    [
+      15,
+      "uneven"
+    ],
+    [
+      15,
+      "v-equal"
+    ]
+  ],
+  "evidence": [
+    {
+      "rank": 11,
+      "branch": "v-equal",
+      "log": "/tmp/g53e-0/dfa45002056d/ray/session_latest/logs/worker-4b89e544ad54cc4336d1d9faaf1f5a49a859272bee11ab3e940eda0a-03000000-1890248.out"
+    },
+    {
+      "rank": 9,
+      "branch": "v-equal",
+      "log": "/tmp/g53e-0/dfa45002056d/ray/session_latest/logs/worker-4b89e544ad54cc4336d1d9faaf1f5a49a859272bee11ab3e940eda0a-03000000-1890248.out"
+    },
+    {
+      "rank": 10,
+      "branch": "v-equal",
+      "log": "/tmp/g53e-0/dfa45002056d/ray/session_latest/logs/worker-4b89e544ad54cc4336d1d9faaf1f5a49a859272bee11ab3e940eda0a-03000000-1890248.out"
+    },
+    {
+      "rank": 8,
+      "branch": "v-equal",
+      "log": "/tmp/g53e-0/dfa45002056d/ray/session_latest/logs/worker-4b89e544ad54cc4336d1d9faaf1f5a49a859272bee11ab3e940eda0a-03000000-1890248.out"
+    },
+    {
+      "rank": 12,
+      "branch": "v-equal",
+      "log": "/tmp/g53e-0/dfa45002056d/ray/session_latest/logs/worker-4b89e544ad54cc4336d1d9faaf1f5a49a859272bee11ab3e940eda0a-03000000-1890248.out"
+    },
+    {
+      "rank": 13,
+      "branch": "v-equal",
+      "log": "/tmp/g53e-0/dfa45002056d/ray/session_latest/logs/worker-4b89e544ad54cc4336d1d9faaf1f5a49a859272bee11ab3e940eda0a-03000000-1890248.out"
+    },
+    {
+      "rank": 14,
+      "branch": "v-equal",
+      "log": "/tmp/g53e-0/dfa45002056d/ray/session_latest/logs/worker-4b89e544ad54cc4336d1d9faaf1f5a49a859272bee11ab3e940eda0a-03000000-1890248.out"
+    },
+    {
+      "rank": 15,
+      "branch": "v-equal",
+      "log": "/tmp/g53e-0/dfa45002056d/ray/session_latest/logs/worker-4b89e544ad54cc4336d1d9faaf1f5a49a859272bee11ab3e940eda0a-03000000-1890248.out"
+    },
+    {
+      "rank": 14,
+      "branch": "uneven",
+      "log": "/tmp/g53e-0/dfa45002056d/ray/session_latest/logs/worker-4b89e544ad54cc4336d1d9faaf1f5a49a859272bee11ab3e940eda0a-03000000-1890248.out"
+    },
+    {
+      "rank": 13,
+      "branch": "uneven",
+      "log": "/tmp/g53e-0/dfa45002056d/ray/session_latest/logs/worker-4b89e544ad54cc4336d1d9faaf1f5a49a859272bee11ab3e940eda0a-03000000-1890248.out"
+    },
+    {
+      "rank": 15,
+      "branch": "uneven",
+      "log": "/tmp/g53e-0/dfa45002056d/ray/session_latest/logs/worker-4b89e544ad54cc4336d1d9faaf1f5a49a859272bee11ab3e940eda0a-03000000-1890248.out"
+    },
+    {
+      "rank": 9,
+      "branch": "uneven",
+      "log": "/tmp/g53e-0/dfa45002056d/ray/session_latest/logs/worker-4b89e544ad54cc4336d1d9faaf1f5a49a859272bee11ab3e940eda0a-03000000-1890248.out"
+    },
+    {
+      "rank": 10,
+      "branch": "uneven",
+      "log": "/tmp/g53e-0/dfa45002056d/ray/session_latest/logs/worker-4b89e544ad54cc4336d1d9faaf1f5a49a859272bee11ab3e940eda0a-03000000-1890248.out"
+    },
+    {
+      "rank": 12,
+      "branch": "uneven",
+      "log": "/tmp/g53e-0/dfa45002056d/ray/session_latest/logs/worker-4b89e544ad54cc4336d1d9faaf1f5a49a859272bee11ab3e940eda0a-03000000-1890248.out"
+    },
+    {
+      "rank": 8,
+      "branch": "uneven",
+      "log": "/tmp/g53e-0/dfa45002056d/ray/session_latest/logs/worker-4b89e544ad54cc4336d1d9faaf1f5a49a859272bee11ab3e940eda0a-03000000-1890248.out"
+    },
+    {
+      "rank": 11,
+      "branch": "uneven",
+      "log": "/tmp/g53e-0/dfa45002056d/ray/session_latest/logs/worker-4b89e544ad54cc4336d1d9faaf1f5a49a859272bee11ab3e940eda0a-03000000-1890248.out"
+    }
+  ]
+}

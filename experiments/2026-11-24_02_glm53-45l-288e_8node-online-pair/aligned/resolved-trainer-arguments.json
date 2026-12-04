@@ -1,0 +1,14 @@
+{
+  "debug_train_only": "False",
+  "check_weight_update_equal": "False",
+  "get_mismatch_metrics": "False",
+  "use_rollout_logprobs": "True",
+  "use_rollout_routing_replay": "False",
+  "use_routing_replay": "False",
+  "load_debug_rollout_data": "None",
+  "num_rollout": "3",
+  "pipeline_model_parallel_size": "4",
+  "expert_model_parallel_size": "16",
+  "num_layers": "45",
+  "num_experts": "288"
+}

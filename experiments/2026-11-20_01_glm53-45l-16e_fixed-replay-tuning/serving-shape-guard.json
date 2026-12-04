@@ -1,0 +1,7 @@
+{
+  "max_serving_rows": 32,
+  "training_fused_reduction": true,
+  "other_candidates": "same as all-shapes trial",
+  "source_sha256": "264491a6a71742c076b08844d77d9bcc80874f63900ee5fc8a84e72fb64929f2",
+  "serving_scope": "Use fused TP reduction for graph-size output rows; dynamic serving prefill retains C2."
+}

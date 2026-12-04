@@ -1,0 +1,27 @@
+{
+  "aligned": {
+    "/mnt/share/w00876333/glm5.3/new_base_zero_mismatch_1201/src/slime-ascend/slime/train.py": "9ab1d9a987182dc5ae57d19ca82a3807fd18adee8cecf0afe118cadbd8939939",
+    "/mnt/share/w00876333/glm5.3/new_base_zero_mismatch_1201/src/slime-ascend/slime/scripts/models/glm5.3-flash-300B.sh": "6dd09b5714f33c46fd67698c26e818d610052dde63a732b679005865e9d4e91a",
+    "/mnt/share/w00876333/glm5.3/new_base_zero_mismatch_1201/src/sglang/python/sglang/srt/layers/attention/linear/kda_backend.py": "bedf3469af0dee26ad732e45a600f743669b61a34c6705c2e595b4ded22febc4",
+    "/mnt/share/w00876333/glm5.3/new_base_zero_mismatch_1201/src/slime-ascend/slime/slime/backends/megatron_utils/model.py": "e058052f26d45c4cd4d3ec12c172454f5f2206ee0301b606920a07f59814c337",
+    "/mnt/share/w00876333/glm5.3/new_base_zero_mismatch_1201/script/run-glm53-8node-validate-first3.sh": "f5609e4626ab6cb7a367b784f0932a95591b4cb47ceaf66091f9b8d5feca06f0",
+    "/mnt/share/w00876333/glm5.3/rl_8x8_1203/rl5_1203_topo_222826/script/run-glm53-8node-validate-first3.sh": "ff693e8fc51297ea79c0177279d61b1c9baba204415a1b83656fdddc19d67124",
+    "/mnt/share/w00876333/glm5.3/new_base_zero_mismatch_1201/script/env.sh": "1f66c3034d3bf893beb83af02a467d46bd1f90a844d3a70cda6402a031716618",
+    "/mnt/share/w00876333/glm5.3/new_base_zero_mismatch_1201/script/launch_common.sh": "a3261ada2a9cc3c3b55b4afc066536c6709463ebc0f39ae7706ba4014148c7a3"
+  },
+  "native": {
+    "/mnt/share/l00804615/glm5.3_flash_pr142/src/slime-ascend/slime/train.py": "9ab1d9a987182dc5ae57d19ca82a3807fd18adee8cecf0afe118cadbd8939939",
+    "/mnt/share/l00804615/glm5.3_flash_pr142/src/slime-ascend/slime/scripts/models/glm5.3-flash-300B.sh": "df7d09e38bf1b9ab175369990c45746f448af30c7a55d08110df828cf7feef2c",
+    "/mnt/share/l00804615/glm5.3_flash_pr142/src/sglang/python/sglang/srt/layers/attention/linear/kda_backend.py": "eb6abe38f89f8817ca96f290e64a94dd470824334ee8ff515bb0173a62fef6bd",
+    "/mnt/share/l00804615/glm5.3_flash_pr142/src/slime-ascend/slime/slime/backends/megatron_utils/model.py": "d94c3f60cfda14d79fde3cb7a3e11b77db9a331f66367d4f5aca49c9d58ea490",
+    "/mnt/share/w00876333/glm5.3/new_base_1203/run-glm53-pr142-geo3k-8x8-round-robin.sh": "58fff47fe8df767aae525b6225f067765f76091569422e80996b28e6ee07afb9"
+  },
+  "inputs": {
+    "/mnt/weight/GLM-5.3-Flash-BF16/config.json": "33e63ec7fe607658be712bd6dd3c16c6549960d8e7f0483d34b939881b55f943",
+    "/mnt/weight/GLM-5.3-Flash-BF16/model.safetensors.index.json": "e6007bd58fb7e07f9fe69544257ee2713f252ef5855bbf685b48c991d524ef0f",
+    "/mnt/share/l00804615/datasets/geo3k_imgurl/train.jsonl": "b03dbf271c09422b649caa86353eddb86cf76440cf1609bc1719d4acc88cbaa1"
+  },
+  "launcher": {
+    "driver-topology.sh": "efbec7acc281b5eb201ebcdae710e98669a61d8e09b68d792e96cc54430e0cf6"
+  }
+}

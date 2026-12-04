@@ -1,0 +1,54 @@
+{
+  "host": "rack09os4",
+  "time": "2026-11-24T17:54:12+08:00",
+  "ranks": [
+    {
+      "npu_index": 0,
+      "pid": 1904121,
+      "title": "sglang::scheduler_DP8_TP8_EP8",
+      "comm": "sglang::schedul"
+    },
+    {
+      "npu_index": 1,
+      "pid": 1904122,
+      "title": "sglang::scheduler_DP9_TP9_EP9",
+      "comm": "sglang::schedul"
+    },
+    {
+      "npu_index": 2,
+      "pid": 1904123,
+      "title": "sglang::scheduler_DP10_TP10_EP10",
+      "comm": "sglang::schedul"
+    },
+    {
+      "npu_index": 3,
+      "pid": 1904124,
+      "title": "sglang::scheduler_DP11_TP11_EP11",
+      "comm": "sglang::schedul"
+    },
+    {
+      "npu_index": 4,
+      "pid": 1904125,
+      "title": "sglang::scheduler_DP12_TP12_EP12",
+      "comm": "sglang::schedul"
+    },
+    {
+      "npu_index": 5,
+      "pid": 1904126,
+      "title": "sglang::scheduler_DP13_TP13_EP13",
+      "comm": "sglang::schedul"
+    },
+    {
+      "npu_index": 6,
+      "pid": 1904127,
+      "title": "sglang::scheduler_DP14_TP14_EP14",
+      "comm": "sglang::schedul"
+    },
+    {
+      "npu_index": 7,
+      "pid": 1904128,
+      "title": "sglang::scheduler_DP15_TP15_EP15",
+      "comm": "sglang::schedul"
+    }
+  ]
+}

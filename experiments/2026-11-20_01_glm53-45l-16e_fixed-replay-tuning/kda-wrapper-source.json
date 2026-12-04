@@ -1,0 +1,5 @@
+{
+  "upstream_path": "/mnt/share/l00804615/glm5.3_flash_native/sglang/python/sglang/kernels/ops/attention/fla/fused_sigmoid_gating_recurrent.py",
+  "upstream_sha256": "0cf7b4dbed432cec721c60b69629a4cb53d1600b865699f461da82618098b505",
+  "changed": "local wrapper chooses launch tile; same original Triton JIT kernel"
+}

@@ -1,0 +1,26 @@
+{
+  "weight_dir": "/mnt/weight/GLM-5.3-Flash-BF16-top32",
+  "sha256": {
+    "chat_template.jinja": "0c4099f3382d6c92700dfb99725025360966fd73032f0ecf32377c0d9e6309c5",
+    "tokenizer.json": "19e773648cb4e65de8660ea6365e10acca112d42a854923df93db4a6f333a82d",
+    "tokenizer_config.json": "98b1271574f41abf89427ae2dda030d94dc9478f0edc5a8bd240db213c6fd5fc",
+    "processor_config.json": "aae38374c94b08cc9b0547c6e64f05b951bd9735cea571c6988f5ed552bed3ed",
+    "generation_config.json": "230c30609ecbbb9e6583bedde8e7bdda0c6eb8fe5fad0eaeb3d1b293d751cb4f",
+    "config.json": "656d23da40b63910c2b0a8af19319cac2c1964c2fa5691e9f2a6925dcc2bf1b9",
+    "model.safetensors.index.json": "39aaec9a07ead1381f7957dd2096a9f0449501b2474bdecd5bc2bd18bd7a0e2f",
+    "expert_prune_summary.json": "a2a15661058360dffdf439c6dfbddd602f804fd4bede958a37202518f7f923a7"
+  },
+  "matches_parent": {
+    "chat_template.jinja": true,
+    "tokenizer.json": true,
+    "tokenizer_config.json": true,
+    "processor_config.json": true,
+    "generation_config.json": true,
+    "config.json": false
+  },
+  "sglang_git_head": "ec617fb315d2d8b7f1ab6152eb99ea07bcaa4f5f",
+  "sglang_worktree_status": "",
+  "c2_manifest_sha256": "ce974878e5e2286ab36abac10f64b236908b6fd924389d07e57aefab3b123688",
+  "sglang_kda_native_sha256": "cd187e9b06c4cc0cde99317711cf3507ccf31913537f20e6d388297d800ad827",
+  "kda_aligned_sha256": "f6aef24a3e5b07488755f0c7e1803087d0a9fcb7e5c62254c3a7ae4a3a6c83d0"
+}

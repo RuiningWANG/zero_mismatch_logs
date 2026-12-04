@@ -1,0 +1,229 @@
+[
+  {
+    "path": "GLM5.3-Flash双机模拟八机训推一致性报告1124.md",
+    "sha256": "13985207a2ddb4859663dabdf2d4114820fc3688bcb5751e53f98d74b795dfce",
+    "bytes": 12624,
+    "kind": "报告",
+    "source_sha256": "13985207a2ddb4859663dabdf2d4114820fc3688bcb5751e53f98d74b795dfce"
+  },
+  {
+    "path": "all_logs/20261124_dual_full288_serve_ordered19/command.sh",
+    "sha256": "ba4c9cf0a80d8bc4d78a420c1ae785274ac352c1d36cc632b9fe13925beca115",
+    "bytes": 4128,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "ba4c9cf0a80d8bc4d78a420c1ae785274ac352c1d36cc632b9fe13925beca115"
+  },
+  {
+    "path": "all_logs/20261124_dual_full288_serve_ordered19/dp-lane-process-map-rack09os3.json",
+    "sha256": "0913c8d2ffbd93cb417a6ee4612ce28e91740158a56b8997787a2098b58d3161",
+    "bytes": 1169,
+    "kind": "结构化记录",
+    "source_sha256": "0913c8d2ffbd93cb417a6ee4612ce28e91740158a56b8997787a2098b58d3161"
+  },
+  {
+    "path": "all_logs/20261124_dual_full288_serve_ordered19/dp-lane-process-map-rack09os4.json",
+    "sha256": "3403d96c6fbe8785ad7d3f1cbe265a52869c57b129028bd10660ca8e9a8f0f87",
+    "bytes": 1195,
+    "kind": "结构化记录",
+    "source_sha256": "3403d96c6fbe8785ad7d3f1cbe265a52869c57b129028bd10660ca8e9a8f0f87"
+  },
+  {
+    "path": "all_logs/20261124_dual_full288_serve_ordered19/dp-lane-target-audit.json",
+    "sha256": "797e03e1a4aea0e35c13011d3011301d6f5fdad53a78f4a42bff32bcd0e59605",
+    "bytes": 5829,
+    "kind": "结构化记录",
+    "source_sha256": "797e03e1a4aea0e35c13011d3011301d6f5fdad53a78f4a42bff32bcd0e59605"
+  },
+  {
+    "path": "all_logs/20261124_dual_full288_serve_ordered19/forward-release-rack09os4.json",
+    "sha256": "4ec03043bdba0f1310f97b66b41eed3a3f9fa869f1d9f7c22bc2a78389e632ef",
+    "bytes": 193,
+    "kind": "结构化记录",
+    "source_sha256": "4ec03043bdba0f1310f97b66b41eed3a3f9fa869f1d9f7c22bc2a78389e632ef"
+  },
+  {
+    "path": "all_logs/20261124_dual_full288_serve_ordered19/frozen-builder-launch.json",
+    "sha256": "2181f610169142145d38b7f9549468f8d2e8c746425d229d975991c83d30eb42",
+    "bytes": 197,
+    "kind": "结构化记录",
+    "source_sha256": "2181f610169142145d38b7f9549468f8d2e8c746425d229d975991c83d30eb42"
+  },
+  {
+    "path": "all_logs/20261124_dual_full288_serve_ordered19/frozen-dual-training.json",
+    "sha256": "50f631ff9635f07c0073b11dcbdb91a7b868d837afe02c51082fea7cdd22674d",
+    "bytes": 607,
+    "kind": "结构化记录",
+    "source_sha256": "50f631ff9635f07c0073b11dcbdb91a7b868d837afe02c51082fea7cdd22674d"
+  },
+  {
+    "path": "all_logs/20261124_dual_full288_serve_ordered19/matched-serving-cohorts.json",
+    "sha256": "774541b9d40d864a036519c5a5e1adbfe700c709548f54363599685d5175e3f3",
+    "bytes": 1063,
+    "kind": "结构化记录",
+    "source_sha256": "774541b9d40d864a036519c5a5e1adbfe700c709548f54363599685d5175e3f3"
+  },
+  {
+    "path": "all_logs/20261124_dual_full288_serve_ordered19/ordered-serving-admission.json",
+    "sha256": "098bef6ad9cf4f4c7ff4292fe55b1908e33129ac00efb06f263e307636f1fec3",
+    "bytes": 205,
+    "kind": "结构化记录",
+    "source_sha256": "098bef6ad9cf4f4c7ff4292fe55b1908e33129ac00efb06f263e307636f1fec3"
+  },
+  {
+    "path": "all_logs/20261124_dual_full288_serve_ordered19/prefill-decode-audit.json",
+    "sha256": "a2e3e1ec487404ee2add6abbec575e20ff522fe2616fb107ba443632bb6d6f6d",
+    "bytes": 2590,
+    "kind": "结构化记录",
+    "source_sha256": "a2e3e1ec487404ee2add6abbec575e20ff522fe2616fb107ba443632bb6d6f6d"
+  },
+  {
+    "path": "all_logs/20261124_dual_full288_serve_ordered19/prefill-replay-report.json",
+    "sha256": "e9c05b019d9c795aff9ba9a9ee92a7d94fd4fc1b51825da91f99a121126a9f05",
+    "bytes": 1795,
+    "kind": "结构化记录",
+    "source_sha256": "e9c05b019d9c795aff9ba9a9ee92a7d94fd4fc1b51825da91f99a121126a9f05"
+  },
+  {
+    "path": "all_logs/20261124_dual_full288_serve_ordered19/runtime-env.json",
+    "sha256": "545ec8381678cced272f7b84fc9808e84d5ec83e8cbe97a9daf5a588addcd813",
+    "bytes": 60,
+    "kind": "结构化记录",
+    "source_sha256": "545ec8381678cced272f7b84fc9808e84d5ec83e8cbe97a9daf5a588addcd813"
+  },
+  {
+    "path": "all_logs/20261124_dual_full288_serve_ordered19/runtime-path-check.json",
+    "sha256": "7786ae9ce320c71b69fdd3b20aeae14b1c7d6922dd87386e6d3887774ca08a1d",
+    "bytes": 4031,
+    "kind": "结构化记录",
+    "source_sha256": "7786ae9ce320c71b69fdd3b20aeae14b1c7d6922dd87386e6d3887774ca08a1d"
+  },
+  {
+    "path": "all_logs/20261124_dual_full288_serve_ordered19/serving-prompt-invariance-audit.json",
+    "sha256": "c4cf5df6a89f5adaefd1e1836ec2fe69d9a7aadb8dc813826baecf574b82653c",
+    "bytes": 37026,
+    "kind": "结构化记录",
+    "source_sha256": "c4cf5df6a89f5adaefd1e1836ec2fe69d9a7aadb8dc813826baecf574b82653c"
+  },
+  {
+    "path": "all_logs/20261124_dual_full288_serve_ordered19/serving-runtime-args.json",
+    "sha256": "467e86f47a64cf850b8a3b823378012ee89fde154720f077c209f812aaf18ad2",
+    "bytes": 39160,
+    "kind": "结构化记录",
+    "source_sha256": "467e86f47a64cf850b8a3b823378012ee89fde154720f077c209f812aaf18ad2"
+  },
+  {
+    "path": "all_logs/20261124_dual_full288_serve_ordered19/sidecar-result.json",
+    "sha256": "59112e220debf7ee63fb8291fb6c9bf07f5d26f702f800e80a950d205eb6cfdd",
+    "bytes": 173,
+    "kind": "结构化记录",
+    "source_sha256": "59112e220debf7ee63fb8291fb6c9bf07f5d26f702f800e80a950d205eb6cfdd"
+  },
+  {
+    "path": "all_logs/20261124_dual_full288_serve_ordered19/wide-reduce-applied-rack09os3.json",
+    "sha256": "5fa0dacb4de45879637e0be78dba8fcb5be5d583d3ae1e6d22e9e96ca2341b52",
+    "bytes": 3992,
+    "kind": "结构化记录",
+    "source_sha256": "5fa0dacb4de45879637e0be78dba8fcb5be5d583d3ae1e6d22e9e96ca2341b52"
+  },
+  {
+    "path": "all_logs/20261124_dual_full288_serve_ordered19/wide-reduce-applied-rack09os4.json",
+    "sha256": "6a10b0528ad2ce3d46f42599f3632ff7b1a394f971bb808d65bbc8ec020b6e45",
+    "bytes": 4032,
+    "kind": "结构化记录",
+    "source_sha256": "6a10b0528ad2ce3d46f42599f3632ff7b1a394f971bb808d65bbc8ec020b6e45"
+  },
+  {
+    "path": "all_logs/20261124_dual_full288_train_ordered20/command.sh",
+    "sha256": "ef343792d55d959f602040e65b42ed582847054b656cae78a39ce624c3d5cdc6",
+    "bytes": 4112,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "ef343792d55d959f602040e65b42ed582847054b656cae78a39ce624c3d5cdc6"
+  },
+  {
+    "path": "all_logs/20261124_dual_full288_train_ordered20/forward-milestones.json",
+    "sha256": "648fbced9c8ebefc0193cba189bcffae4dcb3a070d60c722f00eafefa70df4e5",
+    "bytes": 5514,
+    "kind": "结构化记录",
+    "source_sha256": "648fbced9c8ebefc0193cba189bcffae4dcb3a070d60c722f00eafefa70df4e5"
+  },
+  {
+    "path": "all_logs/20261124_dual_full288_train_ordered20/forward-release-rack09os3.json",
+    "sha256": "169939ecb7b585c79253c4530f630fe4f7fe326841b90efc50d4fedf88cb55c1",
+    "bytes": 193,
+    "kind": "结构化记录",
+    "source_sha256": "169939ecb7b585c79253c4530f630fe4f7fe326841b90efc50d4fedf88cb55c1"
+  },
+  {
+    "path": "all_logs/20261124_dual_full288_train_ordered20/forward-release-rack09os4.json",
+    "sha256": "4cdabc819ee1ac66562e4755a8d2a993ba38d44952b2fcbf0a8291111ad37bbb",
+    "bytes": 193,
+    "kind": "结构化记录",
+    "source_sha256": "4cdabc819ee1ac66562e4755a8d2a993ba38d44952b2fcbf0a8291111ad37bbb"
+  },
+  {
+    "path": "all_logs/20261124_dual_full288_train_ordered20/matched-training-cohorts-audit.json",
+    "sha256": "1c17193ffb44a85457f1d4648545d3f1e6c36caf6ee339e2afaed7cf6e34e5cd",
+    "bytes": 502,
+    "kind": "结构化记录",
+    "source_sha256": "1c17193ffb44a85457f1d4648545d3f1e6c36caf6ee339e2afaed7cf6e34e5cd"
+  },
+  {
+    "path": "all_logs/20261124_dual_full288_train_ordered20/paired-layer-audit.json",
+    "sha256": "08df560d8ea9cc3c04d0f90a248c32f19b348f996baed996aab4e5e4faa2c47e",
+    "bytes": 839834,
+    "kind": "结构化记录",
+    "source_sha256": "08df560d8ea9cc3c04d0f90a248c32f19b348f996baed996aab4e5e4faa2c47e"
+  },
+  {
+    "path": "all_logs/20261124_dual_full288_train_ordered20/runtime-env.json",
+    "sha256": "545ec8381678cced272f7b84fc9808e84d5ec83e8cbe97a9daf5a588addcd813",
+    "bytes": 60,
+    "kind": "结构化记录",
+    "source_sha256": "545ec8381678cced272f7b84fc9808e84d5ec83e8cbe97a9daf5a588addcd813"
+  },
+  {
+    "path": "all_logs/20261124_dual_full288_train_ordered20/source-provenance-rack09os3.json",
+    "sha256": "c583e11ea70d0450076dc75770697eaa7a77cbd4d21e7e5d4d70aeca741ec755",
+    "bytes": 4429,
+    "kind": "结构化记录",
+    "source_sha256": "c583e11ea70d0450076dc75770697eaa7a77cbd4d21e7e5d4d70aeca741ec755"
+  },
+  {
+    "path": "all_logs/20261124_dual_full288_train_ordered20/source-provenance-rack09os4.json",
+    "sha256": "fdafbc48b158acf1a9de16355ce4742896821d8bbf856b34156e48ce0051ca45",
+    "bytes": 4437,
+    "kind": "结构化记录",
+    "source_sha256": "fdafbc48b158acf1a9de16355ce4742896821d8bbf856b34156e48ce0051ca45"
+  },
+  {
+    "path": "all_logs/20261124_dual_full288_train_ordered20/training-forward-audit.json",
+    "sha256": "2d0151111b331a7e9f45da779c525a77f113a75119d057745ec1bf2374dbc604",
+    "bytes": 3979,
+    "kind": "结构化记录",
+    "source_sha256": "2d0151111b331a7e9f45da779c525a77f113a75119d057745ec1bf2374dbc604"
+  },
+  {
+    "path": "all_logs/20261124_dual_full288_train_ordered20/training-forward-diff-distribution.json",
+    "sha256": "d91c9c574b30c254c4c82a929b8d9244f1e3956e24ce9d082fe94061b9d9690c",
+    "bytes": 44539,
+    "kind": "结构化记录",
+    "source_sha256": "d91c9c574b30c254c4c82a929b8d9244f1e3956e24ce9d082fe94061b9d9690c"
+  },
+  {
+    "path": "build-frozen-dual-training.sh",
+    "sha256": "93ffbd69c51c0e760ca556d27be1ff9d360d6c8a0568151b261bc7c6ba7e6fb8",
+    "bytes": 1889,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "93ffbd69c51c0e760ca556d27be1ff9d360d6c8a0568151b261bc7c6ba7e6fb8"
+  },
+  {
+    "path": "双机EP16复现与路径核对.md",
+    "sha256": "f391453227ade3447130ffd0fd30ed5be6fd475d86f8a12e5f08193f1f2a3d7e",
+    "bytes": 33474,
+    "kind": "报告",
+    "source_sha256": "15b1fef0bd9801a5071213f929b409607edce88f17d555633c41cb772e71e426",
+    "redactions": {
+      "node_address": 7
+    }
+  }
+]

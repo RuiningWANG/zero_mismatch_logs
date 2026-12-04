@@ -1,0 +1,30 @@
+{
+  "rounds": 1,
+  "seed": 522,
+  "checkpoint": "/mnt/weight/GLM-5.3-moe16_geo3k/glm53_geo3k_sft/iter_0000400_bf16",
+  "checkpoint_digest": "442951ace8e15e573b4dca5d6e905b9d983eb7b145a4c4a67af320f1ad184a69",
+  "source": "/mnt/share/r30009656/dataset/glm53_rl/train.jsonl",
+  "source_sha256": "7fbf4a7222ffb48887607a2f2db5af8482609be8387e8b548142d999afcd5917",
+  "source_rows": 173,
+  "samples_per_prompt": 8,
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "max_prompt_len": 1024,
+  "max_response_len": 2048,
+  "max_context_len": 4096,
+  "request_sampling_seed_override": null,
+  "prefix_cache_round_start": "flush, original cache remains enabled",
+  "datasets": [
+    {
+      "name": "geo3k",
+      "path": "/mnt/share/r30009656/dataset/glm53_rl/train.jsonl",
+      "input_key": "prompt",
+      "label_key": "label",
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "top_k": -1,
+      "max_response_len": 2048,
+      "n_samples_per_eval_prompt": 8
+    }
+  ]
+}

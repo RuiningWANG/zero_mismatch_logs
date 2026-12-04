@@ -1,0 +1,47 @@
+{
+  "source_log": "/mnt/share/w00876333/glm5.3/20261123_single_node_eight_sim_node24/nonzero-loss-three-steps-20261123/all_logs/20261123_152158_rack09os4_TaG0NP/stdout.log",
+  "steps": {
+    "0": {
+      "rollout/response_len/median": 2048,
+      "rollout/prefix_cache_hit_rate": 0.010659560293137908,
+      "perf/rollout_time": 571.644909620285,
+      "perf/request/e2e_latency/max": 567.6592961399874,
+      "perf/request/queue_time/mean": 186.97045928239822,
+      "perf/request/queue_time/median": 189.66536033153534,
+      "rollout/truncated": 0.8828125,
+      "perf/update_weights_time": 7.882444381713867,
+      "perf/train_wait_time": 589.2454030513763,
+      "perf/actor_train_time": 758.8830966949463,
+      "perf/train_time": 759.6204152107239,
+      "perf/step_time": 1348.8658182621002
+    },
+    "1": {
+      "rollout/response_len/median": 2048,
+      "rollout/prefix_cache_hit_rate": 0.12206751859622354,
+      "perf/rollout_time": 481.20600724220276,
+      "perf/request/e2e_latency/max": 479.1525278800109,
+      "perf/request/queue_time/mean": 155.47150947712362,
+      "perf/request/queue_time/median": 173.48351383209229,
+      "rollout/truncated": 0.890625,
+      "perf/update_weights_time": 7.7631330490112305,
+      "perf/train_wait_time": 543.0124776363373,
+      "perf/actor_train_time": 251.28114104270935,
+      "perf/train_time": 251.56409215927124,
+      "perf/step_time": 794.5765697956085
+    },
+    "2": {
+      "rollout/response_len/median": 2048,
+      "rollout/prefix_cache_hit_rate": 0.06639004149377593,
+      "perf/rollout_time": 495.12645959854126,
+      "perf/request/e2e_latency/max": 494.1353224699851,
+      "perf/request/queue_time/mean": 147.08620753325522,
+      "perf/request/queue_time/median": 166.381742477417,
+      "rollout/truncated": 0.9140625,
+      "perf/update_weights_time": 7.624200344085693,
+      "perf/train_wait_time": 514.5238971710205,
+      "perf/actor_train_time": 240.15938091278076,
+      "perf/train_time": 240.79246520996094,
+      "perf/step_time": 755.3163623809814
+    }
+  }
+}

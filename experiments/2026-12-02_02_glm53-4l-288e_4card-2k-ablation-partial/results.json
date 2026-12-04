@@ -1,0 +1,17 @@
+{
+  "completed": [
+    "final_a"
+  ],
+  "pending": [
+    "native_a",
+    "native_b",
+    "final_b",
+    "vit",
+    "attention",
+    "ffn_moe",
+    "mhc",
+    "head",
+    "sampling",
+    "platform_det3"
+  ]
+}

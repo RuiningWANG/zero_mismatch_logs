@@ -1,0 +1,128 @@
+[
+  {
+    "path": "GLM5.3-Flash双机模拟八机RL前向与数据归档报告.md",
+    "sha256": "e9d9c1699042b318f1e7eea676ab318322e28b59c11bb846e22f0c005c23bef6",
+    "bytes": 15127,
+    "kind": "报告",
+    "source_sha256": "e9d9c1699042b318f1e7eea676ab318322e28b59c11bb846e22f0c005c23bef6"
+  },
+  {
+    "path": "native_r3/run-train.sh",
+    "sha256": "a912bf3406019124081a44d3a01dbc39ca2a033da4a30ec7c5e0db06edd43224",
+    "bytes": 7851,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "a912bf3406019124081a44d3a01dbc39ca2a033da4a30ec7c5e0db06edd43224"
+  },
+  {
+    "path": "progress.json",
+    "sha256": "153ddc9f20f18d3814f839eed656be5c7755d578311bfafaa60ffc44c00f3f57",
+    "bytes": 8294,
+    "kind": "结构化记录",
+    "source_sha256": "153ddc9f20f18d3814f839eed656be5c7755d578311bfafaa60ffc44c00f3f57"
+  },
+  {
+    "path": "runs/aligned_ppsim_20261203_195148/launch.json",
+    "sha256": "c86358e52dac9171f1cf64bd9584cd4fe0fb9808532620818d4276d443b6cb86",
+    "bytes": 3079,
+    "kind": "结构化记录",
+    "source_sha256": "c86358e52dac9171f1cf64bd9584cd4fe0fb9808532620818d4276d443b6cb86"
+  },
+  {
+    "path": "runs/aligned_ppsim_20261203_195148/metrics.json",
+    "sha256": "a23f3c2330a909e167ea7574f12efee1acbc9e3e903ec337f74858c609ae0a1a",
+    "bytes": 18848,
+    "kind": "结构化记录",
+    "source_sha256": "a23f3c2330a909e167ea7574f12efee1acbc9e3e903ec337f74858c609ae0a1a"
+  },
+  {
+    "path": "runs/aligned_ppsim_20261203_195148/original_logs/node1/launcher.log",
+    "sha256": "dd3f3b448ea565dc92080124d21b89025d8a6d3c4b4d97e38ea2dbd186374d06",
+    "bytes": 1218336,
+    "kind": "原始日志",
+    "source_sha256": "dd3f3b448ea565dc92080124d21b89025d8a6d3c4b4d97e38ea2dbd186374d06"
+  },
+  {
+    "path": "runs/aligned_ppsim_20261203_195148/run-status.json",
+    "sha256": "8c3989d21c4fdc7ea1a289e143ecc22b9681f92b0319c5dee557105fc9d0f182",
+    "bytes": 1605,
+    "kind": "结构化记录",
+    "source_sha256": "8c3989d21c4fdc7ea1a289e143ecc22b9681f92b0319c5dee557105fc9d0f182"
+  },
+  {
+    "path": "runs/ppsim_parser_20261203_194923/aligned/expanded-command.sh",
+    "sha256": "d23fce4f119504dda663e16521326e1e4e657edb53d2a5ac84a2d8528132d9e0",
+    "bytes": 4923,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "d23fce4f119504dda663e16521326e1e4e657edb53d2a5ac84a2d8528132d9e0"
+  },
+  {
+    "path": "runs/ppsim_parser_20261203_194923/native_r3/expanded-command.sh",
+    "sha256": "36a7b6088f69ae225fa530937b51ccbfea3ad82af620b29c2f325a4eb8ccf484",
+    "bytes": 4923,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "36a7b6088f69ae225fa530937b51ccbfea3ad82af620b29c2f325a4eb8ccf484"
+  },
+  {
+    "path": "script/dual_node_args.sh",
+    "sha256": "3c87ab99c3ef6dc181d1ac1f84677f9f2825a3a14611cea3ab853b90dad2609a",
+    "bytes": 4304,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "3c87ab99c3ef6dc181d1ac1f84677f9f2825a3a14611cea3ab853b90dad2609a"
+  },
+  {
+    "path": "script/env.sh",
+    "sha256": "cb6e76cd494edd6a9dbd1304bd8c2df1a6f9bd73ee9f551c27e1fec897b86b0e",
+    "bytes": 6970,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "cb6e76cd494edd6a9dbd1304bd8c2df1a6f9bd73ee9f551c27e1fec897b86b0e"
+  },
+  {
+    "path": "script/eval_geo3k.sh",
+    "sha256": "db6fc4eecfafaa7f16f6f69e7dfc186d7ed2f5af06ef7b2b525cc887d04adb9a",
+    "bytes": 1069,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "db6fc4eecfafaa7f16f6f69e7dfc186d7ed2f5af06ef7b2b525cc887d04adb9a"
+  },
+  {
+    "path": "script/launch_common.sh",
+    "sha256": "b74812771fa4be396d3a44fad524379bb00babcba7cb6fcd19e4ee4d9b4077cc",
+    "bytes": 14656,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "b74812771fa4be396d3a44fad524379bb00babcba7cb6fcd19e4ee4d9b4077cc"
+  },
+  {
+    "path": "script/model.sh",
+    "sha256": "df7d09e38bf1b9ab175369990c45746f448af30c7a55d08110df828cf7feef2c",
+    "bytes": 1250,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "df7d09e38bf1b9ab175369990c45746f448af30c7a55d08110df828cf7feef2c"
+  },
+  {
+    "path": "script/run-eval-aligned.sh",
+    "sha256": "0aca0078d6db50c398ecdc093d0d6e18ba4e811061912c6a22cf0a0df1a629eb",
+    "bytes": 181,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "0aca0078d6db50c398ecdc093d0d6e18ba4e811061912c6a22cf0a0df1a629eb"
+  },
+  {
+    "path": "script/run-eval-common.sh",
+    "sha256": "56dd5249ff64cd242659fbc5171115368e5dfa5f8d51563aae5f36b0fce3b281",
+    "bytes": 1017,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "56dd5249ff64cd242659fbc5171115368e5dfa5f8d51563aae5f36b0fce3b281"
+  },
+  {
+    "path": "script/run-eval-native.sh",
+    "sha256": "fbd3ed926b748012417e8ad7d69aa3f678e00cc1e827df710d81d3f6423b586a",
+    "bytes": 180,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "fbd3ed926b748012417e8ad7d69aa3f678e00cc1e827df710d81d3f6423b586a"
+  },
+  {
+    "path": "script/run-train.sh",
+    "sha256": "effcc3fdae082f604c79209eab85150f992a6a39b65c76254d6ec47f74cb58bf",
+    "bytes": 2464,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "effcc3fdae082f604c79209eab85150f992a6a39b65c76254d6ec47f74cb58bf"
+  }
+]

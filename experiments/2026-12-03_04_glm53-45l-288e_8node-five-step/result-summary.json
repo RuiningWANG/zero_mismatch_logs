@@ -1,0 +1,57 @@
+{
+  "aligned": {
+    "log_sha256": "d64e2f93987e0904df5d434a59f5e753447fcd7e5dd56840636b3320fe9939ac",
+    "logpdiff": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "all": {
+      "perf/step_time": 329.63256392478945,
+      "perf/actor_train_time": 148.2087501525879,
+      "perf/rollout_time": 82.35648355484008,
+      "perf/update_weights_time": 25.394595766067503,
+      "rollout/response_len/mean": 1251.5109375,
+      "rollout/raw_reward": 0.675
+    },
+    "hot": {
+      "perf/step_time": 278.2847378253937,
+      "perf/actor_train_time": 82.4859949350357,
+      "perf/rollout_time": 81.25594687461853,
+      "perf/update_weights_time": 24.190857350826263,
+      "rollout/response_len/mean": 1262.353515625,
+      "rollout/raw_reward": 0.658203125
+    }
+  },
+  "native": {
+    "log_sha256": "ed06cd4d7a0e08cf0eeaed9c9689a1b02bf851eaa7a5ca1865085ebb0803794a",
+    "logpdiff": [
+      0.005690213292837143,
+      0.005360822193324566,
+      0.005295541137456894,
+      0.006212185136973858,
+      0.004938847851008177
+    ],
+    "all": {
+      "perf/step_time": 319.00219693183897,
+      "perf/actor_train_time": 105.16653742790223,
+      "perf/rollout_time": 146.8753743171692,
+      "perf/update_weights_time": 18.644185018539428,
+      "rollout/response_len/mean": 1275.19375,
+      "rollout/raw_reward": 0.665625
+    },
+    "hot": {
+      "perf/step_time": 305.6574561595917,
+      "perf/actor_train_time": 85.49774467945099,
+      "perf/rollout_time": 142.5378651022911,
+      "perf/update_weights_time": 18.98087430000305,
+      "rollout/response_len/mean": 1295.056640625,
+      "rollout/raw_reward": 0.654296875
+    }
+  },
+  "wall_receipts": 8,
+  "released_npus": 64,
+  "report_sha256": "332f557ce45200c8216bf575b84216b8ac99bfe62d2d56424a25486995008935"
+}

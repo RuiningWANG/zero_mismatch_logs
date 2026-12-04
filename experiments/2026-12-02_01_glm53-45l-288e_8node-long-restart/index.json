@@ -1,0 +1,64 @@
+[
+  {
+    "path": "command.sh",
+    "sha256": "cfef07ac7c3f1e1b688fdf7729c958d4f4e9867d9d293224d1e11ad5ff465ffb",
+    "bytes": 4995,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "cfef07ac7c3f1e1b688fdf7729c958d4f4e9867d9d293224d1e11ad5ff465ffb"
+  },
+  {
+    "path": "driver.log",
+    "sha256": "5269b5f14c0821449d4db8f937bb5a0cc3ac2eeed58dd4da210734f00db54a4e",
+    "bytes": 1629555,
+    "kind": "原始日志",
+    "source_sha256": "5269b5f14c0821449d4db8f937bb5a0cc3ac2eeed58dd4da210734f00db54a4e"
+  },
+  {
+    "path": "launch-command.txt",
+    "sha256": "38d0d2b3f867c47d2cde2b131f49329657fb2a6124a2090031d934f332e6aa30",
+    "bytes": 4843,
+    "kind": "文本记录",
+    "source_sha256": "38d0d2b3f867c47d2cde2b131f49329657fb2a6124a2090031d934f332e6aa30"
+  },
+  {
+    "path": "scripts/run-glm5.3-flash-300B-8nodes-geo3k-long200-sharedtp1-profile-first.sh",
+    "sha256": "26ab4476c2a1756cc3cfff2357cc613ab8722d3b7500b5ff83d234fd376f144c",
+    "bytes": 7484,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "26ab4476c2a1756cc3cfff2357cc613ab8722d3b7500b5ff83d234fd376f144c"
+  },
+  {
+    "path": "scripts/run-glm53-8node-long200-shared.sh",
+    "sha256": "784eeb013fb3e4388369f7f5a70172f2be0d31da1f077905d187172db8f7a502",
+    "bytes": 664,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "784eeb013fb3e4388369f7f5a70172f2be0d31da1f077905d187172db8f7a502"
+  },
+  {
+    "path": "step-metrics.json",
+    "sha256": "c44353298d410ae92306584f17bfe204afe5e13612e2ad47796fb8007d59433f",
+    "bytes": 3490,
+    "kind": "结构化记录",
+    "source_sha256": "c44353298d410ae92306584f17bfe204afe5e13612e2ad47796fb8007d59433f"
+  },
+  {
+    "path": "submission.json",
+    "sha256": "2a4e86a5f71a976c37f79fdf4ea83eda321dc1aa889e98165cea0c24d1dae220",
+    "bytes": 2162,
+    "kind": "结构化记录",
+    "source_sha256": "f6fe80fad59e098140a7acf0cd6f12a1027c097a476759e8d5a276455aaf31d4",
+    "redactions": {
+      "node_address": 8
+    }
+  },
+  {
+    "path": "八机全层长跑报告.md",
+    "sha256": "779dcdb8cced7b9e95a5355c21df948bcd5fe32e05f7efc1e94ae0a8e6b4ad8d",
+    "bytes": 11849,
+    "kind": "报告",
+    "source_sha256": "c136c268c0d6bb9f699ec5b8326ad38c260992425d4dacc8e1c190dc71ff1ae5",
+    "redactions": {
+      "node_address": 27
+    }
+  }
+]

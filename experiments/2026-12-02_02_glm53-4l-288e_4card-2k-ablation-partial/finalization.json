@@ -1,0 +1,13 @@
+{
+  "status": "campaign stopped; partial evidence archived",
+  "last_event": {
+    "time": "2026-12-02T16:40:00+08:00",
+    "event": "stopped",
+    "error": "RuntimeError",
+    "message": "Experiment ab128_native_a_162310 failed validation. See driver.log and the failed record."
+  },
+  "report_rc": 0,
+  "all_source_hashes_match": true,
+  "cards_idle_at_snapshot": true,
+  "archive": "evidence.tar.gz"
+}

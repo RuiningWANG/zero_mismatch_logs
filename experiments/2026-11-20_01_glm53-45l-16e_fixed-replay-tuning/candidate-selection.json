@@ -1,0 +1,14 @@
+{
+  "flags": {
+    "GLM53_TUNE_ORDERED_SUM": "1",
+    "GLM53_TUNE_KDA_ZERO_STATE": "1",
+    "GLM53_TUNE_KDA_TILE": "64",
+    "GLM53_TUNE_MOE_UP": "1"
+  },
+  "tile_ratios": {
+    "16": 2.02632248730629,
+    "32": 1.0064256120737405,
+    "64": 0.5126386243304479
+  },
+  "micro_exit": 0
+}

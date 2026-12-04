@@ -1,0 +1,101 @@
+{
+  "native": {
+    "realpath": "/mnt/share/l00804615/glm5.3flash_release/src/sglang",
+    "commit": "ce1d3470350a42edc3a2b4c95dc7bd2d8ae13017",
+    "paths": {
+      "python/sglang/srt/hardware_backend/npu/attention/ascend_kda_backend.py": {
+        "path": "/mnt/share/l00804615/glm5.3flash_release/src/sglang/python/sglang/srt/hardware_backend/npu/attention/ascend_kda_backend.py",
+        "sha256": "9956a9a97d85f9351c08b7ca8a7fd657e8ed6b177ff1f44f5289220df83390bd"
+      },
+      "python/sglang/srt/layers/attention/attention_registry.py": {
+        "path": "/mnt/share/l00804615/glm5.3flash_release/src/sglang/python/sglang/srt/layers/attention/attention_registry.py",
+        "sha256": "3311361e81bc7b188471c92843f338031b0beacb77c3d34f2a30f39a30d1fa14"
+      },
+      "python/sglang/srt/layers/attention/linear/kda_backend.py": {
+        "path": "/mnt/share/l00804615/glm5.3flash_release/src/sglang/python/sglang/srt/layers/attention/linear/kda_backend.py",
+        "sha256": "a9382ec44e08bc30306ce7a9641dbab87ffa6997b24088762299d875a74ee5e7"
+      },
+      "python/sglang/srt/models/glm5_next.py": {
+        "path": "/mnt/share/l00804615/glm5.3flash_release/src/sglang/python/sglang/srt/models/glm5_next.py",
+        "sha256": "ccc5f4f1e7cfd2478078bd5e9ece5a6e6cf7d18769fb984784ce4348b153f44b"
+      },
+      "python/sglang/srt/distributed/device_communicators/triton_symm_mem_ag.py": {
+        "path": "/mnt/share/l00804615/glm5.3flash_release/src/sglang/python/sglang/srt/distributed/device_communicators/triton_symm_mem_ag.py",
+        "sha256": "f077f2f089f1be1be831d58f082dd1e9ed3a44cb746da052675950bef70d9c80"
+      },
+      "python/sglang/srt/managers/io_struct.py": {
+        "path": "/mnt/share/l00804615/glm5.3flash_release/src/sglang/python/sglang/srt/managers/io_struct.py",
+        "sha256": "f144bdad45275370e8bc778800f05f3f77809d1af504a5043341dd9382a933a2"
+      },
+      "python/sglang/srt/managers/scheduler_components/profiler_manager.py": {
+        "path": "/mnt/share/l00804615/glm5.3flash_release/src/sglang/python/sglang/srt/managers/scheduler_components/profiler_manager.py",
+        "sha256": "56239b4117f48391cfcb1ea18c94cefd1fa3709c8f8082e1c9b4dd2322cea579"
+      },
+      "python/sglang/srt/model_executor/model_runner_components/load_model_utils.py": {
+        "path": "/mnt/share/l00804615/glm5.3flash_release/src/sglang/python/sglang/srt/model_executor/model_runner_components/load_model_utils.py",
+        "sha256": "d2f82cf996aeeea855d9b37497320b0ad0cbfe54a44437a80d1d7377eed585c8"
+      }
+    },
+    "tracked_status": [
+      "M python/sglang/srt/distributed/device_communicators/triton_symm_mem_ag.py",
+      " M python/sglang/srt/managers/io_struct.py",
+      " M python/sglang/srt/managers/scheduler_components/profiler_manager.py",
+      " M python/sglang/srt/model_executor/model_runner_components/load_model_utils.py"
+    ],
+    "scripts": {
+      "model.sh": {
+        "path": "/mnt/share/w00876333/glm5.3/4layer_1130/sim2_native/script/model.sh",
+        "sha256": "e90c91312d4c550bd7d4cb908240639e25e5e5a8f04028af80b3a00111963f27"
+      },
+      "env.sh": {
+        "path": "/mnt/share/w00876333/glm5.3/4layer_1130/sim2_native/script/env.sh",
+        "sha256": "bb0c41c62bf6c62bf7bfbf75a82fa4256a4636ea7c9488c777d861c8f06915b6"
+      },
+      "launch_common.sh": {
+        "path": "/mnt/share/w00876333/glm5.3/4layer_1130/sim2_native/script/launch_common.sh",
+        "sha256": "15d5e44defd13541931aaaf0924ecdf53ca392f88a43c8a2b135524a34d02799"
+      },
+      "run.sh": {
+        "path": "/mnt/share/w00876333/glm5.3/4layer_1130/sim2_native/script/run.sh",
+        "sha256": "f6f4d11d73dc15d30e3af9dbe39264fba1e91798d27ad3c20e504cd995acf86a"
+      }
+    },
+    "tracked_diff_sha256": "00ed795885c6aaeba98fe8d7b64b526dfe871c50cf7a9ca4df6d22c3e2390d8a"
+  },
+  "final": {
+    "commit": "f3c0ec271749418b9307a2295a4769508856a358",
+    "checkout": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358",
+    "sources": {
+      "sglang/srt/layers/attention/linear/kda_backend.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/layers/attention/linear/kda_backend.py",
+        "sha256": "bedf3469af0dee26ad732e45a600f743669b61a34c6705c2e595b4ded22febc4"
+      },
+      "sglang/srt/layers/attention/linear/kda_slot_conv.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/layers/attention/linear/kda_slot_conv.py",
+        "sha256": "ae0f1a2b6e0573e0b36f112f57e6ab109580db5d170ffc01b88f8b3089563c74"
+      },
+      "sglang/kernels/ops/attention/linear/fused_sigmoid_gating_recurrent.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/kernels/ops/attention/linear/fused_sigmoid_gating_recurrent.py",
+        "sha256": "452cceaf95fb4ab6a0986d68c8aba3178788f6bd41c7382943cf73a30a721cfe"
+      },
+      "sglang/srt/zero_mismatch/moe_layout.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/zero_mismatch/moe_layout.py",
+        "sha256": "7afab7c9667273b8ceb98660d3a657145c22e8d1b43a82a4d693b022f85258a7"
+      },
+      "sglang/srt/layers/layer_boundary/exit.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/layers/layer_boundary/exit.py",
+        "sha256": "409db5f05e186111a5cd87616b9d13af94b78ce212cb708194e30931f5fe8ddd"
+      }
+    },
+    "scripts": {
+      "env.sh": "603fb5662217716d5d22cbc9e5291a5ed46e4be5500cae937f187b926513c69c",
+      "launch_common.sh": "15d5e44defd13541931aaaf0924ecdf53ca392f88a43c8a2b135524a34d02799",
+      "model.sh": "e90c91312d4c550bd7d4cb908240639e25e5e5a8f04028af80b3a00111963f27",
+      "run.sh": "59b8264e474a6e33f6bae351edfb82326aebfe7defe4f92edfef89ce714520c7"
+    }
+  },
+  "native_fixture": "/mnt/share/w00876333/glm5.3/4layer_1130/sim2_native",
+  "training_fixture": "/mnt/share/w00876333/glm5.3/4layer_1130/kda_tuning_1201/optimized2",
+  "final_sglang": "/mnt/share/w00876333/glm5.3/4layer_1130/module_ablation_1202/source/sglang-final",
+  "static_sources": true
+}

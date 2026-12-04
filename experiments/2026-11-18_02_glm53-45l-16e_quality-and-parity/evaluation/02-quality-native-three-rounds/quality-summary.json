@@ -1,0 +1,21 @@
+{
+  "geo3k": {
+    "responses": 4152,
+    "reward_sum": 1656.0,
+    "mean_reward": 0.3988439306358382,
+    "rounds": {
+      "0": {
+        "responses": 1384,
+        "mean_reward": 0.38439306358381503
+      },
+      "1": {
+        "responses": 1384,
+        "mean_reward": 0.4082369942196532
+      },
+      "2": {
+        "responses": 1384,
+        "mean_reward": 0.40390173410404623
+      }
+    }
+  }
+}

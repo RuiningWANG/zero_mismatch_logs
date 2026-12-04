@@ -1,0 +1,22 @@
+[
+  {
+    "path": "GLM53-4L-训推一致性实验总结.md",
+    "sha256": "02291efacf7892d92de41762edd21301ebbfe6771d15341c110e385a5de557c3",
+    "bytes": 7430,
+    "kind": "报告",
+    "source_sha256": "6efc47c8b69fcc807575a4f403d31910bfc4b9521443ced5dfd102c9471d1d9f",
+    "redactions": {
+      "node_address": 2
+    }
+  },
+  {
+    "path": "减层4层训推一致性实现.md",
+    "sha256": "5402f48b03a35e78683bd4b4133e4ac2786e560d824b68ccf7da225766e7e16b",
+    "bytes": 29864,
+    "kind": "报告",
+    "source_sha256": "e5e91149002c88d096dd88f5055721c617cdb55280344de7ec4b072518a61384",
+    "redactions": {
+      "node_address": 1
+    }
+  }
+]

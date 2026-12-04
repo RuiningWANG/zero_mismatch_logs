@@ -1,0 +1,2666 @@
+{
+  "status": "SUCCEEDED",
+  "steps": 220,
+  "samples": 14080,
+  "minimum_steps": 300,
+  "minimum_steps_reached": false,
+  "valid_tokens": 2565205,
+  "mismatch_tokens": 0,
+  "all_official_logpdiff_zero": true,
+  "all_actual_policy_fp32_bits_equal": true,
+  "all_receipt_token_multisets_match_audits": true,
+  "original_recipe_pass": true,
+  "observed_graph_decode_batches": 10992,
+  "deterministic_level_3_processes": 30,
+  "gradients": {
+    "all_finite": true,
+    "positive_steps": 220,
+    "zero_steps": 0,
+    "maximum": 3578777.5,
+    "minimum": 59267.390625
+  },
+  "audit_note": "Policy scores were captured only in the actual requires-grad actor loss path",
+  "rows": [
+    {
+      "step": 0,
+      "samples": 64,
+      "valid_tokens": 15207,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 484575.96875,
+      "loss": -0.11102115362882614
+    },
+    {
+      "step": 1,
+      "samples": 64,
+      "valid_tokens": 11089,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 462775.0,
+      "loss": -0.23859325051307678
+    },
+    {
+      "step": 2,
+      "samples": 64,
+      "valid_tokens": 11678,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 210687.078125,
+      "loss": -0.08435708284378052
+    },
+    {
+      "step": 3,
+      "samples": 64,
+      "valid_tokens": 9624,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 418729.34375,
+      "loss": -0.03146868199110031
+    },
+    {
+      "step": 4,
+      "samples": 64,
+      "valid_tokens": 7693,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 781560.1875,
+      "loss": -0.3977670967578888
+    },
+    {
+      "step": 5,
+      "samples": 64,
+      "valid_tokens": 11236,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 510128.65625,
+      "loss": -0.3104475736618042
+    },
+    {
+      "step": 6,
+      "samples": 64,
+      "valid_tokens": 8230,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 590541.875,
+      "loss": -0.1321885585784912
+    },
+    {
+      "step": 7,
+      "samples": 64,
+      "valid_tokens": 9087,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 1012141.0625,
+      "loss": -0.10035811364650726
+    },
+    {
+      "step": 8,
+      "samples": 64,
+      "valid_tokens": 8060,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 2494245.0,
+      "loss": -0.13233786821365356
+    },
+    {
+      "step": 9,
+      "samples": 64,
+      "valid_tokens": 7837,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 510516.1875,
+      "loss": -0.3377225399017334
+    },
+    {
+      "step": 10,
+      "samples": 64,
+      "valid_tokens": 7010,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 586717.75,
+      "loss": -0.4003840684890747
+    },
+    {
+      "step": 11,
+      "samples": 64,
+      "valid_tokens": 17478,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 688218.375,
+      "loss": -0.24185393750667572
+    },
+    {
+      "step": 12,
+      "samples": 64,
+      "valid_tokens": 11160,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 1567783.75,
+      "loss": -0.28121548891067505
+    },
+    {
+      "step": 13,
+      "samples": 64,
+      "valid_tokens": 4051,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 955808.375,
+      "loss": -0.3770228922367096
+    },
+    {
+      "step": 14,
+      "samples": 64,
+      "valid_tokens": 9428,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 941709.8125,
+      "loss": -0.28807732462882996
+    },
+    {
+      "step": 15,
+      "samples": 64,
+      "valid_tokens": 9338,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 624531.5625,
+      "loss": -0.12405334413051605
+    },
+    {
+      "step": 16,
+      "samples": 64,
+      "valid_tokens": 9236,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 503159.34375,
+      "loss": -0.27711278200149536
+    },
+    {
+      "step": 17,
+      "samples": 64,
+      "valid_tokens": 11006,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 523511.59375,
+      "loss": -0.2834476828575134
+    },
+    {
+      "step": 18,
+      "samples": 64,
+      "valid_tokens": 17308,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 345998.3125,
+      "loss": -0.11422214657068253
+    },
+    {
+      "step": 19,
+      "samples": 64,
+      "valid_tokens": 10304,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 3578777.5,
+      "loss": -0.3917628228664398
+    },
+    {
+      "step": 20,
+      "samples": 64,
+      "valid_tokens": 9273,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 1190197.375,
+      "loss": -0.15724928677082062
+    },
+    {
+      "step": 21,
+      "samples": 64,
+      "valid_tokens": 5222,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 1463860.25,
+      "loss": -0.2013801634311676
+    },
+    {
+      "step": 22,
+      "samples": 64,
+      "valid_tokens": 15541,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 727789.6875,
+      "loss": -0.2356719672679901
+    },
+    {
+      "step": 23,
+      "samples": 64,
+      "valid_tokens": 14238,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 762968.375,
+      "loss": -0.18164968490600586
+    },
+    {
+      "step": 24,
+      "samples": 64,
+      "valid_tokens": 11859,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 530026.1875,
+      "loss": -0.1906028687953949
+    },
+    {
+      "step": 25,
+      "samples": 64,
+      "valid_tokens": 17954,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 465377.0625,
+      "loss": -0.03491619974374771
+    },
+    {
+      "step": 26,
+      "samples": 64,
+      "valid_tokens": 11118,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 548983.9375,
+      "loss": -0.4049408733844757
+    },
+    {
+      "step": 27,
+      "samples": 64,
+      "valid_tokens": 7179,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 626993.6875,
+      "loss": -0.2446584701538086
+    },
+    {
+      "step": 28,
+      "samples": 64,
+      "valid_tokens": 5124,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 918003.1875,
+      "loss": -0.40815648436546326
+    },
+    {
+      "step": 29,
+      "samples": 64,
+      "valid_tokens": 5688,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 1991102.625,
+      "loss": -0.25592777132987976
+    },
+    {
+      "step": 30,
+      "samples": 64,
+      "valid_tokens": 11483,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 602641.875,
+      "loss": -0.1513877809047699
+    },
+    {
+      "step": 31,
+      "samples": 64,
+      "valid_tokens": 26164,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 1214519.5,
+      "loss": -0.32380637526512146
+    },
+    {
+      "step": 32,
+      "samples": 64,
+      "valid_tokens": 21139,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 883158.375,
+      "loss": -0.32452118396759033
+    },
+    {
+      "step": 33,
+      "samples": 64,
+      "valid_tokens": 7335,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 395633.21875,
+      "loss": -0.28727641701698303
+    },
+    {
+      "step": 34,
+      "samples": 64,
+      "valid_tokens": 5525,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 953521.25,
+      "loss": -0.43460506200790405
+    },
+    {
+      "step": 35,
+      "samples": 64,
+      "valid_tokens": 7077,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 550878.875,
+      "loss": -0.18724168837070465
+    },
+    {
+      "step": 36,
+      "samples": 64,
+      "valid_tokens": 13202,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 529546.8125,
+      "loss": -0.06513133645057678
+    },
+    {
+      "step": 37,
+      "samples": 64,
+      "valid_tokens": 7692,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 1101888.0,
+      "loss": -0.34916865825653076
+    },
+    {
+      "step": 38,
+      "samples": 64,
+      "valid_tokens": 15003,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 601964.75,
+      "loss": -0.14030319452285767
+    },
+    {
+      "step": 39,
+      "samples": 64,
+      "valid_tokens": 10774,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 392872.53125,
+      "loss": -0.08419658988714218
+    },
+    {
+      "step": 40,
+      "samples": 64,
+      "valid_tokens": 8988,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 1029067.5625,
+      "loss": -0.2674894332885742
+    },
+    {
+      "step": 41,
+      "samples": 64,
+      "valid_tokens": 13314,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 818600.125,
+      "loss": -0.2940620481967926
+    },
+    {
+      "step": 42,
+      "samples": 64,
+      "valid_tokens": 5665,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 320453.75,
+      "loss": -0.17619574069976807
+    },
+    {
+      "step": 43,
+      "samples": 64,
+      "valid_tokens": 15684,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 338687.65625,
+      "loss": -0.12331219762563705
+    },
+    {
+      "step": 44,
+      "samples": 64,
+      "valid_tokens": 3523,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 220711.75,
+      "loss": -0.00503941997885704
+    },
+    {
+      "step": 45,
+      "samples": 64,
+      "valid_tokens": 19971,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 289041.6875,
+      "loss": -0.03773896396160126
+    },
+    {
+      "step": 46,
+      "samples": 64,
+      "valid_tokens": 17840,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 278338.28125,
+      "loss": -0.03864847868680954
+    },
+    {
+      "step": 47,
+      "samples": 64,
+      "valid_tokens": 17441,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 641651.75,
+      "loss": -0.3406386077404022
+    },
+    {
+      "step": 48,
+      "samples": 64,
+      "valid_tokens": 9097,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 262151.3125,
+      "loss": -0.26301339268684387
+    },
+    {
+      "step": 49,
+      "samples": 64,
+      "valid_tokens": 11653,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 364184.46875,
+      "loss": -0.6080725193023682
+    },
+    {
+      "step": 50,
+      "samples": 64,
+      "valid_tokens": 876,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 460431.0625,
+      "loss": -0.2865868806838989
+    },
+    {
+      "step": 51,
+      "samples": 64,
+      "valid_tokens": 7022,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 714089.375,
+      "loss": -0.17748050391674042
+    },
+    {
+      "step": 52,
+      "samples": 64,
+      "valid_tokens": 10665,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 423548.53125,
+      "loss": -0.1951441466808319
+    },
+    {
+      "step": 53,
+      "samples": 64,
+      "valid_tokens": 17753,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 843686.75,
+      "loss": -0.288250207901001
+    },
+    {
+      "step": 54,
+      "samples": 64,
+      "valid_tokens": 15893,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 363480.53125,
+      "loss": 0.017251115292310715
+    },
+    {
+      "step": 55,
+      "samples": 64,
+      "valid_tokens": 13443,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 339565.46875,
+      "loss": -0.0056051164865493774
+    },
+    {
+      "step": 56,
+      "samples": 64,
+      "valid_tokens": 9749,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 1066534.5,
+      "loss": -0.4193026125431061
+    },
+    {
+      "step": 57,
+      "samples": 64,
+      "valid_tokens": 8403,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 488740.71875,
+      "loss": -0.4438364803791046
+    },
+    {
+      "step": 58,
+      "samples": 64,
+      "valid_tokens": 7685,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 350287.65625,
+      "loss": -0.2536934018135071
+    },
+    {
+      "step": 59,
+      "samples": 64,
+      "valid_tokens": 13364,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 345100.875,
+      "loss": -0.29464685916900635
+    },
+    {
+      "step": 60,
+      "samples": 64,
+      "valid_tokens": 25680,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 218408.234375,
+      "loss": 0.04927004128694534
+    },
+    {
+      "step": 61,
+      "samples": 64,
+      "valid_tokens": 7722,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 366818.96875,
+      "loss": 0.026641078293323517
+    },
+    {
+      "step": 62,
+      "samples": 64,
+      "valid_tokens": 11533,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 1095327.5,
+      "loss": -0.1803562343120575
+    },
+    {
+      "step": 63,
+      "samples": 64,
+      "valid_tokens": 14333,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 304135.0,
+      "loss": -0.0184555035084486
+    },
+    {
+      "step": 64,
+      "samples": 64,
+      "valid_tokens": 9617,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 234837.40625,
+      "loss": -0.12980350852012634
+    },
+    {
+      "step": 65,
+      "samples": 64,
+      "valid_tokens": 13737,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 512246.75,
+      "loss": 0.016953304409980774
+    },
+    {
+      "step": 66,
+      "samples": 64,
+      "valid_tokens": 17358,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 486690.34375,
+      "loss": -0.22265362739562988
+    },
+    {
+      "step": 67,
+      "samples": 64,
+      "valid_tokens": 11569,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 519076.125,
+      "loss": 0.06384868174791336
+    },
+    {
+      "step": 68,
+      "samples": 64,
+      "valid_tokens": 17847,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 835915.0625,
+      "loss": 0.11402510851621628
+    },
+    {
+      "step": 69,
+      "samples": 64,
+      "valid_tokens": 14871,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 297028.71875,
+      "loss": -0.1122930720448494
+    },
+    {
+      "step": 70,
+      "samples": 64,
+      "valid_tokens": 11442,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 335208.1875,
+      "loss": -0.4322727620601654
+    },
+    {
+      "step": 71,
+      "samples": 64,
+      "valid_tokens": 19233,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 677280.3125,
+      "loss": -0.19014756381511688
+    },
+    {
+      "step": 72,
+      "samples": 64,
+      "valid_tokens": 11305,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 715812.875,
+      "loss": -0.22583265602588654
+    },
+    {
+      "step": 73,
+      "samples": 64,
+      "valid_tokens": 4825,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 474285.0,
+      "loss": -0.26723527908325195
+    },
+    {
+      "step": 74,
+      "samples": 64,
+      "valid_tokens": 10045,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 674898.9375,
+      "loss": -0.2280612289905548
+    },
+    {
+      "step": 75,
+      "samples": 64,
+      "valid_tokens": 11518,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 1999444.0,
+      "loss": -0.4547864496707916
+    },
+    {
+      "step": 76,
+      "samples": 64,
+      "valid_tokens": 15394,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 303789.84375,
+      "loss": -0.14312821626663208
+    },
+    {
+      "step": 77,
+      "samples": 64,
+      "valid_tokens": 12351,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 445399.8125,
+      "loss": -0.15110009908676147
+    },
+    {
+      "step": 78,
+      "samples": 64,
+      "valid_tokens": 15982,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 359132.625,
+      "loss": -0.08695730566978455
+    },
+    {
+      "step": 79,
+      "samples": 64,
+      "valid_tokens": 7250,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 492628.96875,
+      "loss": -0.19676081836223602
+    },
+    {
+      "step": 80,
+      "samples": 64,
+      "valid_tokens": 23662,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 144435.109375,
+      "loss": 0.021554697304964066
+    },
+    {
+      "step": 81,
+      "samples": 64,
+      "valid_tokens": 15726,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 512274.0625,
+      "loss": -0.15945100784301758
+    },
+    {
+      "step": 82,
+      "samples": 64,
+      "valid_tokens": 9995,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 328631.59375,
+      "loss": 0.05653522163629532
+    },
+    {
+      "step": 83,
+      "samples": 64,
+      "valid_tokens": 15644,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 514534.34375,
+      "loss": -0.0030524544417858124
+    },
+    {
+      "step": 84,
+      "samples": 64,
+      "valid_tokens": 12744,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 799123.375,
+      "loss": -0.2836931049823761
+    },
+    {
+      "step": 85,
+      "samples": 64,
+      "valid_tokens": 11816,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 322571.59375,
+      "loss": -0.05040701478719711
+    },
+    {
+      "step": 86,
+      "samples": 64,
+      "valid_tokens": 14571,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 397758.34375,
+      "loss": -0.21592384576797485
+    },
+    {
+      "step": 87,
+      "samples": 64,
+      "valid_tokens": 15658,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 267040.71875,
+      "loss": 0.14046695828437805
+    },
+    {
+      "step": 88,
+      "samples": 64,
+      "valid_tokens": 13462,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 459345.5,
+      "loss": -0.15909186005592346
+    },
+    {
+      "step": 89,
+      "samples": 64,
+      "valid_tokens": 17366,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 278285.1875,
+      "loss": 0.0005256868898868561
+    },
+    {
+      "step": 90,
+      "samples": 64,
+      "valid_tokens": 22531,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 370790.3125,
+      "loss": -0.12150164693593979
+    },
+    {
+      "step": 91,
+      "samples": 64,
+      "valid_tokens": 7152,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 478855.21875,
+      "loss": -0.36893782019615173
+    },
+    {
+      "step": 92,
+      "samples": 64,
+      "valid_tokens": 21695,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 505578.15625,
+      "loss": -0.23854245245456696
+    },
+    {
+      "step": 93,
+      "samples": 64,
+      "valid_tokens": 6133,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 192561.8125,
+      "loss": -0.08761977404356003
+    },
+    {
+      "step": 94,
+      "samples": 64,
+      "valid_tokens": 13221,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 522697.4375,
+      "loss": 0.03507944568991661
+    },
+    {
+      "step": 95,
+      "samples": 64,
+      "valid_tokens": 9539,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 536572.6875,
+      "loss": -0.008795986883342266
+    },
+    {
+      "step": 96,
+      "samples": 64,
+      "valid_tokens": 16248,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 612612.1875,
+      "loss": -0.16200193762779236
+    },
+    {
+      "step": 97,
+      "samples": 64,
+      "valid_tokens": 21654,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 509073.84375,
+      "loss": -0.1724204421043396
+    },
+    {
+      "step": 98,
+      "samples": 64,
+      "valid_tokens": 13152,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 335683.6875,
+      "loss": -0.05732608959078789
+    },
+    {
+      "step": 99,
+      "samples": 64,
+      "valid_tokens": 15804,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 371160.4375,
+      "loss": -0.13036224246025085
+    },
+    {
+      "step": 100,
+      "samples": 64,
+      "valid_tokens": 15879,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 322335.28125,
+      "loss": -0.04422936961054802
+    },
+    {
+      "step": 101,
+      "samples": 64,
+      "valid_tokens": 7783,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 394609.8125,
+      "loss": -0.10909120738506317
+    },
+    {
+      "step": 102,
+      "samples": 64,
+      "valid_tokens": 7070,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 603987.1875,
+      "loss": -0.02594851329922676
+    },
+    {
+      "step": 103,
+      "samples": 64,
+      "valid_tokens": 17251,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 300500.15625,
+      "loss": -0.09361417591571808
+    },
+    {
+      "step": 104,
+      "samples": 64,
+      "valid_tokens": 10493,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 201874.734375,
+      "loss": -0.050414834171533585
+    },
+    {
+      "step": 105,
+      "samples": 64,
+      "valid_tokens": 9448,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 832044.5,
+      "loss": 0.1531141698360443
+    },
+    {
+      "step": 106,
+      "samples": 64,
+      "valid_tokens": 17933,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 288362.3125,
+      "loss": -0.008379703387618065
+    },
+    {
+      "step": 107,
+      "samples": 64,
+      "valid_tokens": 3270,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 362638.53125,
+      "loss": -0.18566353619098663
+    },
+    {
+      "step": 108,
+      "samples": 64,
+      "valid_tokens": 17746,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 242831.625,
+      "loss": -0.007218345999717712
+    },
+    {
+      "step": 109,
+      "samples": 64,
+      "valid_tokens": 15545,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 624817.75,
+      "loss": 0.05732151120901108
+    },
+    {
+      "step": 110,
+      "samples": 64,
+      "valid_tokens": 26399,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 436015.0,
+      "loss": 0.08568106591701508
+    },
+    {
+      "step": 111,
+      "samples": 64,
+      "valid_tokens": 18259,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 273304.46875,
+      "loss": 0.020938558503985405
+    },
+    {
+      "step": 112,
+      "samples": 64,
+      "valid_tokens": 17502,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 258863.265625,
+      "loss": 0.05694897472858429
+    },
+    {
+      "step": 113,
+      "samples": 64,
+      "valid_tokens": 23254,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 178505.203125,
+      "loss": -0.0716678574681282
+    },
+    {
+      "step": 114,
+      "samples": 64,
+      "valid_tokens": 8012,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 266990.9375,
+      "loss": -0.05366472527384758
+    },
+    {
+      "step": 115,
+      "samples": 64,
+      "valid_tokens": 13119,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 252157.75,
+      "loss": -0.0710829570889473
+    },
+    {
+      "step": 116,
+      "samples": 64,
+      "valid_tokens": 11738,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 771295.5625,
+      "loss": 0.028917526826262474
+    },
+    {
+      "step": 117,
+      "samples": 64,
+      "valid_tokens": 11515,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 204909.9375,
+      "loss": 0.03973924368619919
+    },
+    {
+      "step": 118,
+      "samples": 64,
+      "valid_tokens": 25863,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 833061.25,
+      "loss": 0.02567179501056671
+    },
+    {
+      "step": 119,
+      "samples": 64,
+      "valid_tokens": 9362,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 185266.453125,
+      "loss": -0.035811085253953934
+    },
+    {
+      "step": 120,
+      "samples": 64,
+      "valid_tokens": 5020,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 286423.15625,
+      "loss": -0.10853476822376251
+    },
+    {
+      "step": 121,
+      "samples": 64,
+      "valid_tokens": 15139,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 1353913.25,
+      "loss": -0.3469123840332031
+    },
+    {
+      "step": 122,
+      "samples": 64,
+      "valid_tokens": 9373,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 392068.21875,
+      "loss": -0.02889961190521717
+    },
+    {
+      "step": 123,
+      "samples": 64,
+      "valid_tokens": 22185,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 335908.125,
+      "loss": -0.08990965783596039
+    },
+    {
+      "step": 124,
+      "samples": 64,
+      "valid_tokens": 8551,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 374832.90625,
+      "loss": -0.22781504690647125
+    },
+    {
+      "step": 125,
+      "samples": 64,
+      "valid_tokens": 22654,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 557156.375,
+      "loss": -0.11316819489002228
+    },
+    {
+      "step": 126,
+      "samples": 64,
+      "valid_tokens": 15244,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 340040.9375,
+      "loss": 0.07203547656536102
+    },
+    {
+      "step": 127,
+      "samples": 64,
+      "valid_tokens": 21969,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 483425.75,
+      "loss": 0.012614194303750992
+    },
+    {
+      "step": 128,
+      "samples": 64,
+      "valid_tokens": 17464,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 337087.25,
+      "loss": -0.05197281390428543
+    },
+    {
+      "step": 129,
+      "samples": 64,
+      "valid_tokens": 14752,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 417845.34375,
+      "loss": -0.0768335610628128
+    },
+    {
+      "step": 130,
+      "samples": 64,
+      "valid_tokens": 24776,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 254318.703125,
+      "loss": 0.02510908804833889
+    },
+    {
+      "step": 131,
+      "samples": 64,
+      "valid_tokens": 7725,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 447904.1875,
+      "loss": -0.04549366980791092
+    },
+    {
+      "step": 132,
+      "samples": 64,
+      "valid_tokens": 19813,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 492011.28125,
+      "loss": 0.07348693907260895
+    },
+    {
+      "step": 133,
+      "samples": 64,
+      "valid_tokens": 17516,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 315431.6875,
+      "loss": -0.09980079531669617
+    },
+    {
+      "step": 134,
+      "samples": 64,
+      "valid_tokens": 15435,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 517781.96875,
+      "loss": -0.1664533019065857
+    },
+    {
+      "step": 135,
+      "samples": 64,
+      "valid_tokens": 15497,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 201970.28125,
+      "loss": -0.05655969679355621
+    },
+    {
+      "step": 136,
+      "samples": 64,
+      "valid_tokens": 5318,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 189417.265625,
+      "loss": -0.10074250400066376
+    },
+    {
+      "step": 137,
+      "samples": 64,
+      "valid_tokens": 9679,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 619478.0,
+      "loss": -0.006215609610080719
+    },
+    {
+      "step": 138,
+      "samples": 64,
+      "valid_tokens": 5866,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 544906.8125,
+      "loss": -0.1867576241493225
+    },
+    {
+      "step": 139,
+      "samples": 64,
+      "valid_tokens": 15755,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 329896.375,
+      "loss": 0.06541286408901215
+    },
+    {
+      "step": 140,
+      "samples": 64,
+      "valid_tokens": 13115,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 626652.125,
+      "loss": -0.14538060128688812
+    },
+    {
+      "step": 141,
+      "samples": 64,
+      "valid_tokens": 1141,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 375065.9375,
+      "loss": -0.02580942027270794
+    },
+    {
+      "step": 142,
+      "samples": 64,
+      "valid_tokens": 16475,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 382756.9375,
+      "loss": 0.025422783568501472
+    },
+    {
+      "step": 143,
+      "samples": 64,
+      "valid_tokens": 5936,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 2338926.0,
+      "loss": -0.24889174103736877
+    },
+    {
+      "step": 144,
+      "samples": 64,
+      "valid_tokens": 857,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 273093.125,
+      "loss": -0.14407336711883545
+    },
+    {
+      "step": 145,
+      "samples": 64,
+      "valid_tokens": 10576,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 391868.59375,
+      "loss": -0.0684414654970169
+    },
+    {
+      "step": 146,
+      "samples": 64,
+      "valid_tokens": 9256,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 456628.78125,
+      "loss": -0.16551804542541504
+    },
+    {
+      "step": 147,
+      "samples": 64,
+      "valid_tokens": 7416,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 297440.46875,
+      "loss": -0.022770866751670837
+    },
+    {
+      "step": 148,
+      "samples": 64,
+      "valid_tokens": 7794,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 427081.5,
+      "loss": -0.021152183413505554
+    },
+    {
+      "step": 149,
+      "samples": 64,
+      "valid_tokens": 11419,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 678678.1875,
+      "loss": -0.0021947408095002174
+    },
+    {
+      "step": 150,
+      "samples": 64,
+      "valid_tokens": 18554,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 330183.03125,
+      "loss": -0.03387879580259323
+    },
+    {
+      "step": 151,
+      "samples": 64,
+      "valid_tokens": 18587,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 409813.78125,
+      "loss": -0.10115529596805573
+    },
+    {
+      "step": 152,
+      "samples": 64,
+      "valid_tokens": 15564,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 699623.0625,
+      "loss": -0.20490401983261108
+    },
+    {
+      "step": 153,
+      "samples": 64,
+      "valid_tokens": 23582,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 756565.875,
+      "loss": -0.03012983500957489
+    },
+    {
+      "step": 154,
+      "samples": 64,
+      "valid_tokens": 14312,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 241466.390625,
+      "loss": 0.02215903252363205
+    },
+    {
+      "step": 155,
+      "samples": 64,
+      "valid_tokens": 15302,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 207858.125,
+      "loss": -0.0937940701842308
+    },
+    {
+      "step": 156,
+      "samples": 64,
+      "valid_tokens": 18940,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 434772.5625,
+      "loss": -0.05230449140071869
+    },
+    {
+      "step": 157,
+      "samples": 64,
+      "valid_tokens": 22552,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 285378.4375,
+      "loss": -0.017456792294979095
+    },
+    {
+      "step": 158,
+      "samples": 64,
+      "valid_tokens": 9839,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 2602717.75,
+      "loss": 0.018788518384099007
+    },
+    {
+      "step": 159,
+      "samples": 64,
+      "valid_tokens": 11254,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 1985760.625,
+      "loss": -0.05807739868760109
+    },
+    {
+      "step": 160,
+      "samples": 64,
+      "valid_tokens": 11161,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 467240.53125,
+      "loss": -0.21718783676624298
+    },
+    {
+      "step": 161,
+      "samples": 64,
+      "valid_tokens": 9151,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 252429.953125,
+      "loss": -0.11772839725017548
+    },
+    {
+      "step": 162,
+      "samples": 64,
+      "valid_tokens": 5724,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 1055871.75,
+      "loss": -0.07011120766401291
+    },
+    {
+      "step": 163,
+      "samples": 64,
+      "valid_tokens": 4802,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 313731.1875,
+      "loss": 0.017031002789735794
+    },
+    {
+      "step": 164,
+      "samples": 64,
+      "valid_tokens": 5393,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 369935.53125,
+      "loss": -0.02338496409356594
+    },
+    {
+      "step": 165,
+      "samples": 64,
+      "valid_tokens": 7425,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 276816.96875,
+      "loss": -0.038538530468940735
+    },
+    {
+      "step": 166,
+      "samples": 64,
+      "valid_tokens": 9412,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 275371.84375,
+      "loss": -0.06013646349310875
+    },
+    {
+      "step": 167,
+      "samples": 64,
+      "valid_tokens": 9210,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 189963.46875,
+      "loss": 0.01705888658761978
+    },
+    {
+      "step": 168,
+      "samples": 64,
+      "valid_tokens": 23679,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 188623.703125,
+      "loss": 0.09097558259963989
+    },
+    {
+      "step": 169,
+      "samples": 64,
+      "valid_tokens": 17532,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 349989.34375,
+      "loss": 0.19025391340255737
+    },
+    {
+      "step": 170,
+      "samples": 64,
+      "valid_tokens": 7396,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 433382.03125,
+      "loss": -0.07194948941469193
+    },
+    {
+      "step": 171,
+      "samples": 64,
+      "valid_tokens": 19746,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 343086.28125,
+      "loss": -0.016496416181325912
+    },
+    {
+      "step": 172,
+      "samples": 64,
+      "valid_tokens": 11174,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 273136.53125,
+      "loss": -0.032221730798482895
+    },
+    {
+      "step": 173,
+      "samples": 64,
+      "valid_tokens": 26374,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 421111.40625,
+      "loss": 0.023670095950365067
+    },
+    {
+      "step": 174,
+      "samples": 64,
+      "valid_tokens": 3483,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 1573400.375,
+      "loss": -0.19588014483451843
+    },
+    {
+      "step": 175,
+      "samples": 64,
+      "valid_tokens": 5664,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 550360.9375,
+      "loss": -0.10544777661561966
+    },
+    {
+      "step": 176,
+      "samples": 64,
+      "valid_tokens": 15200,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 172441.4375,
+      "loss": 0.010259303264319897
+    },
+    {
+      "step": 177,
+      "samples": 64,
+      "valid_tokens": 11982,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 133290.96875,
+      "loss": -0.08203106373548508
+    },
+    {
+      "step": 178,
+      "samples": 64,
+      "valid_tokens": 13567,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 147363.140625,
+      "loss": -0.08671024441719055
+    },
+    {
+      "step": 179,
+      "samples": 64,
+      "valid_tokens": 3014,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 820707.0625,
+      "loss": -0.12651117146015167
+    },
+    {
+      "step": 180,
+      "samples": 64,
+      "valid_tokens": 5388,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 139711.671875,
+      "loss": -0.05801651254296303
+    },
+    {
+      "step": 181,
+      "samples": 64,
+      "valid_tokens": 8323,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 193661.171875,
+      "loss": -0.025986019521951675
+    },
+    {
+      "step": 182,
+      "samples": 64,
+      "valid_tokens": 13237,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 189812.28125,
+      "loss": -0.18971282243728638
+    },
+    {
+      "step": 183,
+      "samples": 64,
+      "valid_tokens": 3329,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 492818.15625,
+      "loss": -0.19312888383865356
+    },
+    {
+      "step": 184,
+      "samples": 64,
+      "valid_tokens": 5122,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 437937.5,
+      "loss": 0.005511637777090073
+    },
+    {
+      "step": 185,
+      "samples": 64,
+      "valid_tokens": 5165,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 189773.546875,
+      "loss": -0.00597497820854187
+    },
+    {
+      "step": 186,
+      "samples": 64,
+      "valid_tokens": 6909,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 191254.65625,
+      "loss": -0.15447376668453217
+    },
+    {
+      "step": 187,
+      "samples": 64,
+      "valid_tokens": 7201,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 306693.28125,
+      "loss": -0.15926669538021088
+    },
+    {
+      "step": 188,
+      "samples": 64,
+      "valid_tokens": 5353,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 350434.5625,
+      "loss": -0.14465737342834473
+    },
+    {
+      "step": 189,
+      "samples": 64,
+      "valid_tokens": 15495,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 309279.875,
+      "loss": -0.0639590471982956
+    },
+    {
+      "step": 190,
+      "samples": 64,
+      "valid_tokens": 17189,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 407410.9375,
+      "loss": -0.32957330346107483
+    },
+    {
+      "step": 191,
+      "samples": 64,
+      "valid_tokens": 6980,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 170689.546875,
+      "loss": 0.006110363639891148
+    },
+    {
+      "step": 192,
+      "samples": 64,
+      "valid_tokens": 11154,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 400050.9375,
+      "loss": -0.1529613882303238
+    },
+    {
+      "step": 193,
+      "samples": 64,
+      "valid_tokens": 11208,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 376689.25,
+      "loss": -0.08988048136234283
+    },
+    {
+      "step": 194,
+      "samples": 64,
+      "valid_tokens": 2812,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 98881.8984375,
+      "loss": -0.02163742110133171
+    },
+    {
+      "step": 195,
+      "samples": 64,
+      "valid_tokens": 19564,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 240996.484375,
+      "loss": -0.043256837874650955
+    },
+    {
+      "step": 196,
+      "samples": 64,
+      "valid_tokens": 6699,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 404855.96875,
+      "loss": -0.1332554817199707
+    },
+    {
+      "step": 197,
+      "samples": 64,
+      "valid_tokens": 2935,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 191197.9375,
+      "loss": 0.037390079349279404
+    },
+    {
+      "step": 198,
+      "samples": 64,
+      "valid_tokens": 9299,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 371895.15625,
+      "loss": -0.06838545948266983
+    },
+    {
+      "step": 199,
+      "samples": 64,
+      "valid_tokens": 10439,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 452780.4375,
+      "loss": -0.22438287734985352
+    },
+    {
+      "step": 200,
+      "samples": 64,
+      "valid_tokens": 5076,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 592591.25,
+      "loss": 0.03423457220196724
+    },
+    {
+      "step": 201,
+      "samples": 64,
+      "valid_tokens": 2615,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 166108.3125,
+      "loss": -0.1159978061914444
+    },
+    {
+      "step": 202,
+      "samples": 64,
+      "valid_tokens": 2686,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 221357.84375,
+      "loss": -0.10769489407539368
+    },
+    {
+      "step": 203,
+      "samples": 64,
+      "valid_tokens": 6755,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 126628.2265625,
+      "loss": 0.012243779376149178
+    },
+    {
+      "step": 204,
+      "samples": 64,
+      "valid_tokens": 9466,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 308080.46875,
+      "loss": -0.04919544979929924
+    },
+    {
+      "step": 205,
+      "samples": 64,
+      "valid_tokens": 6930,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 207166.4375,
+      "loss": -0.12294480949640274
+    },
+    {
+      "step": 206,
+      "samples": 64,
+      "valid_tokens": 703,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 180881.890625,
+      "loss": -0.10376341640949249
+    },
+    {
+      "step": 207,
+      "samples": 64,
+      "valid_tokens": 2372,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 231163.578125,
+      "loss": -0.29286181926727295
+    },
+    {
+      "step": 208,
+      "samples": 64,
+      "valid_tokens": 6876,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 277826.84375,
+      "loss": -0.1282634735107422
+    },
+    {
+      "step": 209,
+      "samples": 64,
+      "valid_tokens": 2884,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 119016.5546875,
+      "loss": -0.08223366737365723
+    },
+    {
+      "step": 210,
+      "samples": 64,
+      "valid_tokens": 7243,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 165537.875,
+      "loss": 0.051240552216768265
+    },
+    {
+      "step": 211,
+      "samples": 64,
+      "valid_tokens": 10903,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 420169.9375,
+      "loss": -0.08859285712242126
+    },
+    {
+      "step": 212,
+      "samples": 64,
+      "valid_tokens": 7380,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 171973.640625,
+      "loss": -0.0957348495721817
+    },
+    {
+      "step": 213,
+      "samples": 64,
+      "valid_tokens": 3031,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 237269.59375,
+      "loss": -0.12739290297031403
+    },
+    {
+      "step": 214,
+      "samples": 64,
+      "valid_tokens": 13024,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 141813.5,
+      "loss": -0.03564552590250969
+    },
+    {
+      "step": 215,
+      "samples": 64,
+      "valid_tokens": 4741,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 129521.25,
+      "loss": -0.08197125047445297
+    },
+    {
+      "step": 216,
+      "samples": 64,
+      "valid_tokens": 4986,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 527068.625,
+      "loss": -0.1321699321269989
+    },
+    {
+      "step": 217,
+      "samples": 64,
+      "valid_tokens": 4738,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 59267.390625,
+      "loss": -0.03181009739637375
+    },
+    {
+      "step": 218,
+      "samples": 64,
+      "valid_tokens": 7349,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 669782.6875,
+      "loss": -0.15821145474910736
+    },
+    {
+      "step": 219,
+      "samples": 64,
+      "valid_tokens": 6850,
+      "ranks": [
+        6,
+        7
+      ],
+      "logpdiff": 0.0,
+      "grad_norm": 140048.328125,
+      "loss": -0.10501903295516968
+    }
+  ],
+  "gate_pass": true
+}

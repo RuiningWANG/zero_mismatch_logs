@@ -1,0 +1,169 @@
+[
+  {
+    "path": "audit/diagnostic-rewards.jsonl",
+    "sha256": "35b88b07b91104b09b0150967bc3adb62120044511f0764a48d6fc64755fc36f",
+    "bytes": 22843,
+    "kind": "逐条输出或评分回执",
+    "source_sha256": "35b88b07b91104b09b0150967bc3adb62120044511f0764a48d6fc64755fc36f"
+  },
+  {
+    "path": "audit/optimizer-weight-rank-0.jsonl",
+    "sha256": "9b7564b059b7ef7594344f1c00ef963aa2eb13e8eddb0154f0f4da8394adb4de",
+    "bytes": 8130,
+    "kind": "逐条输出或评分回执",
+    "source_sha256": "9b7564b059b7ef7594344f1c00ef963aa2eb13e8eddb0154f0f4da8394adb4de"
+  },
+  {
+    "path": "audit/optimizer-weight-rank-1.jsonl",
+    "sha256": "438dbd9ecd8fc64f4b8593f10fd096f65320083b1f28786b0d5962701c41cc8b",
+    "bytes": 8131,
+    "kind": "逐条输出或评分回执",
+    "source_sha256": "438dbd9ecd8fc64f4b8593f10fd096f65320083b1f28786b0d5962701c41cc8b"
+  },
+  {
+    "path": "audit/optimizer-weight-rank-2.jsonl",
+    "sha256": "be6661d5ba23fde5a2a0cdc9d7fcf06851c02a3936331efcf09ea481fab7bd9a",
+    "bytes": 8126,
+    "kind": "逐条输出或评分回执",
+    "source_sha256": "be6661d5ba23fde5a2a0cdc9d7fcf06851c02a3936331efcf09ea481fab7bd9a"
+  },
+  {
+    "path": "audit/optimizer-weight-rank-3.jsonl",
+    "sha256": "9b30e55fbf5fa8676e3bb729ae06b9d68d9f5395a952ef3aceb190c6c8e53003",
+    "bytes": 8123,
+    "kind": "逐条输出或评分回执",
+    "source_sha256": "9b30e55fbf5fa8676e3bb729ae06b9d68d9f5395a952ef3aceb190c6c8e53003"
+  },
+  {
+    "path": "audit/optimizer-weight-rank-4.jsonl",
+    "sha256": "7d4619d0d378471a08fef9f2e65984e5383a0b21377d3ec0a711581a2ff618fe",
+    "bytes": 8046,
+    "kind": "逐条输出或评分回执",
+    "source_sha256": "7d4619d0d378471a08fef9f2e65984e5383a0b21377d3ec0a711581a2ff618fe"
+  },
+  {
+    "path": "audit/optimizer-weight-rank-5.jsonl",
+    "sha256": "8fbd8a5aece069ec3be0f3cb972b002d74684cb7a0df579651da50191bc4cced",
+    "bytes": 8085,
+    "kind": "逐条输出或评分回执",
+    "source_sha256": "8fbd8a5aece069ec3be0f3cb972b002d74684cb7a0df579651da50191bc4cced"
+  },
+  {
+    "path": "audit/optimizer-weight-rank-6.jsonl",
+    "sha256": "7db2e7cc00b6fe192138598a60f67abd3810e7fe76a04c7aa9fd7e6ff1955d96",
+    "bytes": 7834,
+    "kind": "逐条输出或评分回执",
+    "source_sha256": "7db2e7cc00b6fe192138598a60f67abd3810e7fe76a04c7aa9fd7e6ff1955d96"
+  },
+  {
+    "path": "audit/optimizer-weight-rank-7.jsonl",
+    "sha256": "31269e4c7c61b3094c5d5d911e3adec22d636260b92ef90297bf76a44cfcf25d",
+    "bytes": 7833,
+    "kind": "逐条输出或评分回执",
+    "source_sha256": "31269e4c7c61b3094c5d5d911e3adec22d636260b92ef90297bf76a44cfcf25d"
+  },
+  {
+    "path": "audit/strict-actor-audit-rank-6.jsonl",
+    "sha256": "6568440fb8a50e14c66e0ae5025365cdc09599d359ea16576778636b550230d8",
+    "bytes": 447,
+    "kind": "逐条输出或评分回执",
+    "source_sha256": "6568440fb8a50e14c66e0ae5025365cdc09599d359ea16576778636b550230d8"
+  },
+  {
+    "path": "audit/strict-actor-audit-rank-7.jsonl",
+    "sha256": "2253f873f370f2c22060ad1a62bb0e8b7f030e1be9b95cb3aaeaaf892b681318",
+    "bytes": 447,
+    "kind": "逐条输出或评分回执",
+    "source_sha256": "2253f873f370f2c22060ad1a62bb0e8b7f030e1be9b95cb3aaeaaf892b681318"
+  },
+  {
+    "path": "check_nonzero.py",
+    "sha256": "af8cdf8235e11ed502f45218ec3fe7656b826ffd6beb2a321d006976d006dff0",
+    "bytes": 3661,
+    "kind": "实验工具",
+    "source_sha256": "af8cdf8235e11ed502f45218ec3fe7656b826ffd6beb2a321d006976d006dff0"
+  },
+  {
+    "path": "command.sh",
+    "sha256": "5bba4ff7c13a0f024770c360ebe0be2175d6de159144e4bddcb27281e15ef3ba",
+    "bytes": 4213,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "5bba4ff7c13a0f024770c360ebe0be2175d6de159144e4bddcb27281e15ef3ba"
+  },
+  {
+    "path": "config-receipt.json",
+    "sha256": "e690b3532911dd30a08d21cefb716a09071feb8d5797b9e68a71de79d773c30a",
+    "bytes": 12417,
+    "kind": "结构化记录",
+    "source_sha256": "e690b3532911dd30a08d21cefb716a09071feb8d5797b9e68a71de79d773c30a"
+  },
+  {
+    "path": "diagnostic_hooks.py",
+    "sha256": "0220abc91a1acecb128e4402af393ef27429b67271090beb9ca157e64410e4fa",
+    "bytes": 3710,
+    "kind": "实验工具",
+    "source_sha256": "0220abc91a1acecb128e4402af393ef27429b67271090beb9ca157e64410e4fa"
+  },
+  {
+    "path": "final-state.json",
+    "sha256": "dac8af7a3c832cccbd684d2fd6fad8a8c4df8d7a6a762158e787ae392f63f69a",
+    "bytes": 961,
+    "kind": "结构化记录",
+    "source_sha256": "dac8af7a3c832cccbd684d2fd6fad8a8c4df8d7a6a762158e787ae392f63f69a"
+  },
+  {
+    "path": "reports/GLM5.3-flash报告1123.md",
+    "sha256": "4261d97493b11d1699e19715860aca995688e495fdeab77590c6a84b952cb583",
+    "bytes": 88546,
+    "kind": "报告",
+    "source_sha256": "eb64eef558e5e69f626a968c8212e1471227c9b6f0c422f71ef535adf0c64a13",
+    "redactions": {
+      "node_address": 2
+    }
+  },
+  {
+    "path": "run-glm53-single-node-eight-sim.sh",
+    "sha256": "8d6b746923860fa2a95b9715ed2adad7d2b843413948a370f5a0d60cdd9c9caa",
+    "bytes": 10651,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "8d6b746923860fa2a95b9715ed2adad7d2b843413948a370f5a0d60cdd9c9caa"
+  },
+  {
+    "path": "submission.json",
+    "sha256": "c7532632f4aa367332efcebd1fc2d1ac59cd7321a27d2307e90fbc2e41df2068",
+    "bytes": 283,
+    "kind": "结构化记录",
+    "source_sha256": "c7532632f4aa367332efcebd1fc2d1ac59cd7321a27d2307e90fbc2e41df2068"
+  },
+  {
+    "path": "verification.json",
+    "sha256": "a0d1de9ca42e1b70077580f5c5ff3a558963e260097c247589ccee8e684592a5",
+    "bytes": 5646,
+    "kind": "结构化记录",
+    "source_sha256": "a0d1de9ca42e1b70077580f5c5ff3a558963e260097c247589ccee8e684592a5"
+  },
+  {
+    "path": "verify_sim_run.py",
+    "sha256": "2935dd283d031716d6357e2d9ad6a87202a4e2fe7577647eacfcb483a4dd2b99",
+    "bytes": 7216,
+    "kind": "实验工具",
+    "source_sha256": "2935dd283d031716d6357e2d9ad6a87202a4e2fe7577647eacfcb483a4dd2b99"
+  },
+  {
+    "path": "三步非零梯度与训推一致性.md",
+    "sha256": "2604d689127625bb8e3f177d9191b9555bb768170c696aa1dedbcadb04c2ccbf",
+    "bytes": 3143,
+    "kind": "报告",
+    "source_sha256": "4e5f3f9ae79ef3bf6177e82bdbeb7f1e4dc1cf50a98107604ca3bfab6207c966",
+    "redactions": {
+      "node_address": 1
+    }
+  },
+  {
+    "path": "阶段性能计时.json",
+    "sha256": "d5e8d6d33227ce380926ce40a3a757ffccba2f9ae59d04a0a0fe44dc17727654",
+    "bytes": 2051,
+    "kind": "结构化记录",
+    "source_sha256": "d5e8d6d33227ce380926ce40a3a757ffccba2f9ae59d04a0a0fe44dc17727654"
+  }
+]

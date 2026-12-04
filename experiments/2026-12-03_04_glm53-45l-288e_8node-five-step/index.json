@@ -1,0 +1,232 @@
+[
+  {
+    "path": "aligned-command.sh",
+    "sha256": "2956c2e0db6aa0403c1585a2a9ac971b60d3602e3a6a18ac0f466b15cac4e9e4",
+    "bytes": 4599,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "2956c2e0db6aa0403c1585a2a9ac971b60d3602e3a6a18ac0f466b15cac4e9e4"
+  },
+  {
+    "path": "aligned-driver.log",
+    "sha256": "d64e2f93987e0904df5d434a59f5e753447fcd7e5dd56840636b3320fe9939ac",
+    "bytes": 1109920,
+    "kind": "原始日志",
+    "source_sha256": "d64e2f93987e0904df5d434a59f5e753447fcd7e5dd56840636b3320fe9939ac"
+  },
+  {
+    "path": "aligned-metrics.json",
+    "sha256": "7532167a9e8c8b81782eb7720e1acce15a599d1aad4fd3e5c7f13c7949f4f295",
+    "bytes": 34310,
+    "kind": "结构化记录",
+    "source_sha256": "7532167a9e8c8b81782eb7720e1acce15a599d1aad4fd3e5c7f13c7949f4f295"
+  },
+  {
+    "path": "build_report.py",
+    "sha256": "2e506cc00d04263b676adef1459cc3c62dc487d5c4ea9e81d3359ac1bafccea4",
+    "bytes": 10030,
+    "kind": "实验工具",
+    "source_sha256": "f04f2c24185b9b3b1e4bbadf52537ce026a0813b67b797b1afda5fe45d903424",
+    "redactions": {
+      "node_address": 2
+    }
+  },
+  {
+    "path": "env.sh",
+    "sha256": "1f66c3034d3bf893beb83af02a467d46bd1f90a844d3a70cda6402a031716618",
+    "bytes": 6941,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "1f66c3034d3bf893beb83af02a467d46bd1f90a844d3a70cda6402a031716618"
+  },
+  {
+    "path": "extract_metrics.py",
+    "sha256": "41cf70b6ae8bf6324baa6fdb4a368537e48c3bc43307706ae3442b932619838e",
+    "bytes": 4799,
+    "kind": "实验工具",
+    "source_sha256": "41cf70b6ae8bf6324baa6fdb4a368537e48c3bc43307706ae3442b932619838e"
+  },
+  {
+    "path": "hccl-recovery.json",
+    "sha256": "926a72385d68e2e0d0455a4baf595a19d36e5dbaa10aacaa90078677f32b3f73",
+    "bytes": 15078,
+    "kind": "结构化记录",
+    "source_sha256": "926a72385d68e2e0d0455a4baf595a19d36e5dbaa10aacaa90078677f32b3f73"
+  },
+  {
+    "path": "launch_common.sh",
+    "sha256": "a3261ada2a9cc3c3b55b4afc066536c6709463ebc0f39ae7706ba4014148c7a3",
+    "bytes": 15003,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "a3261ada2a9cc3c3b55b4afc066536c6709463ebc0f39ae7706ba4014148c7a3"
+  },
+  {
+    "path": "native-command.sh",
+    "sha256": "5f951ffeccd8425d52afbf2a96ef6e308499625b142c22db8dea53419a1d5089",
+    "bytes": 4975,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "5f951ffeccd8425d52afbf2a96ef6e308499625b142c22db8dea53419a1d5089"
+  },
+  {
+    "path": "native-driver.log",
+    "sha256": "ed06cd4d7a0e08cf0eeaed9c9689a1b02bf851eaa7a5ca1865085ebb0803794a",
+    "bytes": 1156553,
+    "kind": "原始日志",
+    "source_sha256": "ed06cd4d7a0e08cf0eeaed9c9689a1b02bf851eaa7a5ca1865085ebb0803794a"
+  },
+  {
+    "path": "native-metrics.json",
+    "sha256": "560bb8123e96a9047307bc91ca38db156d955feb365a8c44812cc553cfd749cb",
+    "bytes": 34570,
+    "kind": "结构化记录",
+    "source_sha256": "560bb8123e96a9047307bc91ca38db156d955feb365a8c44812cc553cfd749cb"
+  },
+  {
+    "path": "network.diff",
+    "sha256": "daac18105d5c82c9a2677fcf8f3ad79492d1e9dcf04d8c0a9cb0875d52e1c3b5",
+    "bytes": 988,
+    "kind": "脚本差异",
+    "source_sha256": "daac18105d5c82c9a2677fcf8f3ad79492d1e9dcf04d8c0a9cb0875d52e1c3b5"
+  },
+  {
+    "path": "result-summary.json",
+    "sha256": "c55202013389d00e2b2166aad90d79c5ca38fc3cf2ddbdab8ccd5273028d0ca7",
+    "bytes": 1844,
+    "kind": "结构化记录",
+    "source_sha256": "c55202013389d00e2b2166aad90d79c5ca38fc3cf2ddbdab8ccd5273028d0ca7"
+  },
+  {
+    "path": "run-glm53-8node-validate-first3.sh",
+    "sha256": "ff693e8fc51297ea79c0177279d61b1c9baba204415a1b83656fdddc19d67124",
+    "bytes": 6834,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "ff693e8fc51297ea79c0177279d61b1c9baba204415a1b83656fdddc19d67124"
+  },
+  {
+    "path": "run-glm53-pr142-geo3k-8x8-round-robin.sh",
+    "sha256": "58fff47fe8df767aae525b6225f067765f76091569422e80996b28e6ee07afb9",
+    "bytes": 12307,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "58fff47fe8df767aae525b6225f067765f76091569422e80996b28e6ee07afb9"
+  },
+  {
+    "path": "sequence-21/wall.json",
+    "sha256": "23631bad77796e5e63f61e9899fd4fda88dd70840a5440f1e21f6f5a09766c33",
+    "bytes": 122,
+    "kind": "结构化记录",
+    "source_sha256": "23631bad77796e5e63f61e9899fd4fda88dd70840a5440f1e21f6f5a09766c33"
+  },
+  {
+    "path": "sequence-22/wall.json",
+    "sha256": "081747ffe0b6bc6ae550b9bede3de7e9f330fc93aa1ade45c5927b13d093ed2f",
+    "bytes": 123,
+    "kind": "结构化记录",
+    "source_sha256": "081747ffe0b6bc6ae550b9bede3de7e9f330fc93aa1ade45c5927b13d093ed2f"
+  },
+  {
+    "path": "sequence-23/wall.json",
+    "sha256": "04423809e29a6df89e590f66b54cbc84da4f9bb35e8582d8872388de2cdd4f9c",
+    "bytes": 121,
+    "kind": "结构化记录",
+    "source_sha256": "04423809e29a6df89e590f66b54cbc84da4f9bb35e8582d8872388de2cdd4f9c"
+  },
+  {
+    "path": "sequence-24/wall.json",
+    "sha256": "cf94ee917f73a44324750f78ccd24918adffaec1c29516d9ecfa3ddfb6d9fd8f",
+    "bytes": 123,
+    "kind": "结构化记录",
+    "source_sha256": "cf94ee917f73a44324750f78ccd24918adffaec1c29516d9ecfa3ddfb6d9fd8f"
+  },
+  {
+    "path": "sequence-25/wall.json",
+    "sha256": "36ba3bf6d7731d222df1ef0872b6e61f798c1b2fd8d0dc83b8e1a6fed959a0e4",
+    "bytes": 123,
+    "kind": "结构化记录",
+    "source_sha256": "36ba3bf6d7731d222df1ef0872b6e61f798c1b2fd8d0dc83b8e1a6fed959a0e4"
+  },
+  {
+    "path": "sequence-26/wall.json",
+    "sha256": "1a362aa05cc5545639e6aae4a059cff5e83af7b19f7951f0d1b3f96f38337898",
+    "bytes": 123,
+    "kind": "结构化记录",
+    "source_sha256": "1a362aa05cc5545639e6aae4a059cff5e83af7b19f7951f0d1b3f96f38337898"
+  },
+  {
+    "path": "sequence-27/wall.json",
+    "sha256": "b2f11c8bea28877701ad19dfe00ea4a60fa2d883a4cc5aa6115c7ec31e3e537e",
+    "bytes": 123,
+    "kind": "结构化记录",
+    "source_sha256": "b2f11c8bea28877701ad19dfe00ea4a60fa2d883a4cc5aa6115c7ec31e3e537e"
+  },
+  {
+    "path": "sequence-28/wall.json",
+    "sha256": "f3e5b4a40b6a40d0ce610461292a27fd6307822c1b63022ec74d597529490e8d",
+    "bytes": 123,
+    "kind": "结构化记录",
+    "source_sha256": "f3e5b4a40b6a40d0ce610461292a27fd6307822c1b63022ec74d597529490e8d"
+  },
+  {
+    "path": "source-hashes.json",
+    "sha256": "87b1b400f70c00e6bce3c3dc41f76a17f909f5618b3e9fa60536a1e3c22c2aec",
+    "bytes": 2815,
+    "kind": "结构化记录",
+    "source_sha256": "87b1b400f70c00e6bce3c3dc41f76a17f909f5618b3e9fa60536a1e3c22c2aec"
+  },
+  {
+    "path": "start-aligned.sh",
+    "sha256": "d783770d1187e657833fc31ce362da75ffa365ca6ebc04e189e05a168d7066d5",
+    "bytes": 557,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "d783770d1187e657833fc31ce362da75ffa365ca6ebc04e189e05a168d7066d5"
+  },
+  {
+    "path": "八机五步-01-RL耗时对比.png",
+    "sha256": "824ff7ea2217eb985610f4166bb6104dcf326972c86f121f3416baf794bc7fcd",
+    "bytes": 274571,
+    "kind": "图表",
+    "source_sha256": "824ff7ea2217eb985610f4166bb6104dcf326972c86f121f3416baf794bc7fcd"
+  },
+  {
+    "path": "八机五步-02-原始奖励对比.png",
+    "sha256": "61084a61ee0d700d73600318957d6269c4d056b82c311fbcdc27892f45d09ccf",
+    "bytes": 193189,
+    "kind": "图表",
+    "source_sha256": "61084a61ee0d700d73600318957d6269c4d056b82c311fbcdc27892f45d09ccf"
+  },
+  {
+    "path": "八机五步-03-生成长度对比.png",
+    "sha256": "18f079c048ef720d01afecab5ad1087763cd389e6f1dea234ac2f6e83d0f2968",
+    "bytes": 182241,
+    "kind": "图表",
+    "source_sha256": "18f079c048ef720d01afecab5ad1087763cd389e6f1dea234ac2f6e83d0f2968"
+  },
+  {
+    "path": "八机五步-04-logpdiff_mean对比.png",
+    "sha256": "1750ac5174fe6fb9cbc82759a57c560d8330e86512da51840fdf0db8c299c42e",
+    "bytes": 149385,
+    "kind": "图表",
+    "source_sha256": "1750ac5174fe6fb9cbc82759a57c560d8330e86512da51840fdf0db8c299c42e"
+  },
+  {
+    "path": "八机五步-RL对比总览.png",
+    "sha256": "39f58b7ff6570bb1a0f776b7588a212793cf24464782435b6d9fd61647bdaf9a",
+    "bytes": 477928,
+    "kind": "图表",
+    "source_sha256": "39f58b7ff6570bb1a0f776b7588a212793cf24464782435b6d9fd61647bdaf9a"
+  },
+  {
+    "path": "八机五步-grad_norm核对.md",
+    "sha256": "27c27f3a7986125588a9e8b726795d3954554a0c73ef468906f033b95a4b383e",
+    "bytes": 7520,
+    "kind": "报告",
+    "source_sha256": "27c27f3a7986125588a9e8b726795d3954554a0c73ef468906f033b95a4b383e"
+  },
+  {
+    "path": "八机五步RL对比报告.md",
+    "sha256": "929ecaa66140307de41b79c88cd514cd7dfbbc0a8e56750a36025c53d3fb12bc",
+    "bytes": 377786,
+    "kind": "报告",
+    "source_sha256": "332f557ce45200c8216bf575b84216b8ac99bfe62d2d56424a25486995008935",
+    "redactions": {
+      "node_address": 10
+    }
+  }
+]

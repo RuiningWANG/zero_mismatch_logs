@@ -1,0 +1,7 @@
+{
+  "small_kda_preserves_c2": true,
+  "minimum_tokens": 1024,
+  "heads": 64,
+  "evidence": "operator-checks.json shows the 64-wide tile helps the 64-head long recurrence, while a one-token call is slower",
+  "candidate_shared_training_kda_sha256": "f4a049e094b18b7b82cf4e59d367cc7899618ba85ac8d38faf5cd9ebff8db3c2"
+}

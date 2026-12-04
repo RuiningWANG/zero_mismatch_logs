@@ -1,0 +1,107 @@
+{
+  "expected": 2,
+  "completed": 2,
+  "cases": [
+    {
+      "sample": 90,
+      "method": "full_prefill",
+      "prefix_fed_tokens": 156,
+      "seed": 42,
+      "prompt_group": 11,
+      "prompt_tokens": 156,
+      "offset": 0,
+      "prefix_tokens": 156,
+      "token": 1654,
+      "dp": 12,
+      "verified_prefix": true,
+      "serving_rollout": -0.6647021770477295,
+      "serving_full_prefill": -0.6647021770477295,
+      "training_packed_prefill": -0.6647021770477295,
+      "bitwise_prefill_eq_training": true,
+      "bitwise_prefill_eq_rollout": true,
+      "bitwise_training_eq_rollout": true,
+      "route_sha256": "8f07118b1f6f21501624db14c157c41a02d28cd57efdfe73e708b9f59bf7ec14",
+      "first_route_difference": null,
+      "route_difference_by_layer": []
+    },
+    {
+      "sample": 91,
+      "method": "full_prefill",
+      "prefix_fed_tokens": 156,
+      "seed": 42,
+      "prompt_group": 11,
+      "prompt_tokens": 156,
+      "offset": 0,
+      "prefix_tokens": 156,
+      "token": 1654,
+      "dp": 13,
+      "verified_prefix": true,
+      "serving_rollout": -0.662729799747467,
+      "serving_full_prefill": -0.6647021770477295,
+      "training_packed_prefill": -0.6647021770477295,
+      "bitwise_prefill_eq_training": true,
+      "bitwise_prefill_eq_rollout": false,
+      "bitwise_training_eq_rollout": false,
+      "route_sha256": "8f07118b1f6f21501624db14c157c41a02d28cd57efdfe73e708b9f59bf7ec14",
+      "first_route_difference": {
+        "layer": 33,
+        "different_routes": 2
+      },
+      "route_difference_by_layer": [
+        {
+          "layer": 33,
+          "different_routes": 2
+        },
+        {
+          "layer": 34,
+          "different_routes": 7
+        },
+        {
+          "layer": 35,
+          "different_routes": 3
+        },
+        {
+          "layer": 36,
+          "different_routes": 12
+        },
+        {
+          "layer": 37,
+          "different_routes": 9
+        },
+        {
+          "layer": 38,
+          "different_routes": 15
+        },
+        {
+          "layer": 39,
+          "different_routes": 15
+        },
+        {
+          "layer": 40,
+          "different_routes": 16
+        },
+        {
+          "layer": 41,
+          "different_routes": 27
+        },
+        {
+          "layer": 42,
+          "different_routes": 23
+        },
+        {
+          "layer": 43,
+          "different_routes": 29
+        },
+        {
+          "layer": 44,
+          "different_routes": 23
+        },
+        {
+          "layer": 45,
+          "different_routes": 22
+        }
+      ]
+    }
+  ],
+  "failures": []
+}

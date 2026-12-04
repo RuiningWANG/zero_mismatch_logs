@@ -1,0 +1,173 @@
+{
+  "samples": 128,
+  "valid_tokens": 155095,
+  "bit_differences": 0,
+  "all_fp32_scores_bitwise": true,
+  "sample_mean_logpdiff": 0.0,
+  "token_mean_logpdiff": 0.0,
+  "max_abs_diff": 0.0,
+  "refs": "/mnt/share/w00876333/glm5.3/20261124_dual_node_ep16/all_logs/20261124_dual_full288_serve_ordered19/r3-fixed-length/manifest.json",
+  "ranks": {
+    "0": {
+      "samples": 11,
+      "response": 9679,
+      "valid": 9679,
+      "bit_differences": 0,
+      "sum_abs": 0.0,
+      "max_abs": 0.0,
+      "first_difference": null,
+      "sum_sample_mean_abs": 0.0
+    },
+    "1": {
+      "samples": 10,
+      "response": 10297,
+      "valid": 10297,
+      "bit_differences": 0,
+      "sum_abs": 0.0,
+      "max_abs": 0.0,
+      "first_difference": null,
+      "sum_sample_mean_abs": 0.0
+    },
+    "10": {
+      "samples": 7,
+      "response": 9858,
+      "valid": 9858,
+      "bit_differences": 0,
+      "sum_abs": 0.0,
+      "max_abs": 0.0,
+      "first_difference": null,
+      "sum_sample_mean_abs": 0.0
+    },
+    "11": {
+      "samples": 7,
+      "response": 9615,
+      "valid": 9615,
+      "bit_differences": 0,
+      "sum_abs": 0.0,
+      "max_abs": 0.0,
+      "first_difference": null,
+      "sum_sample_mean_abs": 0.0
+    },
+    "12": {
+      "samples": 7,
+      "response": 10145,
+      "valid": 10145,
+      "bit_differences": 0,
+      "sum_abs": 0.0,
+      "max_abs": 0.0,
+      "first_difference": null,
+      "sum_sample_mean_abs": 0.0
+    },
+    "13": {
+      "samples": 10,
+      "response": 10014,
+      "valid": 10014,
+      "bit_differences": 0,
+      "sum_abs": 0.0,
+      "max_abs": 0.0,
+      "first_difference": null,
+      "sum_sample_mean_abs": 0.0
+    },
+    "14": {
+      "samples": 7,
+      "response": 8410,
+      "valid": 8410,
+      "bit_differences": 0,
+      "sum_abs": 0.0,
+      "max_abs": 0.0,
+      "first_difference": null,
+      "sum_sample_mean_abs": 0.0
+    },
+    "15": {
+      "samples": 7,
+      "response": 8136,
+      "valid": 8136,
+      "bit_differences": 0,
+      "sum_abs": 0.0,
+      "max_abs": 0.0,
+      "first_difference": null,
+      "sum_sample_mean_abs": 0.0
+    },
+    "2": {
+      "samples": 8,
+      "response": 10217,
+      "valid": 10217,
+      "bit_differences": 0,
+      "sum_abs": 0.0,
+      "max_abs": 0.0,
+      "first_difference": null,
+      "sum_sample_mean_abs": 0.0
+    },
+    "3": {
+      "samples": 9,
+      "response": 10407,
+      "valid": 10407,
+      "bit_differences": 0,
+      "sum_abs": 0.0,
+      "max_abs": 0.0,
+      "first_difference": null,
+      "sum_sample_mean_abs": 0.0
+    },
+    "4": {
+      "samples": 11,
+      "response": 9979,
+      "valid": 9979,
+      "bit_differences": 0,
+      "sum_abs": 0.0,
+      "max_abs": 0.0,
+      "first_difference": null,
+      "sum_sample_mean_abs": 0.0
+    },
+    "5": {
+      "samples": 8,
+      "response": 10095,
+      "valid": 10095,
+      "bit_differences": 0,
+      "sum_abs": 0.0,
+      "max_abs": 0.0,
+      "first_difference": null,
+      "sum_sample_mean_abs": 0.0
+    },
+    "6": {
+      "samples": 6,
+      "response": 8562,
+      "valid": 8562,
+      "bit_differences": 0,
+      "sum_abs": 0.0,
+      "max_abs": 0.0,
+      "first_difference": null,
+      "sum_sample_mean_abs": 0.0
+    },
+    "7": {
+      "samples": 7,
+      "response": 10153,
+      "valid": 10153,
+      "bit_differences": 0,
+      "sum_abs": 0.0,
+      "max_abs": 0.0,
+      "first_difference": null,
+      "sum_sample_mean_abs": 0.0
+    },
+    "8": {
+      "samples": 7,
+      "response": 9824,
+      "valid": 9824,
+      "bit_differences": 0,
+      "sum_abs": 0.0,
+      "max_abs": 0.0,
+      "first_difference": null,
+      "sum_sample_mean_abs": 0.0
+    },
+    "9": {
+      "samples": 6,
+      "response": 9704,
+      "valid": 9704,
+      "bit_differences": 0,
+      "sum_abs": 0.0,
+      "max_abs": 0.0,
+      "first_difference": null,
+      "sum_sample_mean_abs": 0.0
+    }
+  },
+  "scope": "Frozen full-model forward, PP1/EP16, optimizer and PP4 schedule excluded"
+}

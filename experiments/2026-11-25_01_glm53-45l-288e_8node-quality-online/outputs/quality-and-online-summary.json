@@ -1,0 +1,149 @@
+{
+  "node_time": "2026-11-25T08:57:39.301606+08:00",
+  "expected_questions": 601,
+  "absolute_score_margin": 0.01,
+  "native": {
+    "run": "20261125_quality_native3",
+    "receipt": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1124/all_logs/20261125_quality_native3/quality-results/eval_0_geo3k.json",
+    "present": true,
+    "valid_full_test": true,
+    "reward_count": 601,
+    "sample_count": 601,
+    "receipt_sha256": "68ff29b26ff31638cf232b94a11bf10f2e81433068cad80f21b0c9a39dba4eee",
+    "score": 0.7021630615640599,
+    "reward_sum": 422,
+    "effective_sample0_sampling_params": {
+      "temperature": 1,
+      "top_p": 1,
+      "top_k": -1,
+      "max_new_tokens": 2048,
+      "stop": null,
+      "stop_token_ids": null,
+      "skip_special_tokens": false,
+      "no_stop_trim": true,
+      "spaces_between_special_tokens": false
+    },
+    "job": "SUCCEEDED",
+    "head_exit_code": "0",
+    "original_framework_score": 0.7021630615640599,
+    "receipt_minus_framework": 0.0,
+    "invalid_logprob_response_count": 19,
+    "invalid_logprob_total_tokens": 33810,
+    "response_observations": {
+      "empty": 0,
+      "contains_20_repeated_characters": 23,
+      "contains_replacement_character": 1
+    }
+  },
+  "aligned": {
+    "run": "20261125_quality_aligned_online100",
+    "receipt": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1124/all_logs/20261125_quality_aligned_online100/quality-results/eval_0_geo3k.json",
+    "present": true,
+    "valid_full_test": true,
+    "reward_count": 601,
+    "sample_count": 601,
+    "receipt_sha256": "f2babe505eb996633f275b7a43624a4ebc9e934f769bb2f665e192018c5a202b",
+    "score": 0.7071547420965059,
+    "reward_sum": 425,
+    "effective_sample0_sampling_params": {
+      "temperature": 1,
+      "top_p": 1,
+      "top_k": -1,
+      "max_new_tokens": 2048,
+      "stop": null,
+      "stop_token_ids": null,
+      "skip_special_tokens": false,
+      "no_stop_trim": true,
+      "spaces_between_special_tokens": false,
+      "sampling_seed": 42
+    },
+    "job": "RUNNING",
+    "head_exit_code": null,
+    "original_framework_score": 0.7071547420965059,
+    "receipt_minus_framework": 0.0,
+    "invalid_logprob_response_count": 0,
+    "invalid_logprob_total_tokens": 0,
+    "response_observations": {
+      "empty": 0,
+      "contains_20_repeated_characters": 7,
+      "contains_replacement_character": 0
+    }
+  },
+  "quality_pass": true,
+  "score_delta": 0.004991680532445919,
+  "minimum_final_score": 0.6921630615640599,
+  "paired_questions": {
+    "matched": 601,
+    "native_correct_final_wrong": 50,
+    "native_wrong_final_correct": 53,
+    "identical_response_text": 0
+  },
+  "long_run": {
+    "run": "20261125_quality_aligned_online100",
+    "job": "RUNNING",
+    "head_exit_code": null,
+    "recorded_training_steps": 3,
+    "all_recorded_logpdiff_strictly_zero": true,
+    "complete_100_steps": false,
+    "step_metrics": [
+      {
+        "step": 0,
+        "metrics": {
+          "train/loss": -0.007195020094513893,
+          "train/pg_loss": -0.007195020094513893,
+          "train/entropy_loss": 0.2825053930282593,
+          "train/pg_clipfrac": 0.0,
+          "train/ppo_kl": 0.0,
+          "train/train_rollout_logprob_abs_diff": 0.0,
+          "train/grad_norm": 12104.1005859375,
+          "train/lr-pg_0": 1e-06,
+          "train/lr-pg_1": 1e-06,
+          "train/lr-pg_2": 1e-06,
+          "train/global_batch_size": 128,
+          "train/step": 0
+        },
+        "source_line": 6121,
+        "source_line_raw": "(MegatronTrainRayActor pid=2484016, ip=197.13.35.1) [2026-11-25 08:44:10] model.py:963 - step 0: {'train/loss': -0.007195020094513893, 'train/pg_loss': -0.007195020094513893, 'train/entropy_loss': 0.2825053930282593, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.0, 'train/grad_norm': 12104.1005859375, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/lr-pg_2': 1e-06, 'train/global_batch_size': 128, 'train/step': 0}"
+      },
+      {
+        "step": 1,
+        "metrics": {
+          "train/loss": -0.009009204804897308,
+          "train/pg_loss": -0.009009204804897308,
+          "train/entropy_loss": 0.27166953682899475,
+          "train/pg_clipfrac": 0.0,
+          "train/ppo_kl": 0.0,
+          "train/train_rollout_logprob_abs_diff": 0.0,
+          "train/grad_norm": 21269.107421875,
+          "train/lr-pg_0": 1e-06,
+          "train/lr-pg_1": 1e-06,
+          "train/lr-pg_2": 1e-06,
+          "train/global_batch_size": 128,
+          "train/step": 1
+        },
+        "source_line": 6488,
+        "source_line_raw": "(MegatronTrainRayActor pid=2484016, ip=197.13.35.1) [2026-11-25 08:49:42] model.py:963 - step 1: {'train/loss': -0.009009204804897308, 'train/pg_loss': -0.009009204804897308, 'train/entropy_loss': 0.27166953682899475, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.0, 'train/grad_norm': 21269.107421875, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/lr-pg_2': 1e-06, 'train/global_batch_size': 128, 'train/step': 1}"
+      },
+      {
+        "step": 2,
+        "metrics": {
+          "train/loss": -0.02287699654698372,
+          "train/pg_loss": -0.02287699654698372,
+          "train/entropy_loss": 0.2764384150505066,
+          "train/pg_clipfrac": 0.0,
+          "train/ppo_kl": 0.0,
+          "train/train_rollout_logprob_abs_diff": 0.0,
+          "train/grad_norm": 2215.411865234375,
+          "train/lr-pg_0": 1e-06,
+          "train/lr-pg_1": 1e-06,
+          "train/lr-pg_2": 1e-06,
+          "train/global_batch_size": 128,
+          "train/step": 2
+        },
+        "source_line": 6847,
+        "source_line_raw": "(MegatronTrainRayActor pid=2484016, ip=197.13.35.1) [2026-11-25 08:53:12] model.py:963 - step 2: {'train/loss': -0.02287699654698372, 'train/pg_loss': -0.02287699654698372, 'train/entropy_loss': 0.2764384150505066, 'train/pg_clipfrac': 0.0, 'train/ppo_kl': 0.0, 'train/train_rollout_logprob_abs_diff': 0.0, 'train/grad_norm': 2215.411865234375, 'train/lr-pg_0': 1e-06, 'train/lr-pg_1': 1e-06, 'train/lr-pg_2': 1e-06, 'train/global_batch_size': 128, 'train/step': 2}"
+      }
+    ],
+    "stop_reason": null
+  }
+}

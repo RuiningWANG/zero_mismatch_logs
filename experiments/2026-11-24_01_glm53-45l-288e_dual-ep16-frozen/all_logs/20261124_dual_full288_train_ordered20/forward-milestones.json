@@ -1,0 +1,70 @@
+{
+  "cluster": [
+    "All 2 nodes / 16 NPUs ready: {'197.53.23.1': 8.0, '197.53.24.1': 8.0}"
+  ],
+  "determinism": [
+    "(InfoActor pid=1950279, ip=197.53.24.1) GLM_LEVEL3 pid=1950279 level=3",
+    "(InfoActor pid=1950271, ip=197.53.24.1) GLM_LEVEL3 pid=1950271 level=3",
+    "(InfoActor pid=1950273, ip=197.53.24.1) GLM_LEVEL3 pid=1950273 level=3",
+    "(RolloutManager pid=897407) GLM_LEVEL3 pid=897407 level=3",
+    "(pid=899063) GLM_LEVEL3 pid=899063 level=3",
+    "(pid=899801) GLM_LEVEL3 pid=899801 level=3",
+    "(pid=899800) GLM_LEVEL3 pid=899800 level=3",
+    "(pid=899798) GLM_LEVEL3 pid=899798 level=3",
+    "(pid=899795) GLM_LEVEL3 pid=899795 level=3",
+    "(pid=899802) GLM_LEVEL3 pid=899802 level=3",
+    "(pid=1954167, ip=197.53.24.1) GLM_LEVEL3 pid=1954167 level=3",
+    "(pid=1954172, ip=197.53.24.1) GLM_LEVEL3 pid=1954172 level=3",
+    "(pid=899797) GLM_LEVEL3 pid=899797 level=3",
+    "(pid=1954169, ip=197.53.24.1) GLM_LEVEL3 pid=1954169 level=3",
+    "(pid=899799) GLM_LEVEL3 pid=899799 level=3",
+    "(pid=1954170, ip=197.53.24.1) GLM_LEVEL3 pid=1954170 level=3",
+    "(pid=1954171, ip=197.53.24.1) GLM_LEVEL3 pid=1954171 level=3",
+    "(pid=1954173, ip=197.53.24.1) GLM_LEVEL3 pid=1954173 level=3",
+    "(pid=1954166, ip=197.53.24.1) GLM_LEVEL3 pid=1954166 level=3",
+    "(pid=1954168, ip=197.53.24.1) GLM_LEVEL3 pid=1954168 level=3"
+  ],
+  "weights": [
+    "(MegatronTrainRayActor pid=899801) [2026-11-24 18:12:27] checkpoint.py:188 - Load checkpoint from HuggingFace model into Megatron (path=/mnt/weight/GLM-5.3-Flash-BF16)",
+    "(MegatronTrainRayActor pid=899795) [2026-11-24 18:13:33] checkpoint.py:188 - Load checkpoint from HuggingFace model into Megatron (path=/mnt/weight/GLM-5.3-Flash-BF16) [repeated 9x across cluster]",
+    "(MegatronTrainRayActor pid=899798) [2026-11-24 18:13:39] checkpoint.py:188 - Load checkpoint from HuggingFace model into Megatron (path=/mnt/weight/GLM-5.3-Flash-BF16)",
+    "(MegatronTrainRayActor pid=899063) [2026-11-24 18:13:43] checkpoint.py:188 - Load checkpoint from HuggingFace model into Megatron (path=/mnt/weight/GLM-5.3-Flash-BF16)",
+    "(MegatronTrainRayActor pid=1954167, ip=197.53.24.1) [2026-11-24 18:13:37] checkpoint.py:188 - Load checkpoint from HuggingFace model into Megatron (path=/mnt/weight/GLM-5.3-Flash-BF16) [repeated 3x across cluster]",
+    "(MegatronTrainRayActor pid=1954172, ip=197.53.24.1) [2026-11-24 18:13:40] checkpoint.py:188 - Load checkpoint from HuggingFace model into Megatron (path=/mnt/weight/GLM-5.3-Flash-BF16)"
+  ],
+  "scoring": [
+    "(MegatronTrainRayActor pid=899063) [2026-11-24 18:14:11] timer.py:24 - Timer log_probs start",
+    "[2026-11-24 18:17:48] timer.py:32 - Timer log_probs end (elapsed: 217.0s)"
+  ],
+  "microbatch": [
+    "actor forward:   0%|          | 0/3 [00:00<?, ?microbatch/s][rank0]:[W1124 18:14:11.501996130 TensorFactories.cpp:437] Warning: Cannot create tensor with interal format while allow_internel_format=False, tensor will be created with base format. (function operator())",
+    "actor forward:  33%|\u2588\u2588\u2588\u258e      | 1/3 [03:19<06:38, 199.22s/microbatch]",
+    "actor forward:  67%|\u2588\u2588\u2588\u2588\u2588\u2588\u258b   | 2/3 [03:28<01:27, 87.50s/microbatch] ",
+    "actor forward: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 3/3 [03:36<00:00, 51.39s/microbatch]"
+  ],
+  "visual": [
+    "(MegatronTrainRayActor pid=899799) [2026-11-24 18:14:11] model.py:92 - VISUAL_INPUT_VERIFIED pixel_values=(572, 1176) grid=[[1, 22, 26]] image_tokens=143 features=143",
+    "(MegatronTrainRayActor pid=1954172, ip=197.53.24.1) [2026-11-24 18:14:00] model.py:92 - VISUAL_INPUT_VERIFIED pixel_values=(1256, 1176) grid=[[1, 22, 26], [1, 18, 38]] image_tokens=314 features=314 [repeated 15x across cluster]"
+  ],
+  "rank_finals": [
+    "(MegatronTrainRayActor pid=899063) GLM53_EP16_FULL_FORWARD_OK rank=0 microbatches=[3]",
+    "(MegatronTrainRayActor pid=899801) GLM53_EP16_FULL_FORWARD_OK rank=5 microbatches=[3]",
+    "(MegatronTrainRayActor pid=899795) GLM53_EP16_FULL_FORWARD_OK rank=4 microbatches=[3]",
+    "(MegatronTrainRayActor pid=899802) GLM53_EP16_FULL_FORWARD_OK rank=3 microbatches=[3]",
+    "(MegatronTrainRayActor pid=899798) GLM53_EP16_FULL_FORWARD_OK rank=2 microbatches=[3]",
+    "(MegatronTrainRayActor pid=899800) GLM53_EP16_FULL_FORWARD_OK rank=1 microbatches=[3]",
+    "(MegatronTrainRayActor pid=899797) GLM53_EP16_FULL_FORWARD_OK rank=7 microbatches=[3]",
+    "(MegatronTrainRayActor pid=899799) GLM53_EP16_FULL_FORWARD_OK rank=6 microbatches=[3]",
+    "(MegatronTrainRayActor pid=1954168, ip=197.53.24.1) GLM53_EP16_FULL_FORWARD_OK rank=9 microbatches=[3]",
+    "(MegatronTrainRayActor pid=1954169, ip=197.53.24.1) GLM53_EP16_FULL_FORWARD_OK rank=8 microbatches=[3]",
+    "(MegatronTrainRayActor pid=1954170, ip=197.53.24.1) GLM53_EP16_FULL_FORWARD_OK rank=10 microbatches=[3]",
+    "(MegatronTrainRayActor pid=1954173, ip=197.53.24.1) GLM53_EP16_FULL_FORWARD_OK rank=15 microbatches=[3]",
+    "(MegatronTrainRayActor pid=1954166, ip=197.53.24.1) GLM53_EP16_FULL_FORWARD_OK rank=12 microbatches=[3]",
+    "(MegatronTrainRayActor pid=1954171, ip=197.53.24.1) GLM53_EP16_FULL_FORWARD_OK rank=14 microbatches=[3]",
+    "(MegatronTrainRayActor pid=1954167, ip=197.53.24.1) GLM53_EP16_FULL_FORWARD_OK rank=13 microbatches=[3]",
+    "(MegatronTrainRayActor pid=1954172, ip=197.53.24.1) GLM53_EP16_FULL_FORWARD_OK rank=11 microbatches=[3]"
+  ],
+  "errors": [],
+  "head_exit_code": 0,
+  "time": "2026-11-24T18:18:54+08:00"
+}

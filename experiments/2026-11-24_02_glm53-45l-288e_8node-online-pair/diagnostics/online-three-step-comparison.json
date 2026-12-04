@@ -1,0 +1,283 @@
+{
+  "time": "2026-11-25T02:34:41.124614+08:00",
+  "arms": {
+    "native": {
+      "run": "20261125_native_online3_noaudit",
+      "source_log": "all_logs/20261125_native_online3_noaudit/node21/launcher.log",
+      "head_pid": 537357,
+      "steps": [
+        {
+          "step": 0,
+          "head_cycle_seconds": 1791.0,
+          "start": {
+            "timestamp": "2026-11-25 01:38:14",
+            "pid": 537357,
+            "source_line": 4673,
+            "raw": "(MegatronTrainRayActor pid=537357) [2026-11-25 01:38:14] timer.py:32 - Timer update_weights end (elapsed: 15.9s)"
+          },
+          "end": {
+            "timestamp": "2026-11-25 02:08:05",
+            "pid": 537357,
+            "source_line": 5474,
+            "raw": "(MegatronTrainRayActor pid=537357) [2026-11-25 02:08:05] timer.py:32 - Timer update_weights end (elapsed: 16.5s)"
+          },
+          "logpdiff": 0.025694990530610085,
+          "loss": -0.019814414903521538,
+          "grad_norm": 0.289108008146286,
+          "samples": 128,
+          "response_tokens": 143287,
+          "total_tokens": 167303,
+          "raw_reward": 0.71875,
+          "rollout_seconds": 127.21888184547424,
+          "rank0_actor_scope_seconds": 1548.8,
+          "reported_framework_perf": {
+            "perf/sleep_time": 7.185549974441528,
+            "perf/update_weights_time": 15.897599697113037,
+            "perf/wake_up_time": 5.247188329696655,
+            "perf/data_preprocess_time": 0.08072423934936523,
+            "perf/train_wait_time": 152.53434109687805,
+            "perf/actor_train_time": 1630.512033700943,
+            "perf/train_time": 1631.1639468669891,
+            "perf/actor_train_tflops": 0.20775932765484872,
+            "perf/actor_train_tok_per_s": 102.60764504770624,
+            "perf/step_time": 1783.6982879638672,
+            "perf/wait_time_ratio": 0.08551577479563516
+          }
+        },
+        {
+          "step": 1,
+          "head_cycle_seconds": 285.0,
+          "start": {
+            "timestamp": "2026-11-25 02:08:05",
+            "pid": 537357,
+            "source_line": 5474,
+            "raw": "(MegatronTrainRayActor pid=537357) [2026-11-25 02:08:05] timer.py:32 - Timer update_weights end (elapsed: 16.5s)"
+          },
+          "end": {
+            "timestamp": "2026-11-25 02:12:50",
+            "pid": 537357,
+            "source_line": 5880,
+            "raw": "(MegatronTrainRayActor pid=537357) [2026-11-25 02:12:50] timer.py:32 - Timer update_weights end (elapsed: 15.9s)"
+          },
+          "logpdiff": 0.023198343813419342,
+          "loss": -0.019168347120285034,
+          "grad_norm": 0.24505621194839478,
+          "samples": 128,
+          "response_tokens": 152495,
+          "total_tokens": 194439,
+          "raw_reward": 0.65625,
+          "rollout_seconds": 106.13961601257324,
+          "rank0_actor_scope_seconds": 145.7,
+          "reported_framework_perf": {
+            "perf/sleep_time": 5.859026670455933,
+            "perf/update_weights_time": 16.459465265274048,
+            "perf/wake_up_time": 5.512614488601685,
+            "perf/data_preprocess_time": 0.29517602920532227,
+            "perf/train_wait_time": 138.56717538833618,
+            "perf/actor_train_time": 144.8831398487091,
+            "perf/train_time": 145.46822333335876,
+            "perf/actor_train_tflops": 2.7347006830914853,
+            "perf/actor_train_tok_per_s": 1342.040213947865,
+            "perf/step_time": 284.03539872169495,
+            "perf/wait_time_ratio": 0.48785178189746625
+          }
+        },
+        {
+          "step": 2,
+          "head_cycle_seconds": 187.0,
+          "start": {
+            "timestamp": "2026-11-25 02:12:50",
+            "pid": 537357,
+            "source_line": 5880,
+            "raw": "(MegatronTrainRayActor pid=537357) [2026-11-25 02:12:50] timer.py:32 - Timer update_weights end (elapsed: 15.9s)"
+          },
+          "end": {
+            "timestamp": "2026-11-25 02:15:57",
+            "pid": 537357,
+            "source_line": 6224,
+            "raw": "(MegatronTrainRayActor pid=537357) [2026-11-25 02:15:57] timer.py:32 - Timer update_weights end (elapsed: 14.5s)"
+          },
+          "logpdiff": 0.02296929806470871,
+          "loss": -0.01465363148599863,
+          "grad_norm": 0.2252669483423233,
+          "samples": 128,
+          "response_tokens": 154569,
+          "total_tokens": 181561,
+          "raw_reward": 0.6796875,
+          "rollout_seconds": 90.13315558433533,
+          "rank0_actor_scope_seconds": 65.0,
+          "reported_framework_perf": {
+            "perf/sleep_time": 7.74721884727478,
+            "perf/update_weights_time": 15.867670774459839,
+            "perf/wake_up_time": 5.238905906677246,
+            "perf/data_preprocess_time": 0.08000016212463379,
+            "perf/train_wait_time": 123.09725999832153,
+            "perf/actor_train_time": 64.72986721992493,
+            "perf/train_time": 65.35020232200623,
+            "perf/actor_train_tflops": 5.685212153859301,
+            "perf/actor_train_tok_per_s": 2804.903019237347,
+            "perf/step_time": 188.44746232032776,
+            "perf/wait_time_ratio": 0.6532179233545619
+          }
+        }
+      ]
+    },
+    "aligned": {
+      "run": "20261124_2343_aligned_online3_noaudit",
+      "source_log": "all_logs/20261124_2343_aligned_online3_noaudit/node21/launcher.log",
+      "head_pid": 389881,
+      "steps": [
+        {
+          "step": 0,
+          "head_cycle_seconds": 1477.0,
+          "start": {
+            "timestamp": "2026-11-25 00:19:02",
+            "pid": 389881,
+            "source_line": 5166,
+            "raw": "(MegatronTrainRayActor pid=389881) [2026-11-25 00:19:02] timer.py:32 - Timer update_weights end (elapsed: 14.2s)"
+          },
+          "end": {
+            "timestamp": "2026-11-25 00:43:39",
+            "pid": 389881,
+            "source_line": 5838,
+            "raw": "(MegatronTrainRayActor pid=389881) [2026-11-25 00:43:39] timer.py:32 - Timer update_weights end (elapsed: 17.1s)"
+          },
+          "logpdiff": 0.0,
+          "loss": -0.007195020094513893,
+          "grad_norm": 12104.1005859375,
+          "samples": 128,
+          "response_tokens": 146790,
+          "total_tokens": 170806,
+          "raw_reward": 0.6953125,
+          "rollout_seconds": 161.64373803138733,
+          "rank0_actor_scope_seconds": 1165.8,
+          "reported_framework_perf": {
+            "perf/sleep_time": 5.058739185333252,
+            "perf/update_weights_time": 14.174437046051025,
+            "perf/wake_up_time": 4.488946199417114,
+            "perf/data_preprocess_time": 0.07450437545776367,
+            "perf/train_wait_time": 183.50626182556152,
+            "perf/actor_train_time": 1188.8879103660583,
+            "perf/train_time": 1189.6210293769836,
+            "perf/actor_train_tflops": 0.29104837915934,
+            "perf/actor_train_tok_per_s": 143.6687163783244,
+            "perf/step_time": 1373.1272912025452,
+            "perf/wait_time_ratio": 0.13364111470310377
+          }
+        },
+        {
+          "step": 1,
+          "head_cycle_seconds": 282.0,
+          "start": {
+            "timestamp": "2026-11-25 00:43:39",
+            "pid": 389881,
+            "source_line": 5838,
+            "raw": "(MegatronTrainRayActor pid=389881) [2026-11-25 00:43:39] timer.py:32 - Timer update_weights end (elapsed: 17.1s)"
+          },
+          "end": {
+            "timestamp": "2026-11-25 00:48:21",
+            "pid": 389881,
+            "source_line": 6243,
+            "raw": "(MegatronTrainRayActor pid=389881) [2026-11-25 00:48:21] timer.py:32 - Timer update_weights end (elapsed: 15.8s)"
+          },
+          "logpdiff": 0.0,
+          "loss": -0.009009204804897308,
+          "grad_norm": 21269.107421875,
+          "samples": 128,
+          "response_tokens": 153016,
+          "total_tokens": 194960,
+          "raw_reward": 0.671875,
+          "rollout_seconds": 122.5766544342041,
+          "rank0_actor_scope_seconds": 120.8,
+          "reported_framework_perf": {
+            "perf/sleep_time": 100.44772505760193,
+            "perf/update_weights_time": 17.116958141326904,
+            "perf/wake_up_time": 5.306451797485352,
+            "perf/data_preprocess_time": 0.3211653232574463,
+            "perf/train_wait_time": 254.73233485221863,
+            "perf/actor_train_time": 120.42360758781433,
+            "perf/train_time": 120.92858290672302,
+            "perf/actor_train_tflops": 3.2985604504440635,
+            "perf/actor_train_tok_per_s": 1618.9516649202926,
+            "perf/step_time": 375.66091775894165,
+            "perf/wait_time_ratio": 0.6780911263590059
+          }
+        },
+        {
+          "step": 2,
+          "head_cycle_seconds": 225.0,
+          "start": {
+            "timestamp": "2026-11-25 00:48:21",
+            "pid": 389881,
+            "source_line": 6243,
+            "raw": "(MegatronTrainRayActor pid=389881) [2026-11-25 00:48:21] timer.py:32 - Timer update_weights end (elapsed: 15.8s)"
+          },
+          "end": {
+            "timestamp": "2026-11-25 00:52:06",
+            "pid": 389881,
+            "source_line": 6635,
+            "raw": "(MegatronTrainRayActor pid=389881) [2026-11-25 00:52:06] timer.py:32 - Timer update_weights end (elapsed: 16.6s)"
+          },
+          "logpdiff": 0.0,
+          "loss": -0.02287699654698372,
+          "grad_norm": 2215.411865234375,
+          "samples": 128,
+          "response_tokens": 155003,
+          "total_tokens": 181995,
+          "raw_reward": 0.6640625,
+          "rollout_seconds": 112.71083331108093,
+          "rank0_actor_scope_seconds": 77.4,
+          "reported_framework_perf": {
+            "perf/sleep_time": 8.297892332077026,
+            "perf/update_weights_time": 15.802814245223999,
+            "perf/wake_up_time": 5.4687535762786865,
+            "perf/data_preprocess_time": 0.057909488677978516,
+            "perf/train_wait_time": 145.58686089515686,
+            "perf/actor_train_time": 77.61364364624023,
+            "perf/train_time": 78.2474274635315,
+            "perf/actor_train_tflops": 4.756445520034584,
+            "perf/actor_train_tok_per_s": 2344.884113797384,
+            "perf/step_time": 223.83428835868835,
+            "perf/wait_time_ratio": 0.6504225155256727
+          }
+        }
+      ]
+    }
+  },
+  "pairs": [
+    {
+      "step": 0,
+      "head_cycle_delta_percent": -17.532104969290895,
+      "response_token_delta_percent": 2.444743766008073,
+      "rollout_time_delta_percent": 27.059549405352467,
+      "actor_scope_delta_percent": -24.72882231404959
+    },
+    {
+      "step": 1,
+      "head_cycle_delta_percent": -1.0526315789473717,
+      "response_token_delta_percent": 0.34165054591954735,
+      "rollout_time_delta_percent": 15.486242591723464,
+      "actor_scope_delta_percent": -17.08991077556623
+    },
+    {
+      "step": 2,
+      "head_cycle_delta_percent": 20.320855614973254,
+      "response_token_delta_percent": 0.28078075163842087,
+      "rollout_time_delta_percent": 25.0492480601328,
+      "actor_scope_delta_percent": 19.07692307692308
+    }
+  ],
+  "boundary": "End of actor-to-serving sync(theta_k) -> end of next actor-to-serving sync(theta_k+1), measured on the SAME rank0 process on head node21. Includes generation, native backward/optimizer, lifecycle and post-update sync.",
+  "timestamp_precision_seconds": 1,
+  "post_first_step_means": {
+    "native_seconds": 236.0,
+    "aligned_seconds": 253.5,
+    "observed_delta_percent": 7.415254237288127,
+    "samples_per_arm": 2
+  },
+  "interpretation": "Observed configured-workload comparison, not an isolated causal BI overhead: fresh natural-EOS trajectories and updated policies differ. First step is cold; only two following steps exist. Framework perf fields have their own scopes and must not replace these head-clock boundaries.",
+  "precision_followup": "Online3 grad_norm differs greatly; fixed-input theta0 native replay is running to separate data/trajectory effects from a possible implementation difference. No gradient-accuracy conclusion yet.",
+  "quality_acceptance_complete": false,
+  "single_operator_analysis_complete": false,
+  "long_run100_complete": false
+}

@@ -1,0 +1,152 @@
+{
+  "run": "20261124_dual_full288_serve_ordered19",
+  "host": "rack09os3",
+  "rank_branches": [
+    [
+      0,
+      "uneven"
+    ],
+    [
+      0,
+      "v-equal"
+    ],
+    [
+      1,
+      "uneven"
+    ],
+    [
+      1,
+      "v-equal"
+    ],
+    [
+      2,
+      "uneven"
+    ],
+    [
+      2,
+      "v-equal"
+    ],
+    [
+      3,
+      "uneven"
+    ],
+    [
+      3,
+      "v-equal"
+    ],
+    [
+      4,
+      "uneven"
+    ],
+    [
+      4,
+      "v-equal"
+    ],
+    [
+      5,
+      "uneven"
+    ],
+    [
+      5,
+      "v-equal"
+    ],
+    [
+      6,
+      "uneven"
+    ],
+    [
+      6,
+      "v-equal"
+    ],
+    [
+      7,
+      "uneven"
+    ],
+    [
+      7,
+      "v-equal"
+    ]
+  ],
+  "evidence": [
+    {
+      "rank": 0,
+      "branch": "v-equal",
+      "log": "/tmp/g53e-0/dfa45002056d/ray/session_latest/logs/worker-443c72cf5575fc73e297ac237598523145c2f126cedf19039d42b543-03000000-839718.out"
+    },
+    {
+      "rank": 1,
+      "branch": "v-equal",
+      "log": "/tmp/g53e-0/dfa45002056d/ray/session_latest/logs/worker-443c72cf5575fc73e297ac237598523145c2f126cedf19039d42b543-03000000-839718.out"
+    },
+    {
+      "rank": 3,
+      "branch": "v-equal",
+      "log": "/tmp/g53e-0/dfa45002056d/ray/session_latest/logs/worker-443c72cf5575fc73e297ac237598523145c2f126cedf19039d42b543-03000000-839718.out"
+    },
+    {
+      "rank": 4,
+      "branch": "v-equal",
+      "log": "/tmp/g53e-0/dfa45002056d/ray/session_latest/logs/worker-443c72cf5575fc73e297ac237598523145c2f126cedf19039d42b543-03000000-839718.out"
+    },
+    {
+      "rank": 5,
+      "branch": "v-equal",
+      "log": "/tmp/g53e-0/dfa45002056d/ray/session_latest/logs/worker-443c72cf5575fc73e297ac237598523145c2f126cedf19039d42b543-03000000-839718.out"
+    },
+    {
+      "rank": 7,
+      "branch": "v-equal",
+      "log": "/tmp/g53e-0/dfa45002056d/ray/session_latest/logs/worker-443c72cf5575fc73e297ac237598523145c2f126cedf19039d42b543-03000000-839718.out"
+    },
+    {
+      "rank": 2,
+      "branch": "v-equal",
+      "log": "/tmp/g53e-0/dfa45002056d/ray/session_latest/logs/worker-443c72cf5575fc73e297ac237598523145c2f126cedf19039d42b543-03000000-839718.out"
+    },
+    {
+      "rank": 6,
+      "branch": "v-equal",
+      "log": "/tmp/g53e-0/dfa45002056d/ray/session_latest/logs/worker-443c72cf5575fc73e297ac237598523145c2f126cedf19039d42b543-03000000-839718.out"
+    },
+    {
+      "rank": 7,
+      "branch": "uneven",
+      "log": "/tmp/g53e-0/dfa45002056d/ray/session_latest/logs/worker-443c72cf5575fc73e297ac237598523145c2f126cedf19039d42b543-03000000-839718.out"
+    },
+    {
+      "rank": 1,
+      "branch": "uneven",
+      "log": "/tmp/g53e-0/dfa45002056d/ray/session_latest/logs/worker-443c72cf5575fc73e297ac237598523145c2f126cedf19039d42b543-03000000-839718.out"
+    },
+    {
+      "rank": 4,
+      "branch": "uneven",
+      "log": "/tmp/g53e-0/dfa45002056d/ray/session_latest/logs/worker-443c72cf5575fc73e297ac237598523145c2f126cedf19039d42b543-03000000-839718.out"
+    },
+    {
+      "rank": 0,
+      "branch": "uneven",
+      "log": "/tmp/g53e-0/dfa45002056d/ray/session_latest/logs/worker-443c72cf5575fc73e297ac237598523145c2f126cedf19039d42b543-03000000-839718.out"
+    },
+    {
+      "rank": 3,
+      "branch": "uneven",
+      "log": "/tmp/g53e-0/dfa45002056d/ray/session_latest/logs/worker-443c72cf5575fc73e297ac237598523145c2f126cedf19039d42b543-03000000-839718.out"
+    },
+    {
+      "rank": 6,
+      "branch": "uneven",
+      "log": "/tmp/g53e-0/dfa45002056d/ray/session_latest/logs/worker-443c72cf5575fc73e297ac237598523145c2f126cedf19039d42b543-03000000-839718.out"
+    },
+    {
+      "rank": 2,
+      "branch": "uneven",
+      "log": "/tmp/g53e-0/dfa45002056d/ray/session_latest/logs/worker-443c72cf5575fc73e297ac237598523145c2f126cedf19039d42b543-03000000-839718.out"
+    },
+    {
+      "rank": 5,
+      "branch": "uneven",
+      "log": "/tmp/g53e-0/dfa45002056d/ray/session_latest/logs/worker-443c72cf5575fc73e297ac237598523145c2f126cedf19039d42b543-03000000-839718.out"
+    }
+  ]
+}

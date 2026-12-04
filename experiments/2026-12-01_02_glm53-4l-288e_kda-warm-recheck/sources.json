@@ -1,0 +1,12 @@
+{
+  "native": {
+    "commit": "ce1d3470350a42edc3a2b4c95dc7bd2d8ae13017",
+    "checkout": "/mnt/share/l00804615/glm5.3flash_release/src/sglang",
+    "inventory": "native_release"
+  },
+  "final": {
+    "commit": "f3c0ec271749418b9307a2295a4769508856a358",
+    "checkout": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358",
+    "inventory": "optimized2_source"
+  }
+}

@@ -1,0 +1,107 @@
+[
+  {
+    "path": "aligned/api-log-snapshot.json",
+    "sha256": "09ee4b929f2f3cced3916d89739e3869f71560d9b0747387473bba6f83111287",
+    "bytes": 1221172,
+    "kind": "结构化记录",
+    "source_sha256": "09ee4b929f2f3cced3916d89739e3869f71560d9b0747387473bba6f83111287"
+  },
+  {
+    "path": "aligned/jobs/20261118_114457_rack09os3_aa7G9Q/command.sh",
+    "sha256": "58a141ae6c49d71a2be625cf9167ab4b168ab062de8244bd6b7562cbc8524c49",
+    "bytes": 3696,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "58a141ae6c49d71a2be625cf9167ab4b168ab062de8244bd6b7562cbc8524c49"
+  },
+  {
+    "path": "aligned/jobs/20261118_114457_rack09os3_aa7G9Q/ray-driver.log",
+    "sha256": "070da3953d02efa2ac394544346360af8ed918e759db17b390356f96db432d58",
+    "bytes": 2228697,
+    "kind": "原始日志",
+    "source_sha256": "070da3953d02efa2ac394544346360af8ed918e759db17b390356f96db432d58"
+  },
+  {
+    "path": "aligned/rollout-summary-0.json",
+    "sha256": "e2d12e56458e103b88e8ce031bce5f474e7d600dd2169cad7e52e30b2a04fc67",
+    "bytes": 481,
+    "kind": "结构化记录",
+    "source_sha256": "e2d12e56458e103b88e8ce031bce5f474e7d600dd2169cad7e52e30b2a04fc67"
+  },
+  {
+    "path": "aligned/rollout-summary-1.json",
+    "sha256": "19163a040dae4e4a07f48406755cae0b7b690490dee9833ffeeda265a27c5688",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "19163a040dae4e4a07f48406755cae0b7b690490dee9833ffeeda265a27c5688"
+  },
+  {
+    "path": "aligned/rollout-summary-2.json",
+    "sha256": "978313e1a10d370caf2dbd6749f4033902e3c51c7572e2be77ee7bedbcad74b3",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "978313e1a10d370caf2dbd6749f4033902e3c51c7572e2be77ee7bedbcad74b3"
+  },
+  {
+    "path": "aligned/run-summary.json",
+    "sha256": "de3d9c93d51d3d7403047f55ba663a37742d6c19b54870b19b1694eefb0442a3",
+    "bytes": 8880,
+    "kind": "结构化记录",
+    "source_sha256": "de3d9c93d51d3d7403047f55ba663a37742d6c19b54870b19b1694eefb0442a3"
+  },
+  {
+    "path": "native/api-log-snapshot.json",
+    "sha256": "6667dd6a0757b6d02fb0f7c2212def8270790207b6f5e9842ee9eeb263f47d12",
+    "bytes": 2005596,
+    "kind": "结构化记录",
+    "source_sha256": "6667dd6a0757b6d02fb0f7c2212def8270790207b6f5e9842ee9eeb263f47d12"
+  },
+  {
+    "path": "native/jobs/20261118_105820_rack09os3_VvLcy3/command.sh",
+    "sha256": "58a141ae6c49d71a2be625cf9167ab4b168ab062de8244bd6b7562cbc8524c49",
+    "bytes": 3696,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "58a141ae6c49d71a2be625cf9167ab4b168ab062de8244bd6b7562cbc8524c49"
+  },
+  {
+    "path": "native/jobs/20261118_105820_rack09os3_VvLcy3/ray-driver.log",
+    "sha256": "d8474788f5912f573e6739134b0d8fd339c078a5eb396a418e1349c7bebd2547",
+    "bytes": 2235839,
+    "kind": "原始日志",
+    "source_sha256": "d8474788f5912f573e6739134b0d8fd339c078a5eb396a418e1349c7bebd2547"
+  },
+  {
+    "path": "native/rollout-summary-0.json",
+    "sha256": "7ef119853bfc7f66c153dee27580619704d54ff563002115ebfe8e7e0b47e125",
+    "bytes": 482,
+    "kind": "结构化记录",
+    "source_sha256": "7ef119853bfc7f66c153dee27580619704d54ff563002115ebfe8e7e0b47e125"
+  },
+  {
+    "path": "native/rollout-summary-1.json",
+    "sha256": "723a28f0dea39166c6f6518d1d5cf63b9f0a68ccfbd30376bf259909494ec283",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "723a28f0dea39166c6f6518d1d5cf63b9f0a68ccfbd30376bf259909494ec283"
+  },
+  {
+    "path": "native/rollout-summary-2.json",
+    "sha256": "e0d6dbbd40f10e045e1fea3396f2317109e2106b9f1c60f6b3ede868026839f2",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "e0d6dbbd40f10e045e1fea3396f2317109e2106b9f1c60f6b3ede868026839f2"
+  },
+  {
+    "path": "native/run-summary.json",
+    "sha256": "9b26865c57c2f590873762381d6d00caf7e98139171641d019ab5e6e4a25cf7e",
+    "bytes": 8857,
+    "kind": "结构化记录",
+    "source_sha256": "9b26865c57c2f590873762381d6d00caf7e98139171641d019ab5e6e4a25cf7e"
+  },
+  {
+    "path": "native/server-info.json",
+    "sha256": "ab23bbbed609b6af1e029e08e1245e389c58dd040638ffc5a45008cc22410b1f",
+    "bytes": 32910,
+    "kind": "结构化记录",
+    "source_sha256": "ab23bbbed609b6af1e029e08e1245e389c58dd040638ffc5a45008cc22410b1f"
+  }
+]

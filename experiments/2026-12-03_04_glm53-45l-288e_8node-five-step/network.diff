@@ -1,0 +1,21 @@
+--- 
++++ 
+@@ -5,7 +5,7 @@
+ set -euo pipefail
+ export GLM53_FP32_LM_HEAD=0 SGLANG_SHARED_EXPERT_TP1=1 SGLANG_DP_SHARED_EXPERT_LOCAL=0
+ SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+-CODE_ROOT="$(cd -- "$SCRIPT_DIR/.." && pwd -P)"
++CODE_ROOT=/mnt/share/w00876333/glm5.3/new_base_zero_mismatch_1201
+ DEPS_ROOT="${GLM53_RELEASE_ENV:-/mnt/share/l00804615/glm5.3flash_release}"
+ REPO_ROOT="$CODE_ROOT"
+ SLIME_ROOT="$CODE_ROOT/src/slime-ascend/slime"
+@@ -14,8 +14,7 @@
+ 
+ # Cluster configuration. Training and rollout use the same 200G interface.
+ FULL_COMM_IFNAME="${FULL_COMM_IFNAME:-enp39s0f0}"
+-NODE_IPS=(197.13.29.1 197.13.30.1 197.13.31.1 197.13.32.1
+-          197.13.33.1 197.13.34.1 197.13.35.1 197.13.36.1)
++NODE_IPS=(197.53.37.1 197.53.38.1 197.53.39.1 197.53.40.1 197.53.41.1 197.53.42.1 197.53.43.1 197.53.44.1)
+ NODE_LOG_START=21
+ LOG_ROOT="${LOG_ROOT:-$CODE_ROOT/all_logs}"
+ HF_CHECKPOINT="${HF_CHECKPOINT:-/mnt/weight/GLM-5.3-Flash-BF16}"

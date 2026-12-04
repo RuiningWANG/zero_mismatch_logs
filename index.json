@@ -1,0 +1,137 @@
+[
+  {
+    "directory": "2026-11-16_01_glm53-4l-288e_synthetic-parity",
+    "title": "四层短到长合成序列",
+    "files": 2
+  },
+  {
+    "directory": "2026-11-17_01_glm53-45l-16e_geo3k-short-parity",
+    "title": "减专家 Geo3K 短档",
+    "files": 6
+  },
+  {
+    "directory": "2026-11-18_01_glm53-45l-16e_natural-rl",
+    "title": "单机自然生成三步对照",
+    "files": 15
+  },
+  {
+    "directory": "2026-11-18_02_glm53-45l-16e_quality-and-parity",
+    "title": "16 专家独立精度与长序列逐位验收",
+    "files": 24
+  },
+  {
+    "directory": "2026-11-19_01_glm53-45l-16e_c2-long-rl",
+    "title": "C2 220 步长跑",
+    "files": 230
+  },
+  {
+    "directory": "2026-11-20_01_glm53-45l-16e_fixed-replay-tuning",
+    "title": "单机固定轨迹性能调优",
+    "files": 34
+  },
+  {
+    "directory": "2026-11-23_01_glm53-45l-32e_paired-quality",
+    "title": "Top32 三题推理对照",
+    "files": 37
+  },
+  {
+    "directory": "2026-11-23_02_glm53-45l-32e_four-engine-rl",
+    "title": "Top32 四引擎三步更新",
+    "files": 23
+  },
+  {
+    "directory": "2026-11-24_01_glm53-45l-288e_dual-ep16-frozen",
+    "title": "双机 EP16 冻结前向",
+    "files": 32
+  },
+  {
+    "directory": "2026-11-24_02_glm53-45l-288e_8node-online-pair",
+    "title": "旧基线八机自然生成",
+    "files": 13
+  },
+  {
+    "directory": "2026-11-25_01_glm53-45l-288e_8node-quality-online",
+    "title": "旧基线独立评分及一致版在线",
+    "files": 11
+  },
+  {
+    "directory": "2026-11-26_01_glm53-45l-288e_release-dual-pp1",
+    "title": "新基线双机 PP1 在线三步",
+    "files": 12
+  },
+  {
+    "directory": "2026-11-27_01_glm53-45l-288e_8node-quality",
+    "title": "新基线八机独立评分与共享专家候选",
+    "files": 20
+  },
+  {
+    "directory": "2026-11-27_02_glm53-45l-288e_8node-online-aligned",
+    "title": "八机三步正式验收",
+    "files": 37
+  },
+  {
+    "directory": "2026-11-27_03_glm53-45l-288e_8node-pr142-reference",
+    "title": "PR142 原生参考",
+    "files": 1
+  },
+  {
+    "directory": "2026-11-30_01_glm53-4l-288e_4card-module-ablation",
+    "title": "四卡固定 512 模块消融",
+    "files": 50
+  },
+  {
+    "directory": "2026-12-01_01_glm53-4l-288e_kda-slot-optimization",
+    "title": "KDA 跨槽及四点历史连续写入",
+    "files": 33
+  },
+  {
+    "directory": "2026-12-01_02_glm53-4l-288e_kda-warm-recheck",
+    "title": "KDA 独立预热复测",
+    "files": 8
+  },
+  {
+    "directory": "2026-12-01_03_glm53-4l-288e_attention-ablation-recheck",
+    "title": "Attention 整组及逐改动复测",
+    "files": 51
+  },
+  {
+    "directory": "2026-12-01_04_glm53-45l-288e_8node-gate",
+    "title": "八机长跑前一致性验收",
+    "files": 6
+  },
+  {
+    "directory": "2026-12-01_05_glm53-45l-288e_8node-long-first",
+    "title": "八机长跑首次启动",
+    "files": 9
+  },
+  {
+    "directory": "2026-12-02_01_glm53-45l-288e_8node-long-restart",
+    "title": "八机长跑再次启动",
+    "files": 8
+  },
+  {
+    "directory": "2026-12-02_02_glm53-4l-288e_4card-2k-ablation-partial",
+    "title": "固定 2K 模块消融首组",
+    "files": 16
+  },
+  {
+    "directory": "2026-12-03_01_glm53-4l-288e_4card-fixed-2k",
+    "title": "四卡固定 2K 原生与一致版",
+    "files": 20
+  },
+  {
+    "directory": "2026-12-03_02_glm53-4l-288e_4card-natural-2k",
+    "title": "四卡自然生成原生与一致版",
+    "files": 20
+  },
+  {
+    "directory": "2026-12-03_03_glm53-45l-288e_dual-pp1-online-eval",
+    "title": "双机 PP1 两步在线及未完成验证",
+    "files": 18
+  },
+  {
+    "directory": "2026-12-03_04_glm53-45l-288e_8node-five-step",
+    "title": "八机五步正式复测",
+    "files": 32
+  }
+]

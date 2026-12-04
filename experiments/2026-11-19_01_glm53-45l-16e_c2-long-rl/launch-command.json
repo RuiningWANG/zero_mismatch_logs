@@ -1,0 +1,7 @@
+[
+  "bash",
+  "/mnt/share/w00876333/glm5.3/20261117_full_layer_16_export/20261119-geo3k-c2-longrun-continuous-pinreserve32g/run.sh",
+  "aligned",
+  "--custom-rollout-log-function-path",
+  "preflight.performance.receipts.save"
+]

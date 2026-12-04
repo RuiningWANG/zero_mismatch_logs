@@ -1,0 +1,38 @@
+{
+  "run_id": "1201_long200_r21_022544",
+  "deadline": "2026-12-02T09:00:00+08:00",
+  "nodes": {
+    "**.5.22.**": {
+      "preflight": "2026-12-02T02:27:57+0800\n2: enp39s0f0    inet 197.13.30.1/18 brd 197.13.63.255 scope global noprefixroute enp39s0f0\\       valid_lft forever preferred_lft forever\nNPUs 0–7 idle\n",
+      "pid": 362622
+    },
+    "**.5.21.**": {
+      "preflight": "2026-12-02T02:28:07+0800\n2: enp39s0f0    inet 197.13.29.1/18 brd 197.13.63.255 scope global noprefixroute enp39s0f0\\       valid_lft forever preferred_lft forever\nNPUs 0–7 idle\n",
+      "pid": 702610
+    },
+    "**.5.24.**": {
+      "preflight": "2026-12-02T02:27:59+0800\n2: enp39s0f0    inet 197.13.32.1/18 brd 197.13.63.255 scope global noprefixroute enp39s0f0\\       valid_lft forever preferred_lft forever\nNPUs 0–7 idle\n",
+      "pid": 348594
+    },
+    "**.5.23.**": {
+      "preflight": "2026-12-02T02:27:53+0800\n2: enp39s0f0    inet 197.13.31.1/18 brd 197.13.63.255 scope global noprefixroute enp39s0f0\\       valid_lft forever preferred_lft forever\nNPUs 0–7 idle\n",
+      "pid": 982242
+    },
+    "**.5.25.**": {
+      "preflight": "2026-12-02T02:27:59+0800\n2: enp39s0f0    inet 197.13.33.1/18 brd 197.13.63.255 scope global noprefixroute enp39s0f0\\       valid_lft forever preferred_lft forever\nNPUs 0–7 idle\n",
+      "pid": 669163
+    },
+    "**.5.27.**": {
+      "preflight": "2026-12-02T02:28:05+0800\n2: enp39s0f0    inet 197.13.35.1/18 brd 197.13.63.255 scope global noprefixroute enp39s0f0\\       valid_lft forever preferred_lft forever\nNPUs 0–7 idle\n",
+      "pid": 671845
+    },
+    "**.5.28.**": {
+      "preflight": "2026-12-02T02:28:11+0800\n2: enp39s0f0    inet 197.13.36.1/18 brd 197.13.63.255 scope global noprefixroute enp39s0f0\\       valid_lft forever preferred_lft forever\nNPUs 0–7 idle\n",
+      "pid": 361909
+    },
+    "**.5.26.**": {
+      "preflight": "2026-12-02T02:28:17+0800\n3: enp39s0f0    inet 197.13.34.1/18 brd 197.13.63.255 scope global noprefixroute enp39s0f0\\       valid_lft forever preferred_lft forever\nNPUs 0–7 idle\n",
+      "pid": 365495
+    }
+  }
+}

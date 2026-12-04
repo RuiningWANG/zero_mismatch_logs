@@ -1,0 +1,12 @@
+{
+  "rollout": 179,
+  "samples": 64,
+  "rollout_time_seconds": 59.8395140171051,
+  "output_tokens": 3014,
+  "effective_output_tokens": 3014,
+  "prompt_tokens": 16224,
+  "source": "/mnt/share/r30009656/dataset/glm53_rl/train.jsonl",
+  "source_sha256": "7fbf4a7222ffb48887607a2f2db5af8482609be8387e8b548142d999afcd5917",
+  "receipt_sha256": "c59e085a018c22ca0da6c343ea284a8716f6601c578c01f25da21feadeb82862",
+  "logging_boundary": "Framework callback after measured rollout interval"
+}

@@ -1,0 +1,165 @@
+{
+  "run": "20261124_dual_full288_serve_ordered19",
+  "expected_engines": 1,
+  "historical_engines": 4,
+  "diffs_by_node_rank": {
+    "0": {
+      "endpoint_fields": {
+        "dist_init_addr": [
+          "197.13.29.1:15002",
+          "197.53.23.1:15002"
+        ],
+        "host": [
+          "197.13.29.1",
+          "197.53.23.1"
+        ]
+      },
+      "remaining_fields": {},
+      "total_fields": [
+        491,
+        491
+      ]
+    },
+    "1": {
+      "endpoint_fields": {
+        "dist_init_addr": [
+          "197.13.29.1:15002",
+          "197.53.23.1:15002"
+        ],
+        "host": [
+          "197.13.30.1",
+          "197.53.24.1"
+        ]
+      },
+      "remaining_fields": {},
+      "total_fields": [
+        491,
+        491
+      ]
+    }
+  },
+  "retained_device_rank_log_tags": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      1
+    ],
+    [
+      2,
+      2,
+      2
+    ],
+    [
+      3,
+      3,
+      3
+    ],
+    [
+      4,
+      4,
+      4
+    ],
+    [
+      5,
+      5,
+      5
+    ],
+    [
+      6,
+      6,
+      6
+    ],
+    [
+      7,
+      7,
+      7
+    ],
+    [
+      8,
+      8,
+      8
+    ],
+    [
+      9,
+      9,
+      9
+    ],
+    [
+      10,
+      10,
+      10
+    ],
+    [
+      11,
+      11,
+      11
+    ],
+    [
+      12,
+      12,
+      12
+    ],
+    [
+      13,
+      13,
+      13
+    ],
+    [
+      14,
+      14,
+      14
+    ],
+    [
+      15,
+      15,
+      15
+    ]
+  ],
+  "source_sha256_at_collection": {
+    "serving_glm": {
+      "sha256": "6342487e3eb18db4b701c530948c7b4060a5a3fc8e937c0b1f44f772eb42c005",
+      "path": "/mnt/share/l00804615/glm5.3_flash_native/sglang/python/sglang/srt/models/glm5_next.py"
+    },
+    "serving_normal_moe": {
+      "sha256": "adf977f1b5ae234b9ece52b8d697ee20d22f6862979396e84ce097f31968ae9b",
+      "path": "/mnt/share/l00804615/glm5.3_flash_native/sglang/python/sglang/srt/models/deepseek_v2.py"
+    },
+    "ascend_tp_dispatcher": {
+      "sha256": "da001a579103bc028efb6ccd5bf5d3cf3001a0185a9ddea65bcd53f720afdebd",
+      "path": "/mnt/share/l00804615/glm5.3_flash_native/sglang/python/sglang/srt/layers/moe/token_dispatcher/ascend_tp.py"
+    },
+    "ascend_moe_runner": {
+      "sha256": "a0f741cd54dfeec6fa2bd7e00a62e1d593e258a0bae59465028c31d3c2a70d07",
+      "path": "/mnt/share/l00804615/glm5.3_flash_native/sglang/python/sglang/srt/layers/moe/moe_runner/ascend.py"
+    },
+    "communicator": {
+      "sha256": "eed570c3186a26eb3442e8f9500e96dc1c8d68e592356f7413194aa448aa8392",
+      "path": "/mnt/share/l00804615/glm5.3_flash_native/sglang/python/sglang/srt/layers/communicator.py"
+    },
+    "historical_training_moe": {
+      "sha256": "1b36ced9e0bd6a888635715e984c5f0e2da0419eb147646725a0361975b71a60",
+      "path": "/mnt/share/w00876333/glm5.3/20261117_full_layer_16_export/overlay/shared_training_moe.py"
+    }
+  },
+  "runtime_event_counts": {
+    "glm53": 272,
+    "hccl": 60,
+    "allreduce": 28,
+    "dp attention": 4,
+    "allgather": 4,
+    "npu graph": 96,
+    "kda kernel dispatcher": 2
+  },
+  "warnings": [
+    "(SGLangEngine pid=839718) Traceback (most recent call last):",
+    "(SGLangEngine pid=839718) ConnectionRefusedError: [Errno 111] Connection refused",
+    "(SGLangEngine pid=839718) urllib3.exceptions.NewConnectionError: HTTPConnection(host='197.53.23.1', port=15000): Failed to establish a new connection: [Errno 111] Connection refused",
+    "(SGLangEngine pid=839718) urllib3.exceptions.MaxRetryError: HTTPConnectionPool(host='197.53.23.1', port=15000): Max retries exceeded with url: /freeze_gc (Caused by NewConnectionError(\"HTTPConnection(host='197.53.23.1', port=15000): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+    "(SGLangEngine pid=839718) requests.exceptions.ConnectionError: HTTPConnectionPool(host='197.53.23.1', port=15000): Max retries exceeded with url: /freeze_gc (Caused by NewConnectionError(\"HTTPConnection(host='197.53.23.1', port=15000): Failed to establish a new connection: [Errno 111] Connection refused\"))"
+  ]
+}

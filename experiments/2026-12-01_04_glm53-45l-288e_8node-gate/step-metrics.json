@@ -1,0 +1,33 @@
+{
+  "run": "1201_gate3_214547",
+  "steps": {
+    "0": {
+      "perf/rollout_time": 256.4148979187012,
+      "rollout/raw_reward": 0.7421875,
+      "train/train_rollout_logprob_abs_diff": 0.0,
+      "train/grad_norm": 1289.728515625,
+      "train/loss": 0.00038292352110147476,
+      "perf/step_time": 1646.20321393013,
+      "perf/actor_train_time": 1370.0624811649323
+    },
+    "1": {
+      "perf/rollout_time": 140.9233295917511,
+      "rollout/raw_reward": 0.6875,
+      "train/train_rollout_logprob_abs_diff": 0.0,
+      "train/grad_norm": 1535.411376953125,
+      "train/loss": -0.019370056688785553,
+      "perf/step_time": 595.4467055797577,
+      "perf/actor_train_time": 253.6294183731079
+    },
+    "2": {
+      "perf/rollout_time": 79.26190328598022,
+      "rollout/raw_reward": 0.640625,
+      "train/train_rollout_logprob_abs_diff": 0.0,
+      "train/grad_norm": 723.0770874023438,
+      "train/loss": -0.01304167415946722,
+      "perf/step_time": 183.76397275924683,
+      "perf/actor_train_time": 81.8063895702362
+    }
+  },
+  "exit_code": "0"
+}

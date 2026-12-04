@@ -1,0 +1,47 @@
+[
+  {
+    "path": "command.sh",
+    "sha256": "eb3bbc4db1e1203a17776f0ba3352229a19df7df10456ed19678cfb5ea2c9b37",
+    "bytes": 4575,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "eb3bbc4db1e1203a17776f0ba3352229a19df7df10456ed19678cfb5ea2c9b37"
+  },
+  {
+    "path": "driver.log",
+    "sha256": "7a2cff96f66a8c53bd5898578c3bddddc1a8cec4e06bead22e0b9a9380a4cf78",
+    "bytes": 1331194,
+    "kind": "原始日志",
+    "source_sha256": "7a2cff96f66a8c53bd5898578c3bddddc1a8cec4e06bead22e0b9a9380a4cf78"
+  },
+  {
+    "path": "scripts/gate-command.txt",
+    "sha256": "876765cd0bba286999ee14f7c42547d640425e3e4fed8c74b8b5de21c8b33cd2",
+    "bytes": 4544,
+    "kind": "文本记录",
+    "source_sha256": "876765cd0bba286999ee14f7c42547d640425e3e4fed8c74b8b5de21c8b33cd2"
+  },
+  {
+    "path": "scripts/run-glm53-8node-validate-first3.sh",
+    "sha256": "636b1ff007a070ce39647f4f6d094e3fa93e00ae6d494e890649bb8b25a25920",
+    "bytes": 6885,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "636b1ff007a070ce39647f4f6d094e3fa93e00ae6d494e890649bb8b25a25920"
+  },
+  {
+    "path": "step-metrics.json",
+    "sha256": "7e07e0f0fc25da21ad02bdba88b483c08cd4e9e6c94e56eeabb69069987bbbc7",
+    "bytes": 1093,
+    "kind": "结构化记录",
+    "source_sha256": "7e07e0f0fc25da21ad02bdba88b483c08cd4e9e6c94e56eeabb69069987bbbc7"
+  },
+  {
+    "path": "八机全层长跑报告.md",
+    "sha256": "779dcdb8cced7b9e95a5355c21df948bcd5fe32e05f7efc1e94ae0a8e6b4ad8d",
+    "bytes": 11849,
+    "kind": "报告",
+    "source_sha256": "c136c268c0d6bb9f699ec5b8326ad38c260992425d4dacc8e1c190dc71ff1ae5",
+    "redactions": {
+      "node_address": 27
+    }
+  }
+]

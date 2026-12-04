@@ -1,0 +1,120 @@
+[
+  {
+    "path": "campaign.py",
+    "sha256": "005e62a036021a4ae8065d69bd7a87ec8b4ce872d53acba5cee49c60e4e6af5a",
+    "bytes": 6403,
+    "kind": "实验工具",
+    "source_sha256": "005e62a036021a4ae8065d69bd7a87ec8b4ce872d53acba5cee49c60e4e6af5a"
+  },
+  {
+    "path": "compatibility-fix.json",
+    "sha256": "b4f72ee0b925cb76b4123f369418a33621685bbd2b6d1bdb85c3b8dde5a66498",
+    "bytes": 5168,
+    "kind": "结构化记录",
+    "source_sha256": "b4f72ee0b925cb76b4123f369418a33621685bbd2b6d1bdb85c3b8dde5a66498"
+  },
+  {
+    "path": "design.json",
+    "sha256": "98e6ad0b8dfe89371ccddd8309d21976aaf5f88563fe44534bfb4abc0444a944",
+    "bytes": 131317,
+    "kind": "结构化记录",
+    "source_sha256": "98e6ad0b8dfe89371ccddd8309d21976aaf5f88563fe44534bfb4abc0444a944"
+  },
+  {
+    "path": "final-env.reference.sh",
+    "sha256": "603fb5662217716d5d22cbc9e5291a5ed46e4be5500cae937f187b926513c69c",
+    "bytes": 7138,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "603fb5662217716d5d22cbc9e5291a5ed46e4be5500cae937f187b926513c69c"
+  },
+  {
+    "path": "final-run.reference.sh",
+    "sha256": "59b8264e474a6e33f6bae351edfb82326aebfe7defe4f92edfef89ce714520c7",
+    "bytes": 6737,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "59b8264e474a6e33f6bae351edfb82326aebfe7defe4f92edfef89ce714520c7"
+  },
+  {
+    "path": "finalization.json",
+    "sha256": "3da3167c39bc8389b3468c44db40d79fd43f2345b672f8a7bc84fd1e91d6a1c5",
+    "bytes": 405,
+    "kind": "结构化记录",
+    "source_sha256": "3da3167c39bc8389b3468c44db40d79fd43f2345b672f8a7bc84fd1e91d6a1c5"
+  },
+  {
+    "path": "launch_common.reference.sh",
+    "sha256": "15d5e44defd13541931aaaf0924ecdf53ca392f88a43c8a2b135524a34d02799",
+    "bytes": 15028,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "15d5e44defd13541931aaaf0924ecdf53ca392f88a43c8a2b135524a34d02799"
+  },
+  {
+    "path": "native-env.reference.sh",
+    "sha256": "bb0c41c62bf6c62bf7bfbf75a82fa4256a4636ea7c9488c777d861c8f06915b6",
+    "bytes": 7129,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "bb0c41c62bf6c62bf7bfbf75a82fa4256a4636ea7c9488c777d861c8f06915b6"
+  },
+  {
+    "path": "native-run.reference.sh",
+    "sha256": "f6f4d11d73dc15d30e3af9dbe39264fba1e91798d27ad3c20e504cd995acf86a",
+    "bytes": 6627,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "f6f4d11d73dc15d30e3af9dbe39264fba1e91798d27ad3c20e504cd995acf86a"
+  },
+  {
+    "path": "results.json",
+    "sha256": "15acb35b97bf7f52cdc4d370cbda314246eb0ca4de82679eff9291f980c588d3",
+    "bytes": 208,
+    "kind": "结构化记录",
+    "source_sha256": "15acb35b97bf7f52cdc4d370cbda314246eb0ca4de82679eff9291f980c588d3"
+  },
+  {
+    "path": "source-provenance.json",
+    "sha256": "6946ffc3046e4c69e0029f1a8be831dbc6d1670ed4a77ea6078b4e9d67e8ac21",
+    "bytes": 6152,
+    "kind": "结构化记录",
+    "source_sha256": "6946ffc3046e4c69e0029f1a8be831dbc6d1670ed4a77ea6078b4e9d67e8ac21"
+  },
+  {
+    "path": "verification/ab128-before-mmfix/final_a.json",
+    "sha256": "82e3d1b2a166f76b685916ce76c1cdc4c621d7ea54598bd391b0cbc400a941cc",
+    "bytes": 14337,
+    "kind": "结构化记录",
+    "source_sha256": "82e3d1b2a166f76b685916ce76c1cdc4c621d7ea54598bd391b0cbc400a941cc"
+  },
+  {
+    "path": "verification/pilot-full-dataset/final_a.json",
+    "sha256": "29e69358444bc331aba461ac440e46950e0235a37274cdee1f0c70b8736dc7e1",
+    "bytes": 14245,
+    "kind": "结构化记录",
+    "source_sha256": "29e69358444bc331aba461ac440e46950e0235a37274cdee1f0c70b8736dc7e1"
+  },
+  {
+    "path": "workload.json",
+    "sha256": "80bdb51358416557a049a2cd714ca370ef44d85031607f6439a45f06978012aa",
+    "bytes": 747,
+    "kind": "结构化记录",
+    "source_sha256": "80bdb51358416557a049a2cd714ca370ef44d85031607f6439a45f06978012aa"
+  },
+  {
+    "path": "后台任务交接.md",
+    "sha256": "c49ff3b4d77ab003106184faf9ce436698676efd2313069d2d7aee0cffee0b7c",
+    "bytes": 4136,
+    "kind": "报告",
+    "source_sha256": "47fed6952e46f0f1b1cbc45faa298c5f17c3aa91ac135c0ca20b4cd1e6f31f3b",
+    "redactions": {
+      "node_address": 1
+    }
+  },
+  {
+    "path": "模块级性能消融报告.md",
+    "sha256": "d6cb0bbb7e6a662ca253d0a772ff48926bf4a57a5874532398ab057854b2ac1f",
+    "bytes": 4297,
+    "kind": "报告",
+    "source_sha256": "308c28feb1a416ab9438bf580683af0401a3d3a6b16ce148d79844b55ca3776c",
+    "redactions": {
+      "node_address": 1
+    }
+  }
+]

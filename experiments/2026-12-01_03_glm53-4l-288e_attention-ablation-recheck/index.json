@@ -1,0 +1,359 @@
+[
+  {
+    "path": "Attention单算子设备对照.md",
+    "sha256": "e6cfe40af108e2fc1808d73322b6cba9ebbf75cc12d0ca0783f8489b005d6b6a",
+    "bytes": 18341,
+    "kind": "报告",
+    "source_sha256": "e6cfe40af108e2fc1808d73322b6cba9ebbf75cc12d0ca0783f8489b005d6b6a"
+  },
+  {
+    "path": "Attention逐改动性能复测.md",
+    "sha256": "15b6b9e3bba2a4ac113f01ed7a779d5a50f753911016020fb4d57854175dccbd",
+    "bytes": 8675,
+    "kind": "报告",
+    "source_sha256": "15b6b9e3bba2a4ac113f01ed7a779d5a50f753911016020fb4d57854175dccbd"
+  },
+  {
+    "path": "design.json",
+    "sha256": "a3591b0725114d32fa557d600f0555048e82e5fb19730f8ef41126440dbf49cc",
+    "bytes": 73752,
+    "kind": "结构化记录",
+    "source_sha256": "a3591b0725114d32fa557d600f0555048e82e5fb19730f8ef41126440dbf49cc"
+  },
+  {
+    "path": "measurements.json",
+    "sha256": "b90a2a1e9d6481e8728573818ffcf87d4ba781e263842b1733fc1dd9ecdf1311",
+    "bytes": 5380,
+    "kind": "结构化记录",
+    "source_sha256": "b90a2a1e9d6481e8728573818ffcf87d4ba781e263842b1733fc1dd9ecdf1311"
+  },
+  {
+    "path": "run_attention.sh",
+    "sha256": "fbc851ea3588d21791e4a1dd4b21915410003cc82a49d8bdd1509247a2988e6c",
+    "bytes": 1520,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "fbc851ea3588d21791e4a1dd4b21915410003cc82a49d8bdd1509247a2988e6c"
+  },
+  {
+    "path": "runs/attention/command.sh",
+    "sha256": "d7cef80b2bb1ed216f351247e0ca646a48d9e6176f8dfb1df5e852a8acb0b036",
+    "bytes": 4647,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "d7cef80b2bb1ed216f351247e0ca646a48d9e6176f8dfb1df5e852a8acb0b036"
+  },
+  {
+    "path": "runs/attention/driver.log",
+    "sha256": "667e3b1511fd1c889309a66245b29ba1ff92ce2d93325b0f7dc8c7c1c7d60bcd",
+    "bytes": 428742,
+    "kind": "原始日志",
+    "source_sha256": "667e3b1511fd1c889309a66245b29ba1ff92ce2d93325b0f7dc8c7c1c7d60bcd"
+  },
+  {
+    "path": "runs/attention/metrics.json",
+    "sha256": "e4e9a23faae0870d52692b039dd3eb645361917ae4f39a63e85e32a5f0788748",
+    "bytes": 13508,
+    "kind": "结构化记录",
+    "source_sha256": "e4e9a23faae0870d52692b039dd3eb645361917ae4f39a63e85e32a5f0788748"
+  },
+  {
+    "path": "runs/final/command.sh",
+    "sha256": "d1fc0cdbd7e9e59878d4e9fc8c8a2bddaff010c3ab21b41be4802e080c083e93",
+    "bytes": 4687,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "d1fc0cdbd7e9e59878d4e9fc8c8a2bddaff010c3ab21b41be4802e080c083e93"
+  },
+  {
+    "path": "runs/final/driver.log",
+    "sha256": "3a276cf19e5f377302d6ab44d0ad07873a6fd611fd2e596df639b7a063a6fe28",
+    "bytes": 460705,
+    "kind": "原始日志",
+    "source_sha256": "3a276cf19e5f377302d6ab44d0ad07873a6fd611fd2e596df639b7a063a6fe28"
+  },
+  {
+    "path": "runs/final/metrics.json",
+    "sha256": "a68339f55e9b187fd4c9d0bab42af8d36d1443e68fa90a6582aeaa204995d05a",
+    "bytes": 13318,
+    "kind": "结构化记录",
+    "source_sha256": "a68339f55e9b187fd4c9d0bab42af8d36d1443e68fa90a6582aeaa204995d05a"
+  },
+  {
+    "path": "runs/index_projection/command.sh",
+    "sha256": "3c93f9a59ff785cbfa806d171e515054376234875553133353b0f06d592cc7ea",
+    "bytes": 4618,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "3c93f9a59ff785cbfa806d171e515054376234875553133353b0f06d592cc7ea"
+  },
+  {
+    "path": "runs/index_projection/driver.log",
+    "sha256": "d8825d24f0a0d7eccbb3700d5bd10c50faceeeacdb0ac1838c8d80c6ff4803cc",
+    "bytes": 446231,
+    "kind": "原始日志",
+    "source_sha256": "d8825d24f0a0d7eccbb3700d5bd10c50faceeeacdb0ac1838c8d80c6ff4803cc"
+  },
+  {
+    "path": "runs/index_projection/metrics.json",
+    "sha256": "8ed26839ee26ce973c21916a567c5d7a9ef91af8d603a6dc104fdf8804c0fc41",
+    "bytes": 13498,
+    "kind": "结构化记录",
+    "source_sha256": "8ed26839ee26ce973c21916a567c5d7a9ef91af8d603a6dc104fdf8804c0fc41"
+  },
+  {
+    "path": "runs/kda_conv/command.sh",
+    "sha256": "f03a639d0e7bedbcd128cd1891583f5c30fa9d0737e157b94915c66c2d0486a1",
+    "bytes": 4602,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "f03a639d0e7bedbcd128cd1891583f5c30fa9d0737e157b94915c66c2d0486a1"
+  },
+  {
+    "path": "runs/kda_conv/driver.log",
+    "sha256": "cfa14dfd55a3c41bebe981ee72e1f532dedbf44a53cbd10da35eed03e2754987",
+    "bytes": 437754,
+    "kind": "原始日志",
+    "source_sha256": "cfa14dfd55a3c41bebe981ee72e1f532dedbf44a53cbd10da35eed03e2754987"
+  },
+  {
+    "path": "runs/kda_conv/metrics.json",
+    "sha256": "4f0ed77ca22f3d68b14323cb0ad2b4e86da08783c3de868591e128276d70316e",
+    "bytes": 13503,
+    "kind": "结构化记录",
+    "source_sha256": "4f0ed77ca22f3d68b14323cb0ad2b4e86da08783c3de868591e128276d70316e"
+  },
+  {
+    "path": "runs/kda_norm/command.sh",
+    "sha256": "44249f19534acbd0ac7127db61ec3c14cb3d00e6737906ef1fba2b2aade98a90",
+    "bytes": 4602,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "44249f19534acbd0ac7127db61ec3c14cb3d00e6737906ef1fba2b2aade98a90"
+  },
+  {
+    "path": "runs/kda_norm/driver.log",
+    "sha256": "d98131f8e1961a3372c75848ab5f94512ec053330ebcca526cf9c8594ade5823",
+    "bytes": 443152,
+    "kind": "原始日志",
+    "source_sha256": "d98131f8e1961a3372c75848ab5f94512ec053330ebcca526cf9c8594ade5823"
+  },
+  {
+    "path": "runs/kda_norm/metrics.json",
+    "sha256": "7b5b41f626fdb517e516a5300a40a6b5f54f193fa0edb59ca13e7323596a299e",
+    "bytes": 13510,
+    "kind": "结构化记录",
+    "source_sha256": "7b5b41f626fdb517e516a5300a40a6b5f54f193fa0edb59ca13e7323596a299e"
+  },
+  {
+    "path": "runs/kda_recurrent/command.sh",
+    "sha256": "6ecf9efa1d3f0f1f36fc612c77fa279d1f997e8f11850f2dd5aa9347ebb2913a",
+    "bytes": 4612,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "6ecf9efa1d3f0f1f36fc612c77fa279d1f997e8f11850f2dd5aa9347ebb2913a"
+  },
+  {
+    "path": "runs/kda_recurrent/driver.log",
+    "sha256": "d9fd95f44f9b5eb4e44355864f0a7319377a7039b8b91d0f8e2b1148f0dd4521",
+    "bytes": 434727,
+    "kind": "原始日志",
+    "source_sha256": "d9fd95f44f9b5eb4e44355864f0a7319377a7039b8b91d0f8e2b1148f0dd4521"
+  },
+  {
+    "path": "runs/kda_recurrent/metrics.json",
+    "sha256": "40a5f579df7e3d5e3b7b5b35618eeffbe68a7384d1275e6c91580db5cafeec1a",
+    "bytes": 13503,
+    "kind": "结构化记录",
+    "source_sha256": "40a5f579df7e3d5e3b7b5b35618eeffbe68a7384d1275e6c91580db5cafeec1a"
+  },
+  {
+    "path": "runs/kda_serve/command.sh",
+    "sha256": "d23e97b0fa8fc71dc836182892edb2e4e91423313469def845e79e18087b09d9",
+    "bytes": 4647,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "d23e97b0fa8fc71dc836182892edb2e4e91423313469def845e79e18087b09d9"
+  },
+  {
+    "path": "runs/kda_serve/driver.log",
+    "sha256": "a0a97174b5b6457e2e98caf310b51fe5c353715f8cbdea94d8d823555f18272b",
+    "bytes": 439618,
+    "kind": "原始日志",
+    "source_sha256": "a0a97174b5b6457e2e98caf310b51fe5c353715f8cbdea94d8d823555f18272b"
+  },
+  {
+    "path": "runs/kda_serve/metrics.json",
+    "sha256": "3507e3ec31855132d365efdfa0f3ac0680cb6d7a54d10fef565e884b283ef7bc",
+    "bytes": 13497,
+    "kind": "结构化记录",
+    "source_sha256": "3507e3ec31855132d365efdfa0f3ac0680cb6d7a54d10fef565e884b283ef7bc"
+  },
+  {
+    "path": "runs/kda_serve_batched/command.sh",
+    "sha256": "19e65d8c15a26518687dc83b38902bd6e0daef41fe57c2a85f0b53d89a51293f",
+    "bytes": 4663,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "19e65d8c15a26518687dc83b38902bd6e0daef41fe57c2a85f0b53d89a51293f"
+  },
+  {
+    "path": "runs/kda_serve_batched/driver.log",
+    "sha256": "767f24221f2a3ff65ced57118d0e9f0c58df67fab7dde2f1d7b9eec9cf35c6c5",
+    "bytes": 435931,
+    "kind": "原始日志",
+    "source_sha256": "767f24221f2a3ff65ced57118d0e9f0c58df67fab7dde2f1d7b9eec9cf35c6c5"
+  },
+  {
+    "path": "runs/kda_serve_batched/metrics.json",
+    "sha256": "1ec17c1678b40e77c0be6914f5817d69a53a65e14d8ada3404c4eb7bd548668d",
+    "bytes": 13497,
+    "kind": "结构化记录",
+    "source_sha256": "1ec17c1678b40e77c0be6914f5817d69a53a65e14d8ada3404c4eb7bd548668d"
+  },
+  {
+    "path": "runs/kda_serve_serial/command.sh",
+    "sha256": "2b44845b346e2f669133362c1825683d91233f5509f5b6faacf789538b17eac7",
+    "bytes": 4661,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "2b44845b346e2f669133362c1825683d91233f5509f5b6faacf789538b17eac7"
+  },
+  {
+    "path": "runs/kda_serve_serial/driver.log",
+    "sha256": "cfdfcbb0a8c1cc300441ea8ad62604d7c0aaef3b0c76eb3d235c3f51e36d7910",
+    "bytes": 455703,
+    "kind": "原始日志",
+    "source_sha256": "cfdfcbb0a8c1cc300441ea8ad62604d7c0aaef3b0c76eb3d235c3f51e36d7910"
+  },
+  {
+    "path": "runs/kda_serve_serial/metrics.json",
+    "sha256": "f46874619284bf45bd5902c0a767641b7566aca54003255e75778150ca782c38",
+    "bytes": 13496,
+    "kind": "结构化记录",
+    "source_sha256": "f46874619284bf45bd5902c0a767641b7566aca54003255e75778150ca782c38"
+  },
+  {
+    "path": "runs/kpool_cache/command.sh",
+    "sha256": "5a04701ba8b2a92d41d2b0e6d5476c6078c4f07eaa9cf8542c481b37cac71b27",
+    "bytes": 4608,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "5a04701ba8b2a92d41d2b0e6d5476c6078c4f07eaa9cf8542c481b37cac71b27"
+  },
+  {
+    "path": "runs/kpool_cache/driver.log",
+    "sha256": "7af5278d9cfccd991afed3042ecaddeda4a26fd9d3130d797040b96d6dd0de45",
+    "bytes": 440833,
+    "kind": "原始日志",
+    "source_sha256": "7af5278d9cfccd991afed3042ecaddeda4a26fd9d3130d797040b96d6dd0de45"
+  },
+  {
+    "path": "runs/kpool_cache/metrics.json",
+    "sha256": "d9c1d4e2acc17000de1eca5bd1dd3d2f006bb524f8567c5d2080ff7e8378ca1a",
+    "bytes": 13503,
+    "kind": "结构化记录",
+    "source_sha256": "d9c1d4e2acc17000de1eca5bd1dd3d2f006bb524f8567c5d2080ff7e8378ca1a"
+  },
+  {
+    "path": "runs/native/command.sh",
+    "sha256": "c34d2e4ac6b1c26aa3f1fe38682ff126177bb4d0ede8eb65f7073acb3354b2ec",
+    "bytes": 4562,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "c34d2e4ac6b1c26aa3f1fe38682ff126177bb4d0ede8eb65f7073acb3354b2ec"
+  },
+  {
+    "path": "runs/native/driver.log",
+    "sha256": "e3691db5117a05114130cf5fc3301aa9b0b049f0c12a732e041922855f1c549f",
+    "bytes": 437876,
+    "kind": "原始日志",
+    "source_sha256": "e3691db5117a05114130cf5fc3301aa9b0b049f0c12a732e041922855f1c549f"
+  },
+  {
+    "path": "runs/native/metrics.json",
+    "sha256": "9eb19b62839cdeb6668bd5358a720fcb805fd4ca294639237d0d31300158089d",
+    "bytes": 13497,
+    "kind": "结构化记录",
+    "source_sha256": "9eb19b62839cdeb6668bd5358a720fcb805fd4ca294639237d0d31300158089d"
+  },
+  {
+    "path": "runs/native_repeat/command.sh",
+    "sha256": "b17a667cb8059439e224faa36f974f3e7865a6118232fb05618ef1c45d9b0fdc",
+    "bytes": 4569,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "b17a667cb8059439e224faa36f974f3e7865a6118232fb05618ef1c45d9b0fdc"
+  },
+  {
+    "path": "runs/native_repeat/driver.log",
+    "sha256": "5ea9e66f7ef881e42dea8615872f8d88eff12709e6b16fc0891f892b6b3d8fb8",
+    "bytes": 437677,
+    "kind": "原始日志",
+    "source_sha256": "5ea9e66f7ef881e42dea8615872f8d88eff12709e6b16fc0891f892b6b3d8fb8"
+  },
+  {
+    "path": "runs/native_repeat/metrics.json",
+    "sha256": "34e346f585699185c0fd0b1e0572268a3ef1a539b4b814cc19ee901a304ea0d0",
+    "bytes": 13507,
+    "kind": "结构化记录",
+    "source_sha256": "34e346f585699185c0fd0b1e0572268a3ef1a539b4b814cc19ee901a304ea0d0"
+  },
+  {
+    "path": "runs/profile_changed/command.sh",
+    "sha256": "b6acf3a0a12775d9ab43df0d141145bfdd90c0f7308bb75e68ffafa4f7367536",
+    "bytes": 4862,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "b6acf3a0a12775d9ab43df0d141145bfdd90c0f7308bb75e68ffafa4f7367536"
+  },
+  {
+    "path": "runs/profile_changed/driver.log",
+    "sha256": "f296ca69766f8ecb290f8a4236f234507c6479a4eb5bac0edb8949d107d49058",
+    "bytes": 397460,
+    "kind": "原始日志",
+    "source_sha256": "f296ca69766f8ecb290f8a4236f234507c6479a4eb5bac0edb8949d107d49058"
+  },
+  {
+    "path": "runs/profile_changed/metrics.json",
+    "sha256": "4bdfa2d895e9dd39e0c20132b68b790b3c9bde41ccb61e75132bf6bdf1021f1d",
+    "bytes": 8102,
+    "kind": "结构化记录",
+    "source_sha256": "4bdfa2d895e9dd39e0c20132b68b790b3c9bde41ccb61e75132bf6bdf1021f1d"
+  },
+  {
+    "path": "runs/profile_native/command.sh",
+    "sha256": "2f416e4695bc35090c484be4d340000364f804a08b592c46188c1f0051ce425f",
+    "bytes": 4816,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "2f416e4695bc35090c484be4d340000364f804a08b592c46188c1f0051ce425f"
+  },
+  {
+    "path": "runs/profile_native/driver.log",
+    "sha256": "2d385d46291e001e65fa4829e8c4ca22317c9418a7d10a5d6ee74e3c9e0b41c6",
+    "bytes": 380918,
+    "kind": "原始日志",
+    "source_sha256": "2d385d46291e001e65fa4829e8c4ca22317c9418a7d10a5d6ee74e3c9e0b41c6"
+  },
+  {
+    "path": "runs/profile_native/metrics.json",
+    "sha256": "5efd704bc74e546bf238026a8625b975cae10b7711c3180b5bc005040b8ccc49",
+    "bytes": 8107,
+    "kind": "结构化记录",
+    "source_sha256": "5efd704bc74e546bf238026a8625b975cae10b7711c3180b5bc005040b8ccc49"
+  },
+  {
+    "path": "runs/sparse_paged/command.sh",
+    "sha256": "4dde471e11230623e9daf355bd19717822331e9d487ccdf140c605d7df09fe96",
+    "bytes": 4610,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "4dde471e11230623e9daf355bd19717822331e9d487ccdf140c605d7df09fe96"
+  },
+  {
+    "path": "runs/sparse_paged/driver.log",
+    "sha256": "c6d766053edccb9d9bff154faec303f101d7a3fd2bb7da22a4bd0aab6efd210c",
+    "bytes": 429298,
+    "kind": "原始日志",
+    "source_sha256": "c6d766053edccb9d9bff154faec303f101d7a3fd2bb7da22a4bd0aab6efd210c"
+  },
+  {
+    "path": "runs/sparse_paged/metrics.json",
+    "sha256": "a73bc543549e02ac3190b5618a52391df70b4323ffd15fa2e032da70b46462b3",
+    "bytes": 13484,
+    "kind": "结构化记录",
+    "source_sha256": "a73bc543549e02ac3190b5618a52391df70b4323ffd15fa2e032da70b46462b3"
+  },
+  {
+    "path": "verification/attention-device-summary.json",
+    "sha256": "a2a6251874a9961ca64d1ab67f814b2c44fb6338af88cf01c946c6c477f81a6a",
+    "bytes": 3851518,
+    "kind": "结构化记录",
+    "source_sha256": "a2a6251874a9961ca64d1ab67f814b2c44fb6338af88cf01c946c6c477f81a6a"
+  }
+]

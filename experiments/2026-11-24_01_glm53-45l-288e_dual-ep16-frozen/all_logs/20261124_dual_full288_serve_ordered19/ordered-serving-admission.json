@@ -1,0 +1,9 @@
+{
+  "ordinary_lane_matrix_passed": true,
+  "hard_prompt_scores": [
+    -0.6647021770477295,
+    -0.6647021770477295
+  ],
+  "hard_prompt_distinct_routes": 1,
+  "identical_on_previous_mismatch_lanes": true
+}

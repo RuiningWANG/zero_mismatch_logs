@@ -1,0 +1,44 @@
+{
+  "run_id": "aligned_ppsim_20261203_195148",
+  "root": "/mnt/share/w00876333/glm5.3/dual_node_full_accuracy_1203",
+  "run_stage": "/mnt/share/w00876333/glm5.3/dual_node_full_accuracy_1203/runs/aligned_ppsim_20261203_195148",
+  "source_code_root": "/mnt/share/w00876333/glm5.3/new_base_zero_mismatch_1201",
+  "environment": {
+    "GLM53_NODE_IPS": "197.13.34.1 197.13.35.1",
+    "GLM53_TRAIN_ARM": "aligned",
+    "GLM53_TRAIN_CODE_ROOT": "/mnt/share/w00876333/glm5.3/new_base_zero_mismatch_1201",
+    "NUM_ROLLOUT": "200",
+    "EVAL_INTERVAL": "2",
+    "EVAL_N": "8",
+    "GLM53_ACCURACY_ROOT": "/mnt/share/w00876333/glm5.3/dual_node_full_accuracy_1203"
+  },
+  "script_snapshots": {
+    "launch_snapshot/script/env.sh": "cb6e76cd494edd6a9dbd1304bd8c2df1a6f9bd73ee9f551c27e1fec897b86b0e",
+    "launch_snapshot/script/dual_node_args.sh": "3c87ab99c3ef6dc181d1ac1f84677f9f2825a3a14611cea3ab853b90dad2609a",
+    "launch_snapshot/script/eval_geo3k.sh": "db6fc4eecfafaa7f16f6f69e7dfc186d7ed2f5af06ef7b2b525cc887d04adb9a",
+    "launch_snapshot/script/launch_common.sh": "b74812771fa4be396d3a44fad524379bb00babcba7cb6fcd19e4ee4d9b4077cc",
+    "launch_snapshot/script/model.sh": "df7d09e38bf1b9ab175369990c45746f448af30c7a55d08110df828cf7feef2c",
+    "launch_snapshot/script/run-eval-aligned.sh": "0aca0078d6db50c398ecdc093d0d6e18ba4e811061912c6a22cf0a0df1a629eb",
+    "launch_snapshot/script/run-eval-common.sh": "56dd5249ff64cd242659fbc5171115368e5dfa5f8d51563aae5f36b0fce3b281",
+    "launch_snapshot/script/run-eval-native.sh": "fbd3ed926b748012417e8ad7d69aa3f678e00cc1e827df710d81d3f6423b586a",
+    "launch_snapshot/script/run-train.sh": "64b8f96613d9c0fce068951d7e9e421bab71e8aff857824dcf7246da6b36ef02",
+    "launch_snapshot/native_r3/run-train.sh": "6f9a1aa2630c903da02d112571a889c5b479cf07271d512c3b62733aba985fa6"
+  },
+  "optimizer_scope": "validated 20261126 full-layer PP1/EP16; only mHC and LM Head trainable",
+  "launch_order": [
+    "aligned",
+    "native_r3"
+  ],
+  "native_started": false,
+  "source_hashes": {
+    "src/slime-ascend/slime/train.py": "9ab1d9a987182dc5ae57d19ca82a3807fd18adee8cecf0afe118cadbd8939939",
+    "src/slime-ascend/slime/slime/backends/megatron_utils/model.py": "e058052f26d45c4cd4d3ec12c172454f5f2206ee0301b606920a07f59814c337",
+    "src/slime-ascend/slime/slime/backends/megatron_utils/model_provider.py": "a7cc1e17ae7d1907d08bbd1ed98d9a4798a1ba7c8f16b0463cc8d0faa4e69000",
+    "src/sglang/python/sglang/srt/layers/attention/linear/kda_backend.py": "bedf3469af0dee26ad732e45a600f743669b61a34c6705c2e595b4ded22febc4",
+    "src/sglang/python/sglang/srt/layers/attention/linear/kda_slot_conv.py": "ae0f1a2b6e0573e0b36f112f57e6ab109580db5d170ffc01b88f8b3089563c74",
+    "glm53_zero_mismatch/__init__.py": "8657b82cbd9e59ab846421d288bd8315f2aeaadaf566c1ecd9bec0ce0979c51c"
+  },
+  "parameter_validation": "/mnt/share/w00876333/glm5.3/dual_node_full_accuracy_1203/runs/ppsim_parser_20261203_194923",
+  "predecessor_run": "aligned_ppsim_20261203_194441",
+  "validation_data_sha256": "f086eab0f110912e30fb71df303c8ae707968b75b642a2a8db8b3a53dad76805"
+}

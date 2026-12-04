@@ -1,0 +1,9 @@
+[
+  {
+    "path": "logs/driver.log",
+    "sha256": "0a3a063b689f773301fd2c4513b126e60922daa584f4e98e115ab87739550de5",
+    "bytes": 2272180,
+    "kind": "原始日志",
+    "source_sha256": "0a3a063b689f773301fd2c4513b126e60922daa584f4e98e115ab87739550de5"
+  }
+]

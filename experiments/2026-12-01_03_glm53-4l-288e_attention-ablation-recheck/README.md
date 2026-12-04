@@ -1,0 +1,57 @@
+# Attention 整组及逐改动复测
+
+index.json 记录原始文件和发布副本的 SHA-256。发布副本遮盖 177.x.x.1 型节点地址的第一段和末段，并隐藏凭据。服务器路径保持原样。
+
+| 文件 | 内容 |
+|---|---|
+| [Attention单算子设备对照.md](Attention%E5%8D%95%E7%AE%97%E5%AD%90%E8%AE%BE%E5%A4%87%E5%AF%B9%E7%85%A7.md) | 报告 |
+| [Attention逐改动性能复测.md](Attention%E9%80%90%E6%94%B9%E5%8A%A8%E6%80%A7%E8%83%BD%E5%A4%8D%E6%B5%8B.md) | 报告 |
+| [design.json](design.json) | 结构化记录 |
+| [measurements.json](measurements.json) | 结构化记录 |
+| [run_attention.sh](run_attention.sh) | 启动脚本或实际命令 |
+| [runs/attention/command.sh](runs/attention/command.sh) | 启动脚本或实际命令 |
+| [runs/attention/driver.log](runs/attention/driver.log) | 原始日志 |
+| [runs/attention/metrics.json](runs/attention/metrics.json) | 结构化记录 |
+| [runs/final/command.sh](runs/final/command.sh) | 启动脚本或实际命令 |
+| [runs/final/driver.log](runs/final/driver.log) | 原始日志 |
+| [runs/final/metrics.json](runs/final/metrics.json) | 结构化记录 |
+| [runs/index_projection/command.sh](runs/index_projection/command.sh) | 启动脚本或实际命令 |
+| [runs/index_projection/driver.log](runs/index_projection/driver.log) | 原始日志 |
+| [runs/index_projection/metrics.json](runs/index_projection/metrics.json) | 结构化记录 |
+| [runs/kda_conv/command.sh](runs/kda_conv/command.sh) | 启动脚本或实际命令 |
+| [runs/kda_conv/driver.log](runs/kda_conv/driver.log) | 原始日志 |
+| [runs/kda_conv/metrics.json](runs/kda_conv/metrics.json) | 结构化记录 |
+| [runs/kda_norm/command.sh](runs/kda_norm/command.sh) | 启动脚本或实际命令 |
+| [runs/kda_norm/driver.log](runs/kda_norm/driver.log) | 原始日志 |
+| [runs/kda_norm/metrics.json](runs/kda_norm/metrics.json) | 结构化记录 |
+| [runs/kda_recurrent/command.sh](runs/kda_recurrent/command.sh) | 启动脚本或实际命令 |
+| [runs/kda_recurrent/driver.log](runs/kda_recurrent/driver.log) | 原始日志 |
+| [runs/kda_recurrent/metrics.json](runs/kda_recurrent/metrics.json) | 结构化记录 |
+| [runs/kda_serve/command.sh](runs/kda_serve/command.sh) | 启动脚本或实际命令 |
+| [runs/kda_serve/driver.log](runs/kda_serve/driver.log) | 原始日志 |
+| [runs/kda_serve/metrics.json](runs/kda_serve/metrics.json) | 结构化记录 |
+| [runs/kda_serve_batched/command.sh](runs/kda_serve_batched/command.sh) | 启动脚本或实际命令 |
+| [runs/kda_serve_batched/driver.log](runs/kda_serve_batched/driver.log) | 原始日志 |
+| [runs/kda_serve_batched/metrics.json](runs/kda_serve_batched/metrics.json) | 结构化记录 |
+| [runs/kda_serve_serial/command.sh](runs/kda_serve_serial/command.sh) | 启动脚本或实际命令 |
+| [runs/kda_serve_serial/driver.log](runs/kda_serve_serial/driver.log) | 原始日志 |
+| [runs/kda_serve_serial/metrics.json](runs/kda_serve_serial/metrics.json) | 结构化记录 |
+| [runs/kpool_cache/command.sh](runs/kpool_cache/command.sh) | 启动脚本或实际命令 |
+| [runs/kpool_cache/driver.log](runs/kpool_cache/driver.log) | 原始日志 |
+| [runs/kpool_cache/metrics.json](runs/kpool_cache/metrics.json) | 结构化记录 |
+| [runs/native/command.sh](runs/native/command.sh) | 启动脚本或实际命令 |
+| [runs/native/driver.log](runs/native/driver.log) | 原始日志 |
+| [runs/native/metrics.json](runs/native/metrics.json) | 结构化记录 |
+| [runs/native_repeat/command.sh](runs/native_repeat/command.sh) | 启动脚本或实际命令 |
+| [runs/native_repeat/driver.log](runs/native_repeat/driver.log) | 原始日志 |
+| [runs/native_repeat/metrics.json](runs/native_repeat/metrics.json) | 结构化记录 |
+| [runs/profile_changed/command.sh](runs/profile_changed/command.sh) | 启动脚本或实际命令 |
+| [runs/profile_changed/driver.log](runs/profile_changed/driver.log) | 原始日志 |
+| [runs/profile_changed/metrics.json](runs/profile_changed/metrics.json) | 结构化记录 |
+| [runs/profile_native/command.sh](runs/profile_native/command.sh) | 启动脚本或实际命令 |
+| [runs/profile_native/driver.log](runs/profile_native/driver.log) | 原始日志 |
+| [runs/profile_native/metrics.json](runs/profile_native/metrics.json) | 结构化记录 |
+| [runs/sparse_paged/command.sh](runs/sparse_paged/command.sh) | 启动脚本或实际命令 |
+| [runs/sparse_paged/driver.log](runs/sparse_paged/driver.log) | 原始日志 |
+| [runs/sparse_paged/metrics.json](runs/sparse_paged/metrics.json) | 结构化记录 |
+| [verification/attention-device-summary.json](verification/attention-device-summary.json) | 结构化记录 |

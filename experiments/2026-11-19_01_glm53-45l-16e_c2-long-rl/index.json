@@ -1,0 +1,1624 @@
+[
+  {
+    "path": "20261119 Geo3K 最终一致版长跑报告.md",
+    "sha256": "e979bef2b74ac6319424c1e5ef5b8430683ee82c07929e335fb1c75a784851f5",
+    "bytes": 63833,
+    "kind": "报告",
+    "source_sha256": "c68fed5672201f3d12914b2141b26371231599af2d243f62998a610cc584e464",
+    "redactions": {
+      "node_address": 5
+    }
+  },
+  {
+    "path": "experiment-preflight.json",
+    "sha256": "2049ab51d474ce2c6e2abb4c5718fdd0540a10ca7037749b4de92bd2ac2925c0",
+    "bytes": 3044,
+    "kind": "结构化记录",
+    "source_sha256": "f359fe5a13411f88e4798809da688d7cceff00e1c8f99dd50c4ba8dced68e77b",
+    "redactions": {
+      "node_address": 7
+    }
+  },
+  {
+    "path": "experiment.json",
+    "sha256": "dad92746abe71a21edaeba842b936391903ed72f04ba22a97e2ae249c5e18c2f",
+    "bytes": 438,
+    "kind": "结构化记录",
+    "source_sha256": "d130b6c083f8295dfb36006bcee2f5b2c890b453a56d493021c9ab6359cb2c53",
+    "redactions": {
+      "node_address": 1
+    }
+  },
+  {
+    "path": "jobs/20261119_013952_ip-xx-8-21-xx_sCTKY5/command.sh",
+    "sha256": "d444d2c489eee175e4fbdd4d6132b8f4ce6961b6df7ee56d3bec9b5e11c43906",
+    "bytes": 3921,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "d444d2c489eee175e4fbdd4d6132b8f4ce6961b6df7ee56d3bec9b5e11c43906"
+  },
+  {
+    "path": "jobs/20261119_013952_ip-xx-8-21-xx_sCTKY5/ray-driver.log",
+    "sha256": "51fa7b33a0f3e5b4e449b23be154d8b0f28aa272dac176bc522915d37097adaa",
+    "bytes": 80470519,
+    "kind": "原始日志",
+    "source_sha256": "51fa7b33a0f3e5b4e449b23be154d8b0f28aa272dac176bc522915d37097adaa"
+  },
+  {
+    "path": "launch-command.json",
+    "sha256": "711495afe5fd15604c0a15db539f1d8c4bc55a7c544cb7ca5e1a9ca10639136b",
+    "bytes": 227,
+    "kind": "结构化记录",
+    "source_sha256": "711495afe5fd15604c0a15db539f1d8c4bc55a7c544cb7ca5e1a9ca10639136b"
+  },
+  {
+    "path": "long-run-gate.json",
+    "sha256": "dfaa4a70dcc907d71e26f4e01009dceac94071226f50625b8bfe6a14d72c8c05",
+    "bytes": 48635,
+    "kind": "结构化记录",
+    "source_sha256": "dfaa4a70dcc907d71e26f4e01009dceac94071226f50625b8bfe6a14d72c8c05"
+  },
+  {
+    "path": "reference-native/ray-job-status.json",
+    "sha256": "9049a3b4b9d9d68f21d4bfcb2d5ff00a39c142332d96624adc331bee9d9acb4d",
+    "bytes": 7950,
+    "kind": "结构化记录",
+    "source_sha256": "9049a3b4b9d9d68f21d4bfcb2d5ff00a39c142332d96624adc331bee9d9acb4d"
+  },
+  {
+    "path": "reference-native/runtime-env.json",
+    "sha256": "855403ea486eaa40c54a9d4d1ed9f48c2c618eb77812dd150117e7b871e3f0e7",
+    "bytes": 7246,
+    "kind": "结构化记录",
+    "source_sha256": "855403ea486eaa40c54a9d4d1ed9f48c2c618eb77812dd150117e7b871e3f0e7"
+  },
+  {
+    "path": "rollout-summary-0.json",
+    "sha256": "c2b44eb85d45e9a519730997fd90d44057203c9fbcfe929fa8a08b74817e8b67",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "c2b44eb85d45e9a519730997fd90d44057203c9fbcfe929fa8a08b74817e8b67"
+  },
+  {
+    "path": "rollout-summary-1.json",
+    "sha256": "312d2c07aae6b8ccefefd0f77470740218f17f96ca255bd375c91aabedf6cc25",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "312d2c07aae6b8ccefefd0f77470740218f17f96ca255bd375c91aabedf6cc25"
+  },
+  {
+    "path": "rollout-summary-10.json",
+    "sha256": "5808643ea939434cba4826ee34bffe274eb49b92ee067c99263fddf21a1f08dc",
+    "bytes": 483,
+    "kind": "结构化记录",
+    "source_sha256": "5808643ea939434cba4826ee34bffe274eb49b92ee067c99263fddf21a1f08dc"
+  },
+  {
+    "path": "rollout-summary-100.json",
+    "sha256": "07f9b3f297ff9fdb34302223e4c71a3d332833cae67e204986222f8193c69904",
+    "bytes": 486,
+    "kind": "结构化记录",
+    "source_sha256": "07f9b3f297ff9fdb34302223e4c71a3d332833cae67e204986222f8193c69904"
+  },
+  {
+    "path": "rollout-summary-101.json",
+    "sha256": "81df44f58434b91494f48342999a717146a0ee37178e784358c97f33ab9f3de5",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "81df44f58434b91494f48342999a717146a0ee37178e784358c97f33ab9f3de5"
+  },
+  {
+    "path": "rollout-summary-102.json",
+    "sha256": "db256ae07878dc15ca3b6202e35a531b31422a3b2830050ec3f1e55e74d36f7b",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "db256ae07878dc15ca3b6202e35a531b31422a3b2830050ec3f1e55e74d36f7b"
+  },
+  {
+    "path": "rollout-summary-103.json",
+    "sha256": "6d5da1afd4b31fb1eb1d93c5af8151c29c215453c0723d35e5350c30ead7df71",
+    "bytes": 486,
+    "kind": "结构化记录",
+    "source_sha256": "6d5da1afd4b31fb1eb1d93c5af8151c29c215453c0723d35e5350c30ead7df71"
+  },
+  {
+    "path": "rollout-summary-104.json",
+    "sha256": "443c7c8233a9d851086ad9ee923cc0658c0d2c17050113269c68e0d3835ece47",
+    "bytes": 486,
+    "kind": "结构化记录",
+    "source_sha256": "443c7c8233a9d851086ad9ee923cc0658c0d2c17050113269c68e0d3835ece47"
+  },
+  {
+    "path": "rollout-summary-105.json",
+    "sha256": "6b4c254c4d935f3705a927d2a01c56bdd23a365272218c0914d690bd2221ec04",
+    "bytes": 483,
+    "kind": "结构化记录",
+    "source_sha256": "6b4c254c4d935f3705a927d2a01c56bdd23a365272218c0914d690bd2221ec04"
+  },
+  {
+    "path": "rollout-summary-106.json",
+    "sha256": "b042c33f7670bdb44e50b0cd92dbcdc1ba8174808e253ec4d9e49425f3df2202",
+    "bytes": 486,
+    "kind": "结构化记录",
+    "source_sha256": "b042c33f7670bdb44e50b0cd92dbcdc1ba8174808e253ec4d9e49425f3df2202"
+  },
+  {
+    "path": "rollout-summary-107.json",
+    "sha256": "f7b7de5614bd949f96496610c021df81e07203b0e3f2dedfdcdb61bb1bc1d6e4",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "f7b7de5614bd949f96496610c021df81e07203b0e3f2dedfdcdb61bb1bc1d6e4"
+  },
+  {
+    "path": "rollout-summary-108.json",
+    "sha256": "316f0e97285f0c76cae7de7fc705785013fe21d8b5b51ffe8535c978e64f4f38",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "316f0e97285f0c76cae7de7fc705785013fe21d8b5b51ffe8535c978e64f4f38"
+  },
+  {
+    "path": "rollout-summary-109.json",
+    "sha256": "9d53e0e2a409e8bc9ba0a62600ebe0292ab39da2ccb3272d5693bd1b663b59a0",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "9d53e0e2a409e8bc9ba0a62600ebe0292ab39da2ccb3272d5693bd1b663b59a0"
+  },
+  {
+    "path": "rollout-summary-11.json",
+    "sha256": "d2758102a3bb4a5e4d44d357d3acea5fa5cf1224ddef0d052ba1a3d06e69cd3e",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "d2758102a3bb4a5e4d44d357d3acea5fa5cf1224ddef0d052ba1a3d06e69cd3e"
+  },
+  {
+    "path": "rollout-summary-110.json",
+    "sha256": "c07270f352ddbd139cd3244582a901992d1abdad80f07506cdd59f57f1eb590a",
+    "bytes": 486,
+    "kind": "结构化记录",
+    "source_sha256": "c07270f352ddbd139cd3244582a901992d1abdad80f07506cdd59f57f1eb590a"
+  },
+  {
+    "path": "rollout-summary-111.json",
+    "sha256": "8bf65b41c6c5c42884696c73feb605aa8a6d13aef9cd97d0c2e8beb9acd06f87",
+    "bytes": 486,
+    "kind": "结构化记录",
+    "source_sha256": "8bf65b41c6c5c42884696c73feb605aa8a6d13aef9cd97d0c2e8beb9acd06f87"
+  },
+  {
+    "path": "rollout-summary-112.json",
+    "sha256": "e3ed4c8bb9dee7d4133cd5de9fdb5182ba07d0360ec6a63b1722a31be4892fbe",
+    "bytes": 486,
+    "kind": "结构化记录",
+    "source_sha256": "e3ed4c8bb9dee7d4133cd5de9fdb5182ba07d0360ec6a63b1722a31be4892fbe"
+  },
+  {
+    "path": "rollout-summary-113.json",
+    "sha256": "f3a37eae7b64d15153f779e3626d00d69d5b7908a3ea02734337c68ad038a2c1",
+    "bytes": 486,
+    "kind": "结构化记录",
+    "source_sha256": "f3a37eae7b64d15153f779e3626d00d69d5b7908a3ea02734337c68ad038a2c1"
+  },
+  {
+    "path": "rollout-summary-114.json",
+    "sha256": "ee02494508be266c7f3daf12cc420efd18c7140e5a0d4ee6072fd493051dc58b",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "ee02494508be266c7f3daf12cc420efd18c7140e5a0d4ee6072fd493051dc58b"
+  },
+  {
+    "path": "rollout-summary-115.json",
+    "sha256": "bd30a80fc86978721fe2978e399850bcd66d190a1322c745094305476da554c0",
+    "bytes": 486,
+    "kind": "结构化记录",
+    "source_sha256": "bd30a80fc86978721fe2978e399850bcd66d190a1322c745094305476da554c0"
+  },
+  {
+    "path": "rollout-summary-116.json",
+    "sha256": "0b5963a9efe27502e7267a6b161fc5287b16be3500d6f0a2b733f07ed271f65d",
+    "bytes": 486,
+    "kind": "结构化记录",
+    "source_sha256": "0b5963a9efe27502e7267a6b161fc5287b16be3500d6f0a2b733f07ed271f65d"
+  },
+  {
+    "path": "rollout-summary-117.json",
+    "sha256": "9c521c8f1b64cc6e669083d67d10e4c4147959381fadbaf9c7162b525d01ce9d",
+    "bytes": 486,
+    "kind": "结构化记录",
+    "source_sha256": "9c521c8f1b64cc6e669083d67d10e4c4147959381fadbaf9c7162b525d01ce9d"
+  },
+  {
+    "path": "rollout-summary-118.json",
+    "sha256": "ca090fbf3aa40449cd50e77b57a6a5f6e08ff89bb995d3534b39675de2f2738f",
+    "bytes": 486,
+    "kind": "结构化记录",
+    "source_sha256": "ca090fbf3aa40449cd50e77b57a6a5f6e08ff89bb995d3534b39675de2f2738f"
+  },
+  {
+    "path": "rollout-summary-119.json",
+    "sha256": "7d089f55117429dddc1134f3d1b2f07e769bcc58f9ccda8710887598a1760d59",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "7d089f55117429dddc1134f3d1b2f07e769bcc58f9ccda8710887598a1760d59"
+  },
+  {
+    "path": "rollout-summary-12.json",
+    "sha256": "645ce04a2d52c0c56b092df4164963f52b1711dc086dad758d70e3ae928ad0f4",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "645ce04a2d52c0c56b092df4164963f52b1711dc086dad758d70e3ae928ad0f4"
+  },
+  {
+    "path": "rollout-summary-120.json",
+    "sha256": "fd956378e16f0dec46c844f25a7b1559a09536cb5d57aa378b325e6c53cd651c",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "fd956378e16f0dec46c844f25a7b1559a09536cb5d57aa378b325e6c53cd651c"
+  },
+  {
+    "path": "rollout-summary-121.json",
+    "sha256": "fb222f8ca604f71a81d5db1dc0e3b25c988bfa1e3188479bbde3a00b322bc057",
+    "bytes": 486,
+    "kind": "结构化记录",
+    "source_sha256": "fb222f8ca604f71a81d5db1dc0e3b25c988bfa1e3188479bbde3a00b322bc057"
+  },
+  {
+    "path": "rollout-summary-122.json",
+    "sha256": "caebb5751d7809a9d438ebb25e924e19f97064fc4d77081504d4bd357df7d394",
+    "bytes": 483,
+    "kind": "结构化记录",
+    "source_sha256": "caebb5751d7809a9d438ebb25e924e19f97064fc4d77081504d4bd357df7d394"
+  },
+  {
+    "path": "rollout-summary-123.json",
+    "sha256": "d0cd6206a27007e8aaaf736f9ba0486bcf6d0691901334932a6ab2002d4aa231",
+    "bytes": 486,
+    "kind": "结构化记录",
+    "source_sha256": "d0cd6206a27007e8aaaf736f9ba0486bcf6d0691901334932a6ab2002d4aa231"
+  },
+  {
+    "path": "rollout-summary-124.json",
+    "sha256": "de8c7bda62622f845e1574311854bd29130e2f31844d3fb2321599a970369e89",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "de8c7bda62622f845e1574311854bd29130e2f31844d3fb2321599a970369e89"
+  },
+  {
+    "path": "rollout-summary-125.json",
+    "sha256": "4bcfb2c9b11d745e76b9c0f3b6b1156b3d521fbd6afb9d04b1f42c2280df360a",
+    "bytes": 486,
+    "kind": "结构化记录",
+    "source_sha256": "4bcfb2c9b11d745e76b9c0f3b6b1156b3d521fbd6afb9d04b1f42c2280df360a"
+  },
+  {
+    "path": "rollout-summary-126.json",
+    "sha256": "bf94c581fd18b74d895b2224758d6052f055c6a75bafca273d61a77be918e5f7",
+    "bytes": 486,
+    "kind": "结构化记录",
+    "source_sha256": "bf94c581fd18b74d895b2224758d6052f055c6a75bafca273d61a77be918e5f7"
+  },
+  {
+    "path": "rollout-summary-127.json",
+    "sha256": "54e63b91277b447ed79ae5db8aa7c152c08da6e0024e6bede3a197df9422b43c",
+    "bytes": 486,
+    "kind": "结构化记录",
+    "source_sha256": "54e63b91277b447ed79ae5db8aa7c152c08da6e0024e6bede3a197df9422b43c"
+  },
+  {
+    "path": "rollout-summary-128.json",
+    "sha256": "3a19bfaabf91e8756b3dc156db5ff931619a6de985917a31c5026246115ca00b",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "3a19bfaabf91e8756b3dc156db5ff931619a6de985917a31c5026246115ca00b"
+  },
+  {
+    "path": "rollout-summary-129.json",
+    "sha256": "203d56d4a24a1e2ce6b38a507433e28a953292dd3c749cfd3ae3852eb0431594",
+    "bytes": 486,
+    "kind": "结构化记录",
+    "source_sha256": "203d56d4a24a1e2ce6b38a507433e28a953292dd3c749cfd3ae3852eb0431594"
+  },
+  {
+    "path": "rollout-summary-13.json",
+    "sha256": "29a5064da5029cc7aa28e42739a1c2940d770ad090574cd8c51ad0069b64d445",
+    "bytes": 483,
+    "kind": "结构化记录",
+    "source_sha256": "29a5064da5029cc7aa28e42739a1c2940d770ad090574cd8c51ad0069b64d445"
+  },
+  {
+    "path": "rollout-summary-130.json",
+    "sha256": "b4b241e649aa653244f31031fec720737acfb8ff559ced470183aa9a7c25010f",
+    "bytes": 486,
+    "kind": "结构化记录",
+    "source_sha256": "b4b241e649aa653244f31031fec720737acfb8ff559ced470183aa9a7c25010f"
+  },
+  {
+    "path": "rollout-summary-131.json",
+    "sha256": "9aef013f4a02e90e65324249a9e7cc9fa8375990cc0105813c0b5516f651cc1a",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "9aef013f4a02e90e65324249a9e7cc9fa8375990cc0105813c0b5516f651cc1a"
+  },
+  {
+    "path": "rollout-summary-132.json",
+    "sha256": "93de49dbe638bf7e4c90fe75b8c57afd3eb4e95cdb504e18f7091fbf48b62abd",
+    "bytes": 486,
+    "kind": "结构化记录",
+    "source_sha256": "93de49dbe638bf7e4c90fe75b8c57afd3eb4e95cdb504e18f7091fbf48b62abd"
+  },
+  {
+    "path": "rollout-summary-133.json",
+    "sha256": "28864784a0a0080036fbebd9e4634df1cec4ee5f497f4e268082282170790845",
+    "bytes": 486,
+    "kind": "结构化记录",
+    "source_sha256": "28864784a0a0080036fbebd9e4634df1cec4ee5f497f4e268082282170790845"
+  },
+  {
+    "path": "rollout-summary-134.json",
+    "sha256": "a81b08fadd9ed7f2107ab73a73d4a0824ad9c035742e5ad26273b4706a1e3f69",
+    "bytes": 486,
+    "kind": "结构化记录",
+    "source_sha256": "a81b08fadd9ed7f2107ab73a73d4a0824ad9c035742e5ad26273b4706a1e3f69"
+  },
+  {
+    "path": "rollout-summary-135.json",
+    "sha256": "e89e99f82a4338b36cfef75b933b42c3ac52ddec52002bee995813e855c028c1",
+    "bytes": 486,
+    "kind": "结构化记录",
+    "source_sha256": "e89e99f82a4338b36cfef75b933b42c3ac52ddec52002bee995813e855c028c1"
+  },
+  {
+    "path": "rollout-summary-136.json",
+    "sha256": "909d2f0333bc3a717a05b667825d773cb23f350ba647bc73c00caa3fffc8e1dc",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "909d2f0333bc3a717a05b667825d773cb23f350ba647bc73c00caa3fffc8e1dc"
+  },
+  {
+    "path": "rollout-summary-137.json",
+    "sha256": "6b66ae7a6c1abfada7ebddd9bdb16cc08b8697be4cc1a677e37f7714138dd347",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "6b66ae7a6c1abfada7ebddd9bdb16cc08b8697be4cc1a677e37f7714138dd347"
+  },
+  {
+    "path": "rollout-summary-138.json",
+    "sha256": "b1c8eb66e94d8b4afc0eada72cee74ddc895aa1c14a054d23b4342be100afb53",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "b1c8eb66e94d8b4afc0eada72cee74ddc895aa1c14a054d23b4342be100afb53"
+  },
+  {
+    "path": "rollout-summary-139.json",
+    "sha256": "0b885dc57e1ad9e22fe1d0f7e33c1879d4f8c25dc048ada15f94ca28026d38ac",
+    "bytes": 486,
+    "kind": "结构化记录",
+    "source_sha256": "0b885dc57e1ad9e22fe1d0f7e33c1879d4f8c25dc048ada15f94ca28026d38ac"
+  },
+  {
+    "path": "rollout-summary-14.json",
+    "sha256": "9f4d411c82cbe5c4930226f4eb512cff4fb783e20575924544c68e1ad1cf5ffc",
+    "bytes": 483,
+    "kind": "结构化记录",
+    "source_sha256": "9f4d411c82cbe5c4930226f4eb512cff4fb783e20575924544c68e1ad1cf5ffc"
+  },
+  {
+    "path": "rollout-summary-140.json",
+    "sha256": "53a98e4680defe7a32de556f03cfdc9067f19f979293b571c6e858136080e74d",
+    "bytes": 486,
+    "kind": "结构化记录",
+    "source_sha256": "53a98e4680defe7a32de556f03cfdc9067f19f979293b571c6e858136080e74d"
+  },
+  {
+    "path": "rollout-summary-141.json",
+    "sha256": "b8eb9bb6d37c2709ee2a4d350b82d000a18e1daf4871d7c5bef6f903a114723d",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "b8eb9bb6d37c2709ee2a4d350b82d000a18e1daf4871d7c5bef6f903a114723d"
+  },
+  {
+    "path": "rollout-summary-142.json",
+    "sha256": "0d9135ae795ef5084d6927b71e82312489a576ef2b1d45e1e3d51791f0c3553b",
+    "bytes": 486,
+    "kind": "结构化记录",
+    "source_sha256": "0d9135ae795ef5084d6927b71e82312489a576ef2b1d45e1e3d51791f0c3553b"
+  },
+  {
+    "path": "rollout-summary-143.json",
+    "sha256": "008dadd6843fc173344f47d08a641654c7ae4606296cc8b69a92d3276d74a151",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "008dadd6843fc173344f47d08a641654c7ae4606296cc8b69a92d3276d74a151"
+  },
+  {
+    "path": "rollout-summary-144.json",
+    "sha256": "4b7f7ab05a6131526beb2cff4512bf75da75015c470e69d95e75a37271e5707b",
+    "bytes": 483,
+    "kind": "结构化记录",
+    "source_sha256": "4b7f7ab05a6131526beb2cff4512bf75da75015c470e69d95e75a37271e5707b"
+  },
+  {
+    "path": "rollout-summary-145.json",
+    "sha256": "75d5d9fea0786d497d57bab899da3fe1794755a2280e9edc3ec13fda2bf2e7d3",
+    "bytes": 486,
+    "kind": "结构化记录",
+    "source_sha256": "75d5d9fea0786d497d57bab899da3fe1794755a2280e9edc3ec13fda2bf2e7d3"
+  },
+  {
+    "path": "rollout-summary-146.json",
+    "sha256": "d3455894ad09b22b9c2be7f33262f12142f36200014ce38614b2393508dd758c",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "d3455894ad09b22b9c2be7f33262f12142f36200014ce38614b2393508dd758c"
+  },
+  {
+    "path": "rollout-summary-147.json",
+    "sha256": "3cfa4d39e5a3f5cf675b58b87dd2efe6225fe6fb900ed3108263ef89cd487ee2",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "3cfa4d39e5a3f5cf675b58b87dd2efe6225fe6fb900ed3108263ef89cd487ee2"
+  },
+  {
+    "path": "rollout-summary-148.json",
+    "sha256": "f422241a6958f2bea6b0f178ca5f3aa7f4c00a1b6c0224e486f5a23662a07817",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "f422241a6958f2bea6b0f178ca5f3aa7f4c00a1b6c0224e486f5a23662a07817"
+  },
+  {
+    "path": "rollout-summary-149.json",
+    "sha256": "28fd4cbc50e44ac5259a05168d81f4f523cb9b5f4b2b6b73d99067b7d00f3fc6",
+    "bytes": 486,
+    "kind": "结构化记录",
+    "source_sha256": "28fd4cbc50e44ac5259a05168d81f4f523cb9b5f4b2b6b73d99067b7d00f3fc6"
+  },
+  {
+    "path": "rollout-summary-15.json",
+    "sha256": "24355a7dd6bc4d772e48e9ee3cefc2dcbc25001bb3d0a06ca8ba9e9954aac371",
+    "bytes": 483,
+    "kind": "结构化记录",
+    "source_sha256": "24355a7dd6bc4d772e48e9ee3cefc2dcbc25001bb3d0a06ca8ba9e9954aac371"
+  },
+  {
+    "path": "rollout-summary-150.json",
+    "sha256": "9fc852968b25281f412e8d6f4c5e26066fd2aa1c4ec4b8c2dd40fb30c4986819",
+    "bytes": 486,
+    "kind": "结构化记录",
+    "source_sha256": "9fc852968b25281f412e8d6f4c5e26066fd2aa1c4ec4b8c2dd40fb30c4986819"
+  },
+  {
+    "path": "rollout-summary-151.json",
+    "sha256": "5be53dfefa53ad280726206560d0cc40663291687451a060bb869abc581e275f",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "5be53dfefa53ad280726206560d0cc40663291687451a060bb869abc581e275f"
+  },
+  {
+    "path": "rollout-summary-152.json",
+    "sha256": "240c6024249772dca94dca945e67f1058b84fc54d26550674f1caeecd094e4ec",
+    "bytes": 486,
+    "kind": "结构化记录",
+    "source_sha256": "240c6024249772dca94dca945e67f1058b84fc54d26550674f1caeecd094e4ec"
+  },
+  {
+    "path": "rollout-summary-153.json",
+    "sha256": "c700ea6c5dc6a4a2379e8308319ed8c1df674c6c984db682e7d8960104335df5",
+    "bytes": 486,
+    "kind": "结构化记录",
+    "source_sha256": "c700ea6c5dc6a4a2379e8308319ed8c1df674c6c984db682e7d8960104335df5"
+  },
+  {
+    "path": "rollout-summary-154.json",
+    "sha256": "0c11607ff23fc9a69f02200afc61f6f43e5da4a05a6ed76e932edb3b7620a6fb",
+    "bytes": 486,
+    "kind": "结构化记录",
+    "source_sha256": "0c11607ff23fc9a69f02200afc61f6f43e5da4a05a6ed76e932edb3b7620a6fb"
+  },
+  {
+    "path": "rollout-summary-155.json",
+    "sha256": "ba01970942de61f007f39269ebfcfc88257236d9c23c69772c84800fd0cf1596",
+    "bytes": 486,
+    "kind": "结构化记录",
+    "source_sha256": "ba01970942de61f007f39269ebfcfc88257236d9c23c69772c84800fd0cf1596"
+  },
+  {
+    "path": "rollout-summary-156.json",
+    "sha256": "ddffbfb7c1b35347f2ab00fd90ee9bac80382e349200135e0d1d29d875203b22",
+    "bytes": 486,
+    "kind": "结构化记录",
+    "source_sha256": "ddffbfb7c1b35347f2ab00fd90ee9bac80382e349200135e0d1d29d875203b22"
+  },
+  {
+    "path": "rollout-summary-157.json",
+    "sha256": "0171989ac7688ba46570deb8389a20003ac0311e3060e03019ec4315820299da",
+    "bytes": 486,
+    "kind": "结构化记录",
+    "source_sha256": "0171989ac7688ba46570deb8389a20003ac0311e3060e03019ec4315820299da"
+  },
+  {
+    "path": "rollout-summary-158.json",
+    "sha256": "8b1dbe537d446fe44ae95ff728c6dd91ba6b9ea21b6ea49582b550014005e71f",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "8b1dbe537d446fe44ae95ff728c6dd91ba6b9ea21b6ea49582b550014005e71f"
+  },
+  {
+    "path": "rollout-summary-159.json",
+    "sha256": "0c3812ec3fc3587930ae2f2ef61962fcce4c6a6cffc660986d0702d75db62a61",
+    "bytes": 486,
+    "kind": "结构化记录",
+    "source_sha256": "0c3812ec3fc3587930ae2f2ef61962fcce4c6a6cffc660986d0702d75db62a61"
+  },
+  {
+    "path": "rollout-summary-16.json",
+    "sha256": "12c593901d6352aa9555e72a1ae43b0a1cb8b8518e83143984e9f4d5349642e1",
+    "bytes": 482,
+    "kind": "结构化记录",
+    "source_sha256": "12c593901d6352aa9555e72a1ae43b0a1cb8b8518e83143984e9f4d5349642e1"
+  },
+  {
+    "path": "rollout-summary-160.json",
+    "sha256": "ef293b024241a1ff2d9c1a722251e8e9b244753ee678d5fc5d1534da9c9ec738",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "ef293b024241a1ff2d9c1a722251e8e9b244753ee678d5fc5d1534da9c9ec738"
+  },
+  {
+    "path": "rollout-summary-161.json",
+    "sha256": "e8a9b8192042badb4761213ba7672f6da333db1625dbdca206bd31efa5a2a7b1",
+    "bytes": 483,
+    "kind": "结构化记录",
+    "source_sha256": "e8a9b8192042badb4761213ba7672f6da333db1625dbdca206bd31efa5a2a7b1"
+  },
+  {
+    "path": "rollout-summary-162.json",
+    "sha256": "42a998fccc5411b7aa16bad997be1db1092493591b444c9907858f16951983ef",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "42a998fccc5411b7aa16bad997be1db1092493591b444c9907858f16951983ef"
+  },
+  {
+    "path": "rollout-summary-163.json",
+    "sha256": "54e4e13f8e89ecf0a4e10541656c88c1b0404be1bf18bced635a69f808a55712",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "54e4e13f8e89ecf0a4e10541656c88c1b0404be1bf18bced635a69f808a55712"
+  },
+  {
+    "path": "rollout-summary-164.json",
+    "sha256": "12d7f8a65e5bf651c58cf32e284358191da299acc21273504296107e62e28ebf",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "12d7f8a65e5bf651c58cf32e284358191da299acc21273504296107e62e28ebf"
+  },
+  {
+    "path": "rollout-summary-165.json",
+    "sha256": "7c90d6643dc5050c77b7a6259a653d2fe60f76e8dee50cd1447e40e618512987",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "7c90d6643dc5050c77b7a6259a653d2fe60f76e8dee50cd1447e40e618512987"
+  },
+  {
+    "path": "rollout-summary-166.json",
+    "sha256": "77ef0d3469590d0eb12d58d2a7d494e44a69beaf0f98af7b7c6ec6ff5f7ef704",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "77ef0d3469590d0eb12d58d2a7d494e44a69beaf0f98af7b7c6ec6ff5f7ef704"
+  },
+  {
+    "path": "rollout-summary-167.json",
+    "sha256": "ba9a341977f328878b489b34bb55d26bb9c58dff50a684ae3e10d368bb8960db",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "ba9a341977f328878b489b34bb55d26bb9c58dff50a684ae3e10d368bb8960db"
+  },
+  {
+    "path": "rollout-summary-168.json",
+    "sha256": "bb6290bf733cbad2c5c7b11e7a36fa73d039376b4eec1859dc9e426fe702cc4f",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "bb6290bf733cbad2c5c7b11e7a36fa73d039376b4eec1859dc9e426fe702cc4f"
+  },
+  {
+    "path": "rollout-summary-169.json",
+    "sha256": "c3fb0c777660feb247aa6290095e4fcdb207b9a8e17a7af82f1c43d41b0a82f9",
+    "bytes": 486,
+    "kind": "结构化记录",
+    "source_sha256": "c3fb0c777660feb247aa6290095e4fcdb207b9a8e17a7af82f1c43d41b0a82f9"
+  },
+  {
+    "path": "rollout-summary-17.json",
+    "sha256": "b2aa47063d78e2e176958d627402dcc1269da886513f54790e232a7151b13381",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "b2aa47063d78e2e176958d627402dcc1269da886513f54790e232a7151b13381"
+  },
+  {
+    "path": "rollout-summary-170.json",
+    "sha256": "3a6b39874dd929004ddf0ad112cbf3d58942f2faab3eedf0cf3daa33030e9d68",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "3a6b39874dd929004ddf0ad112cbf3d58942f2faab3eedf0cf3daa33030e9d68"
+  },
+  {
+    "path": "rollout-summary-171.json",
+    "sha256": "84d6846906238cffb7981d77b973427c239c3c1cd680bb5d49b2f8eafa52d3f1",
+    "bytes": 486,
+    "kind": "结构化记录",
+    "source_sha256": "84d6846906238cffb7981d77b973427c239c3c1cd680bb5d49b2f8eafa52d3f1"
+  },
+  {
+    "path": "rollout-summary-172.json",
+    "sha256": "303a2d4295198f6b0999fc888ed22e500fcf745ee1e55b2ea74bd4af7ed2b264",
+    "bytes": 486,
+    "kind": "结构化记录",
+    "source_sha256": "303a2d4295198f6b0999fc888ed22e500fcf745ee1e55b2ea74bd4af7ed2b264"
+  },
+  {
+    "path": "rollout-summary-173.json",
+    "sha256": "e5a72d720b2a91a7183278e2ba78b158658a99b43ba26a44da3c1fd11d3e4dce",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "e5a72d720b2a91a7183278e2ba78b158658a99b43ba26a44da3c1fd11d3e4dce"
+  },
+  {
+    "path": "rollout-summary-174.json",
+    "sha256": "cfbab3297d47640b1740ac0be18e411c8849f5c7ef27dabcf2ded3907c593231",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "cfbab3297d47640b1740ac0be18e411c8849f5c7ef27dabcf2ded3907c593231"
+  },
+  {
+    "path": "rollout-summary-175.json",
+    "sha256": "f2eedffe514224889fceb567789492bb4f2a820e761d63cee1c673ce101b678d",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "f2eedffe514224889fceb567789492bb4f2a820e761d63cee1c673ce101b678d"
+  },
+  {
+    "path": "rollout-summary-176.json",
+    "sha256": "db063dc409b8ddc972faf69cb4c3ed269864cfb0a24ae3a000ca72076e2d2b33",
+    "bytes": 486,
+    "kind": "结构化记录",
+    "source_sha256": "db063dc409b8ddc972faf69cb4c3ed269864cfb0a24ae3a000ca72076e2d2b33"
+  },
+  {
+    "path": "rollout-summary-177.json",
+    "sha256": "d3ceb738027733bd1df304c4b0441384a9724c206e73a31c211622c5ed2b4610",
+    "bytes": 486,
+    "kind": "结构化记录",
+    "source_sha256": "d3ceb738027733bd1df304c4b0441384a9724c206e73a31c211622c5ed2b4610"
+  },
+  {
+    "path": "rollout-summary-178.json",
+    "sha256": "ba40f8c8ba1e30116f0c0da179324fe5f27a987ed4d21d36d4d4dc92c315d21a",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "ba40f8c8ba1e30116f0c0da179324fe5f27a987ed4d21d36d4d4dc92c315d21a"
+  },
+  {
+    "path": "rollout-summary-179.json",
+    "sha256": "0aaf743391853431f8bd31ab14bc746aa285fad5b1d738f6c43ed76da1b29767",
+    "bytes": 483,
+    "kind": "结构化记录",
+    "source_sha256": "0aaf743391853431f8bd31ab14bc746aa285fad5b1d738f6c43ed76da1b29767"
+  },
+  {
+    "path": "rollout-summary-18.json",
+    "sha256": "383f6e065456baadaae7a273f992a265eb855aae623974cc2525902784aa4873",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "383f6e065456baadaae7a273f992a265eb855aae623974cc2525902784aa4873"
+  },
+  {
+    "path": "rollout-summary-180.json",
+    "sha256": "16412f90cdc0d42f07a9c474036cb5778ff4e8fec47b00d0a0d657aafc9b67b7",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "16412f90cdc0d42f07a9c474036cb5778ff4e8fec47b00d0a0d657aafc9b67b7"
+  },
+  {
+    "path": "rollout-summary-181.json",
+    "sha256": "10366fac7d218d9fb5b43f4c8b533a946b17705480faef4caf47aa4bf60917d6",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "10366fac7d218d9fb5b43f4c8b533a946b17705480faef4caf47aa4bf60917d6"
+  },
+  {
+    "path": "rollout-summary-182.json",
+    "sha256": "84ff3a60ae69eda689d5ec45aa52f4e3335629d932902a867a913779460373c0",
+    "bytes": 486,
+    "kind": "结构化记录",
+    "source_sha256": "84ff3a60ae69eda689d5ec45aa52f4e3335629d932902a867a913779460373c0"
+  },
+  {
+    "path": "rollout-summary-183.json",
+    "sha256": "4ac08c4ae28fd4919910267344d8acc9450021f62409034d22796f51627aacb3",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "4ac08c4ae28fd4919910267344d8acc9450021f62409034d22796f51627aacb3"
+  },
+  {
+    "path": "rollout-summary-184.json",
+    "sha256": "71a998c301921cdfb7a301368aea1b1daa865907fa88ca0fca07f7ab026fb92d",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "71a998c301921cdfb7a301368aea1b1daa865907fa88ca0fca07f7ab026fb92d"
+  },
+  {
+    "path": "rollout-summary-185.json",
+    "sha256": "cabacfcd8b09890789e8cadd2ec670635d731978fc41b2f2b4ef96b632b9efb3",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "cabacfcd8b09890789e8cadd2ec670635d731978fc41b2f2b4ef96b632b9efb3"
+  },
+  {
+    "path": "rollout-summary-186.json",
+    "sha256": "d1e249cf82ec88cb7d5574659200144d1fd757aaf24bf79b5d76b8565d89d0c2",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "d1e249cf82ec88cb7d5574659200144d1fd757aaf24bf79b5d76b8565d89d0c2"
+  },
+  {
+    "path": "rollout-summary-187.json",
+    "sha256": "3f1ec823e12e74a72e3e1dd5d88cf45d52ec9505d203b6a530433f3bf18bf066",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "3f1ec823e12e74a72e3e1dd5d88cf45d52ec9505d203b6a530433f3bf18bf066"
+  },
+  {
+    "path": "rollout-summary-188.json",
+    "sha256": "55d0e4889638752035b0810eae52ed86cdc2c2d8d06aa37bf4abcececd1b09d2",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "55d0e4889638752035b0810eae52ed86cdc2c2d8d06aa37bf4abcececd1b09d2"
+  },
+  {
+    "path": "rollout-summary-189.json",
+    "sha256": "9596edb1358b28ed17c54fd879708b5c89f1edf284d562e0e3aaf17958ccab77",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "9596edb1358b28ed17c54fd879708b5c89f1edf284d562e0e3aaf17958ccab77"
+  },
+  {
+    "path": "rollout-summary-19.json",
+    "sha256": "c91a895a44b65cca6cf752b6a0bf16bd536078342a81bf0ac88c0d27e5e43d05",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "c91a895a44b65cca6cf752b6a0bf16bd536078342a81bf0ac88c0d27e5e43d05"
+  },
+  {
+    "path": "rollout-summary-190.json",
+    "sha256": "93cc57096484d9e7d9d8f7468da30864b42b0b19cddb54db4325e83d36adf6e0",
+    "bytes": 486,
+    "kind": "结构化记录",
+    "source_sha256": "93cc57096484d9e7d9d8f7468da30864b42b0b19cddb54db4325e83d36adf6e0"
+  },
+  {
+    "path": "rollout-summary-191.json",
+    "sha256": "145837723cf51463806ac591c1e92f4f54912dc0df400edf29cc89d612f5e1b9",
+    "bytes": 483,
+    "kind": "结构化记录",
+    "source_sha256": "145837723cf51463806ac591c1e92f4f54912dc0df400edf29cc89d612f5e1b9"
+  },
+  {
+    "path": "rollout-summary-192.json",
+    "sha256": "1f6fc00a36d60b6f6bbdd6294d4e687b3ee249ac68bff8f7d45f832417a8e046",
+    "bytes": 486,
+    "kind": "结构化记录",
+    "source_sha256": "1f6fc00a36d60b6f6bbdd6294d4e687b3ee249ac68bff8f7d45f832417a8e046"
+  },
+  {
+    "path": "rollout-summary-193.json",
+    "sha256": "c0d321f4f98604ec173f7abcbdff083bd2c54c86cfdf0ebd4d9ff5e36830910c",
+    "bytes": 486,
+    "kind": "结构化记录",
+    "source_sha256": "c0d321f4f98604ec173f7abcbdff083bd2c54c86cfdf0ebd4d9ff5e36830910c"
+  },
+  {
+    "path": "rollout-summary-194.json",
+    "sha256": "7d7cec88694238a8e88e98f20085370f39779585a66b558a45a70285454374b8",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "7d7cec88694238a8e88e98f20085370f39779585a66b558a45a70285454374b8"
+  },
+  {
+    "path": "rollout-summary-195.json",
+    "sha256": "8fa2e77494ab13c6a85c14f22462acd0bb695b1770f2260a7e01fddf58adf00e",
+    "bytes": 486,
+    "kind": "结构化记录",
+    "source_sha256": "8fa2e77494ab13c6a85c14f22462acd0bb695b1770f2260a7e01fddf58adf00e"
+  },
+  {
+    "path": "rollout-summary-196.json",
+    "sha256": "e9272d507ac804c9b59c1ae3fd1f3412f153970f6ab3e1c09a345ac5bcac2a07",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "e9272d507ac804c9b59c1ae3fd1f3412f153970f6ab3e1c09a345ac5bcac2a07"
+  },
+  {
+    "path": "rollout-summary-197.json",
+    "sha256": "43ca64eda2ee6a7322b00681de6af927f9be561f998fe988e12b90b0159a4601",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "43ca64eda2ee6a7322b00681de6af927f9be561f998fe988e12b90b0159a4601"
+  },
+  {
+    "path": "rollout-summary-198.json",
+    "sha256": "3f4d5728b576b6b1ca11b86b1cda50e78e7cbf08508e631c212c08eff0fc4beb",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "3f4d5728b576b6b1ca11b86b1cda50e78e7cbf08508e631c212c08eff0fc4beb"
+  },
+  {
+    "path": "rollout-summary-199.json",
+    "sha256": "391bedbc144f557b1c92790f5ba64deb375d82e24e4fa33a14a9db25ddbf5fd5",
+    "bytes": 486,
+    "kind": "结构化记录",
+    "source_sha256": "391bedbc144f557b1c92790f5ba64deb375d82e24e4fa33a14a9db25ddbf5fd5"
+  },
+  {
+    "path": "rollout-summary-2.json",
+    "sha256": "0926c5011a8d795526da2790cac5d883852df213468b997c8646f073f6d4071e",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "0926c5011a8d795526da2790cac5d883852df213468b997c8646f073f6d4071e"
+  },
+  {
+    "path": "rollout-summary-20.json",
+    "sha256": "24e39157066fdcfcf230a1d81b2c331dec94102e7c035c86a4e8da1fe8287f82",
+    "bytes": 483,
+    "kind": "结构化记录",
+    "source_sha256": "24e39157066fdcfcf230a1d81b2c331dec94102e7c035c86a4e8da1fe8287f82"
+  },
+  {
+    "path": "rollout-summary-200.json",
+    "sha256": "b696380acd699e023933fc7f207b997488febeda5754297e4ff4dbe863589901",
+    "bytes": 483,
+    "kind": "结构化记录",
+    "source_sha256": "b696380acd699e023933fc7f207b997488febeda5754297e4ff4dbe863589901"
+  },
+  {
+    "path": "rollout-summary-201.json",
+    "sha256": "c9748ad19abdbc99d4df897a428582481a65d721c0e981fd0fdc2b593f31b68b",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "c9748ad19abdbc99d4df897a428582481a65d721c0e981fd0fdc2b593f31b68b"
+  },
+  {
+    "path": "rollout-summary-202.json",
+    "sha256": "4a9a32d223b5be02344f7ebc6aaa69d03092699bd1f12fd37adaa99614e9e1b9",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "4a9a32d223b5be02344f7ebc6aaa69d03092699bd1f12fd37adaa99614e9e1b9"
+  },
+  {
+    "path": "rollout-summary-203.json",
+    "sha256": "baa774fc2a26bec4616cf07336716232d1c3d7c6ce17221cfc5e7df0a4a1af78",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "baa774fc2a26bec4616cf07336716232d1c3d7c6ce17221cfc5e7df0a4a1af78"
+  },
+  {
+    "path": "rollout-summary-204.json",
+    "sha256": "71fc069751cecffb454c5fc77779305516312099c360f7263017b26431adf2cb",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "71fc069751cecffb454c5fc77779305516312099c360f7263017b26431adf2cb"
+  },
+  {
+    "path": "rollout-summary-205.json",
+    "sha256": "10a68df4e92bfba74b091a43fd588b6c12ff174ce29fd551bf3d8d893e31819a",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "10a68df4e92bfba74b091a43fd588b6c12ff174ce29fd551bf3d8d893e31819a"
+  },
+  {
+    "path": "rollout-summary-206.json",
+    "sha256": "b1d4a2b5f40950cc37e4182bf16d7733b6197f5184c605ad4f4d1c2bb29e8145",
+    "bytes": 482,
+    "kind": "结构化记录",
+    "source_sha256": "b1d4a2b5f40950cc37e4182bf16d7733b6197f5184c605ad4f4d1c2bb29e8145"
+  },
+  {
+    "path": "rollout-summary-207.json",
+    "sha256": "faef5cd07c437a8c34c33391a4ec3afdf18aba9b2629d82b3ac0195fb61187e7",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "faef5cd07c437a8c34c33391a4ec3afdf18aba9b2629d82b3ac0195fb61187e7"
+  },
+  {
+    "path": "rollout-summary-208.json",
+    "sha256": "92fb7b1dd6154f7a65899e7486d19a7c0642fb03eef240442444b4d7272e3f1d",
+    "bytes": 483,
+    "kind": "结构化记录",
+    "source_sha256": "92fb7b1dd6154f7a65899e7486d19a7c0642fb03eef240442444b4d7272e3f1d"
+  },
+  {
+    "path": "rollout-summary-209.json",
+    "sha256": "15d6b4cdbea77bdaf659f4e6d66772afab31fe09af953989d9ffe47e34161581",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "15d6b4cdbea77bdaf659f4e6d66772afab31fe09af953989d9ffe47e34161581"
+  },
+  {
+    "path": "rollout-summary-21.json",
+    "sha256": "e57f080b174cab2a0036169ee99aee11a4261ad8dd89a9472e97025f1c2a37e3",
+    "bytes": 482,
+    "kind": "结构化记录",
+    "source_sha256": "e57f080b174cab2a0036169ee99aee11a4261ad8dd89a9472e97025f1c2a37e3"
+  },
+  {
+    "path": "rollout-summary-210.json",
+    "sha256": "c0e117250b4a20fec58c04ae606160feebc6247f42dd3e48cacf2b7d0dea981e",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "c0e117250b4a20fec58c04ae606160feebc6247f42dd3e48cacf2b7d0dea981e"
+  },
+  {
+    "path": "rollout-summary-211.json",
+    "sha256": "8491fed48e503b73268988f15453006804e5badd7b2b1750900abf7f344f7c2b",
+    "bytes": 486,
+    "kind": "结构化记录",
+    "source_sha256": "8491fed48e503b73268988f15453006804e5badd7b2b1750900abf7f344f7c2b"
+  },
+  {
+    "path": "rollout-summary-212.json",
+    "sha256": "2282222e8ff28d9879aa949ba93b8a714efa5caad6dbf1402ddbdcbab1773bbe",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "2282222e8ff28d9879aa949ba93b8a714efa5caad6dbf1402ddbdcbab1773bbe"
+  },
+  {
+    "path": "rollout-summary-213.json",
+    "sha256": "0f8fd488275afe6b9d2a8e8b8551402b892f3155e9d73a935221a9d9c7df9c9b",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "0f8fd488275afe6b9d2a8e8b8551402b892f3155e9d73a935221a9d9c7df9c9b"
+  },
+  {
+    "path": "rollout-summary-214.json",
+    "sha256": "e72d5c271ed6a25aa4c8d6d3989905278fcd2fbd671e59c40c733b17b385bbfa",
+    "bytes": 486,
+    "kind": "结构化记录",
+    "source_sha256": "e72d5c271ed6a25aa4c8d6d3989905278fcd2fbd671e59c40c733b17b385bbfa"
+  },
+  {
+    "path": "rollout-summary-215.json",
+    "sha256": "033326bf5863c39987604c1a68a0578212c542ca709ad6d6a7e96e6adfd81c0f",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "033326bf5863c39987604c1a68a0578212c542ca709ad6d6a7e96e6adfd81c0f"
+  },
+  {
+    "path": "rollout-summary-216.json",
+    "sha256": "06a7ecda7cbb3e54a97fca7933e67b7e9d56986cd6e3cf826b7660930a5980a3",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "06a7ecda7cbb3e54a97fca7933e67b7e9d56986cd6e3cf826b7660930a5980a3"
+  },
+  {
+    "path": "rollout-summary-217.json",
+    "sha256": "bc09d2bb0a444887c35d71cad126d409e20b1b34b20e807c0493fd6c4f00523b",
+    "bytes": 483,
+    "kind": "结构化记录",
+    "source_sha256": "bc09d2bb0a444887c35d71cad126d409e20b1b34b20e807c0493fd6c4f00523b"
+  },
+  {
+    "path": "rollout-summary-218.json",
+    "sha256": "16edb8a09dc5a1d7d8e711cda784f7f8e6098b9d318b96353066b4d1209ea16f",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "16edb8a09dc5a1d7d8e711cda784f7f8e6098b9d318b96353066b4d1209ea16f"
+  },
+  {
+    "path": "rollout-summary-219.json",
+    "sha256": "529d3637d145be6b4cd80c7c6cf027d02b507ec0843dad2dc4a539cbd199fe43",
+    "bytes": 483,
+    "kind": "结构化记录",
+    "source_sha256": "529d3637d145be6b4cd80c7c6cf027d02b507ec0843dad2dc4a539cbd199fe43"
+  },
+  {
+    "path": "rollout-summary-22.json",
+    "sha256": "9de8df8f5f19cdf63cc1fe8c95f729a76fdcbc52fcba57750e6afa4b8cc3aefd",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "9de8df8f5f19cdf63cc1fe8c95f729a76fdcbc52fcba57750e6afa4b8cc3aefd"
+  },
+  {
+    "path": "rollout-summary-23.json",
+    "sha256": "09d9930bd06071c1b6b8f0f9b74f37fe7bb18d8db23b6ab9109bb2068e3ee90c",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "09d9930bd06071c1b6b8f0f9b74f37fe7bb18d8db23b6ab9109bb2068e3ee90c"
+  },
+  {
+    "path": "rollout-summary-24.json",
+    "sha256": "d6d132514c07397d0eb1f098da97301f26a5198a811dcaac22e5b28dcbaf4576",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "d6d132514c07397d0eb1f098da97301f26a5198a811dcaac22e5b28dcbaf4576"
+  },
+  {
+    "path": "rollout-summary-25.json",
+    "sha256": "230f44d253101f1fc128287174cba60ef013550be12c759c0c760615ccdd19f1",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "230f44d253101f1fc128287174cba60ef013550be12c759c0c760615ccdd19f1"
+  },
+  {
+    "path": "rollout-summary-26.json",
+    "sha256": "80f6d6aec3a2d2b2ee097dc35ee9080091b20717acd0df3cfbb07bc174c01acc",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "80f6d6aec3a2d2b2ee097dc35ee9080091b20717acd0df3cfbb07bc174c01acc"
+  },
+  {
+    "path": "rollout-summary-27.json",
+    "sha256": "5c301980b46e8e34e70245187ab6c6b82a8bcbf3faf9816ea52ce894436a9460",
+    "bytes": 483,
+    "kind": "结构化记录",
+    "source_sha256": "5c301980b46e8e34e70245187ab6c6b82a8bcbf3faf9816ea52ce894436a9460"
+  },
+  {
+    "path": "rollout-summary-28.json",
+    "sha256": "3374ea87378ee3a418b454d9fc1979b9faf78a2bd282fe74d49a2a1b0b4f4764",
+    "bytes": 483,
+    "kind": "结构化记录",
+    "source_sha256": "3374ea87378ee3a418b454d9fc1979b9faf78a2bd282fe74d49a2a1b0b4f4764"
+  },
+  {
+    "path": "rollout-summary-29.json",
+    "sha256": "8759aeea8225fdb2956ed5ab17bc68808b63112535b1dcbca0dabcd97df02f20",
+    "bytes": 483,
+    "kind": "结构化记录",
+    "source_sha256": "8759aeea8225fdb2956ed5ab17bc68808b63112535b1dcbca0dabcd97df02f20"
+  },
+  {
+    "path": "rollout-summary-3.json",
+    "sha256": "856a1f8de44b87f0b679d1be830aafa19f69dff33b8264cfc66c16b686019873",
+    "bytes": 482,
+    "kind": "结构化记录",
+    "source_sha256": "856a1f8de44b87f0b679d1be830aafa19f69dff33b8264cfc66c16b686019873"
+  },
+  {
+    "path": "rollout-summary-30.json",
+    "sha256": "1f6f38ea6475b4c501755f16a221bbe7089974cf89b723132435225707b82dcf",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "1f6f38ea6475b4c501755f16a221bbe7089974cf89b723132435225707b82dcf"
+  },
+  {
+    "path": "rollout-summary-31.json",
+    "sha256": "9addac897bebdd18ef8c8347b915d91182056a35b6e52afec8f2fd74400e9cd5",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "9addac897bebdd18ef8c8347b915d91182056a35b6e52afec8f2fd74400e9cd5"
+  },
+  {
+    "path": "rollout-summary-32.json",
+    "sha256": "d75eb25c0bf368a5c1f097225002229f9c3ed4c3f63687ff559aa5bfd4db8d82",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "d75eb25c0bf368a5c1f097225002229f9c3ed4c3f63687ff559aa5bfd4db8d82"
+  },
+  {
+    "path": "rollout-summary-33.json",
+    "sha256": "5434d1c6ea0baf81e1c907fa1037498bded64cb8dc981e917dfdfb285881e872",
+    "bytes": 482,
+    "kind": "结构化记录",
+    "source_sha256": "5434d1c6ea0baf81e1c907fa1037498bded64cb8dc981e917dfdfb285881e872"
+  },
+  {
+    "path": "rollout-summary-34.json",
+    "sha256": "ff1b6f61293c628a7402aa35235c633bb797362fcd4c8c0f7ff89a082a66693b",
+    "bytes": 483,
+    "kind": "结构化记录",
+    "source_sha256": "ff1b6f61293c628a7402aa35235c633bb797362fcd4c8c0f7ff89a082a66693b"
+  },
+  {
+    "path": "rollout-summary-35.json",
+    "sha256": "ed228a1747d4823beaca00e004eae53027e6f8e4588e2a55591afefc89f19576",
+    "bytes": 483,
+    "kind": "结构化记录",
+    "source_sha256": "ed228a1747d4823beaca00e004eae53027e6f8e4588e2a55591afefc89f19576"
+  },
+  {
+    "path": "rollout-summary-36.json",
+    "sha256": "047e13ce7757254fa4e793b1cc8a76d68adc811a7c304e8db927939508912ce6",
+    "bytes": 483,
+    "kind": "结构化记录",
+    "source_sha256": "047e13ce7757254fa4e793b1cc8a76d68adc811a7c304e8db927939508912ce6"
+  },
+  {
+    "path": "rollout-summary-37.json",
+    "sha256": "86d5ac8125088514be521b0c8fc64d69fa3360786f658b41469dd713f677709d",
+    "bytes": 483,
+    "kind": "结构化记录",
+    "source_sha256": "86d5ac8125088514be521b0c8fc64d69fa3360786f658b41469dd713f677709d"
+  },
+  {
+    "path": "rollout-summary-38.json",
+    "sha256": "5aef92419a0d18b2ac275644653fd1ae7338c1fccafa2cbdd9cfaaceabb504ab",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "5aef92419a0d18b2ac275644653fd1ae7338c1fccafa2cbdd9cfaaceabb504ab"
+  },
+  {
+    "path": "rollout-summary-39.json",
+    "sha256": "c9ce6f267aeb3f6a61b51cc9d2550c5ccb15e4549f91353bf7ab8efb61b510bb",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "c9ce6f267aeb3f6a61b51cc9d2550c5ccb15e4549f91353bf7ab8efb61b510bb"
+  },
+  {
+    "path": "rollout-summary-4.json",
+    "sha256": "958302daa3487ff94b57c34723ed9c754da16b6d026e9601b049ba0a9ef1cf79",
+    "bytes": 482,
+    "kind": "结构化记录",
+    "source_sha256": "958302daa3487ff94b57c34723ed9c754da16b6d026e9601b049ba0a9ef1cf79"
+  },
+  {
+    "path": "rollout-summary-40.json",
+    "sha256": "005fc6af24bdb1f7d6ddbfa321853776f034a57fd58b905ecc3974bd38393302",
+    "bytes": 483,
+    "kind": "结构化记录",
+    "source_sha256": "005fc6af24bdb1f7d6ddbfa321853776f034a57fd58b905ecc3974bd38393302"
+  },
+  {
+    "path": "rollout-summary-41.json",
+    "sha256": "0490d25496bb1d44c22e8403b0260ffaf2ef509d1185a0b36673d826df1ba0b3",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "0490d25496bb1d44c22e8403b0260ffaf2ef509d1185a0b36673d826df1ba0b3"
+  },
+  {
+    "path": "rollout-summary-42.json",
+    "sha256": "aedb35eaf3f6782d60977597f7c0dea20eb0bd4b0aee7400c043e5afb6caa0ab",
+    "bytes": 483,
+    "kind": "结构化记录",
+    "source_sha256": "aedb35eaf3f6782d60977597f7c0dea20eb0bd4b0aee7400c043e5afb6caa0ab"
+  },
+  {
+    "path": "rollout-summary-43.json",
+    "sha256": "4fd5fda9bfc70998860baf47dc3a39a0cdf97d92bae0a3fc2cd8aa54cdb57224",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "4fd5fda9bfc70998860baf47dc3a39a0cdf97d92bae0a3fc2cd8aa54cdb57224"
+  },
+  {
+    "path": "rollout-summary-44.json",
+    "sha256": "384014c638dfa2e949e36f16089a84d2710871a9a35793813b076c691f13c925",
+    "bytes": 482,
+    "kind": "结构化记录",
+    "source_sha256": "384014c638dfa2e949e36f16089a84d2710871a9a35793813b076c691f13c925"
+  },
+  {
+    "path": "rollout-summary-45.json",
+    "sha256": "6cba518b4072f5981b50615804f94ba9c30649d2aae170c4003983530c71de18",
+    "bytes": 483,
+    "kind": "结构化记录",
+    "source_sha256": "6cba518b4072f5981b50615804f94ba9c30649d2aae170c4003983530c71de18"
+  },
+  {
+    "path": "rollout-summary-46.json",
+    "sha256": "e69b92d846de4400bba880339bd4de62d8740e8df456d48d83cd60bdcf00cd56",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "e69b92d846de4400bba880339bd4de62d8740e8df456d48d83cd60bdcf00cd56"
+  },
+  {
+    "path": "rollout-summary-47.json",
+    "sha256": "2da13f873928965675ab19cec4affd34c43f5d7fb715d3c00b6fd1acfe72c1c5",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "2da13f873928965675ab19cec4affd34c43f5d7fb715d3c00b6fd1acfe72c1c5"
+  },
+  {
+    "path": "rollout-summary-48.json",
+    "sha256": "fdcabcdcf206404d9a6a8d2ae745bb32be3d1b740828fd29d079f5ccb9b5e5a6",
+    "bytes": 482,
+    "kind": "结构化记录",
+    "source_sha256": "fdcabcdcf206404d9a6a8d2ae745bb32be3d1b740828fd29d079f5ccb9b5e5a6"
+  },
+  {
+    "path": "rollout-summary-49.json",
+    "sha256": "f8ada28224d56dae88e14e81c42afe59c49fe752be09151d777f694bee425b34",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "f8ada28224d56dae88e14e81c42afe59c49fe752be09151d777f694bee425b34"
+  },
+  {
+    "path": "rollout-summary-5.json",
+    "sha256": "e52b356e35b9ea3669ae2451cde8ab43c1aecb95a49b7318a6b52a9d79d440b7",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "e52b356e35b9ea3669ae2451cde8ab43c1aecb95a49b7318a6b52a9d79d440b7"
+  },
+  {
+    "path": "rollout-summary-50.json",
+    "sha256": "31b47f8c3c2a3c1ea4a85fa777b6d698dcddb0c4d1217595b11a46d7d10bb433",
+    "bytes": 481,
+    "kind": "结构化记录",
+    "source_sha256": "31b47f8c3c2a3c1ea4a85fa777b6d698dcddb0c4d1217595b11a46d7d10bb433"
+  },
+  {
+    "path": "rollout-summary-51.json",
+    "sha256": "ab34c59a91614b2c7fcead02c465385dd517dc3c4ee239698ac2597d3c00db12",
+    "bytes": 483,
+    "kind": "结构化记录",
+    "source_sha256": "ab34c59a91614b2c7fcead02c465385dd517dc3c4ee239698ac2597d3c00db12"
+  },
+  {
+    "path": "rollout-summary-52.json",
+    "sha256": "2cee7edc3265240a10fc86e2f516cf386a7adb9bf9a151e1bd3337d9bcacdf93",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "2cee7edc3265240a10fc86e2f516cf386a7adb9bf9a151e1bd3337d9bcacdf93"
+  },
+  {
+    "path": "rollout-summary-53.json",
+    "sha256": "1fe3801d7bfb6ab8391cb1530fd415e821d350ad01c2c1192bfed86e249666d9",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "1fe3801d7bfb6ab8391cb1530fd415e821d350ad01c2c1192bfed86e249666d9"
+  },
+  {
+    "path": "rollout-summary-54.json",
+    "sha256": "e4e35287345676bc87dc132a248ee494d84ffeedc61dd74a8c9d2e75946c939b",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "e4e35287345676bc87dc132a248ee494d84ffeedc61dd74a8c9d2e75946c939b"
+  },
+  {
+    "path": "rollout-summary-55.json",
+    "sha256": "530c25762825669e5b62fb1f35122680bae789b58410663213731e457a7593ad",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "530c25762825669e5b62fb1f35122680bae789b58410663213731e457a7593ad"
+  },
+  {
+    "path": "rollout-summary-56.json",
+    "sha256": "7e585324b483e8634edc252af4066b2157fe4559b67e5cd900f2c43e1ee4eef8",
+    "bytes": 483,
+    "kind": "结构化记录",
+    "source_sha256": "7e585324b483e8634edc252af4066b2157fe4559b67e5cd900f2c43e1ee4eef8"
+  },
+  {
+    "path": "rollout-summary-57.json",
+    "sha256": "82721bad608a70640fe51a69413bbf034fe48de61ff5f4354d1c1bf568d502e7",
+    "bytes": 483,
+    "kind": "结构化记录",
+    "source_sha256": "82721bad608a70640fe51a69413bbf034fe48de61ff5f4354d1c1bf568d502e7"
+  },
+  {
+    "path": "rollout-summary-58.json",
+    "sha256": "e4dc586569b5825db9b96c24fcc51092098a7348862c092739d32eb7f22501d7",
+    "bytes": 483,
+    "kind": "结构化记录",
+    "source_sha256": "e4dc586569b5825db9b96c24fcc51092098a7348862c092739d32eb7f22501d7"
+  },
+  {
+    "path": "rollout-summary-59.json",
+    "sha256": "9bb2e50c916c9f6148a3776e6b80fb8634745fc8d339607161abb8779942d348",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "9bb2e50c916c9f6148a3776e6b80fb8634745fc8d339607161abb8779942d348"
+  },
+  {
+    "path": "rollout-summary-6.json",
+    "sha256": "b8f7d592caf84176a7823e30fe767594d0c78fcf55be62ca0ba77624fc6037d7",
+    "bytes": 482,
+    "kind": "结构化记录",
+    "source_sha256": "b8f7d592caf84176a7823e30fe767594d0c78fcf55be62ca0ba77624fc6037d7"
+  },
+  {
+    "path": "rollout-summary-60.json",
+    "sha256": "0953fba7975608f35adaa55dd486b91482e18e31fbc2e38c66d792170f00990e",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "0953fba7975608f35adaa55dd486b91482e18e31fbc2e38c66d792170f00990e"
+  },
+  {
+    "path": "rollout-summary-61.json",
+    "sha256": "bfdad8133cd804459c1374ddbaae009afe574be9e8ea418b7a20e373cd46cbb7",
+    "bytes": 483,
+    "kind": "结构化记录",
+    "source_sha256": "bfdad8133cd804459c1374ddbaae009afe574be9e8ea418b7a20e373cd46cbb7"
+  },
+  {
+    "path": "rollout-summary-62.json",
+    "sha256": "2b791275474efc78849ef2a199a598c8f6fd60af47fdddc689ec7789601a9fd5",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "2b791275474efc78849ef2a199a598c8f6fd60af47fdddc689ec7789601a9fd5"
+  },
+  {
+    "path": "rollout-summary-63.json",
+    "sha256": "b4782d362b950e1e5eaaa1afaf99dc581e115b995688518f73745ce2dc715ff1",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "b4782d362b950e1e5eaaa1afaf99dc581e115b995688518f73745ce2dc715ff1"
+  },
+  {
+    "path": "rollout-summary-64.json",
+    "sha256": "ca51402185d55ff71755dbfab1e850faab1a5f313e1970346bf03e84670976e8",
+    "bytes": 483,
+    "kind": "结构化记录",
+    "source_sha256": "ca51402185d55ff71755dbfab1e850faab1a5f313e1970346bf03e84670976e8"
+  },
+  {
+    "path": "rollout-summary-65.json",
+    "sha256": "ce1f7b0d08dd335a00c499a9e933dc7769c3de4f85bd74a507eedd5251ad100c",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "ce1f7b0d08dd335a00c499a9e933dc7769c3de4f85bd74a507eedd5251ad100c"
+  },
+  {
+    "path": "rollout-summary-66.json",
+    "sha256": "396ba179877b7522061b08b006c07fafb4890ca04005c26420c25000b3468e00",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "396ba179877b7522061b08b006c07fafb4890ca04005c26420c25000b3468e00"
+  },
+  {
+    "path": "rollout-summary-67.json",
+    "sha256": "ef4860e96de3fc9bcd0fe31ef0f9dafe8e87385bd775c9b185a849fd599622ec",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "ef4860e96de3fc9bcd0fe31ef0f9dafe8e87385bd775c9b185a849fd599622ec"
+  },
+  {
+    "path": "rollout-summary-68.json",
+    "sha256": "5dd895c8ec3a6ffcc6bd157d416283f36fff98333e9c6a0bf59f6aad26c457b9",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "5dd895c8ec3a6ffcc6bd157d416283f36fff98333e9c6a0bf59f6aad26c457b9"
+  },
+  {
+    "path": "rollout-summary-69.json",
+    "sha256": "421ec38b39e614226cc0b927066bfbea12131a35ab96a248c981ccc13a41ec1d",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "421ec38b39e614226cc0b927066bfbea12131a35ab96a248c981ccc13a41ec1d"
+  },
+  {
+    "path": "rollout-summary-7.json",
+    "sha256": "4154139c7133433b98544f8019396e66b0503c270b334c56771171b7fd7f7a1e",
+    "bytes": 481,
+    "kind": "结构化记录",
+    "source_sha256": "4154139c7133433b98544f8019396e66b0503c270b334c56771171b7fd7f7a1e"
+  },
+  {
+    "path": "rollout-summary-70.json",
+    "sha256": "e141cc32563a6902ea5d27299d37ea8cfd0af98373c2391e9dfb32416111d6da",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "e141cc32563a6902ea5d27299d37ea8cfd0af98373c2391e9dfb32416111d6da"
+  },
+  {
+    "path": "rollout-summary-71.json",
+    "sha256": "060b6a89ae52c54677a339ae2ec81681a75a9ad644f108b46dda26a8a59fc6e2",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "060b6a89ae52c54677a339ae2ec81681a75a9ad644f108b46dda26a8a59fc6e2"
+  },
+  {
+    "path": "rollout-summary-72.json",
+    "sha256": "72f126e51222995ef4dd00b95f2a26e982968320edec9d00584f66296b448ace",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "72f126e51222995ef4dd00b95f2a26e982968320edec9d00584f66296b448ace"
+  },
+  {
+    "path": "rollout-summary-73.json",
+    "sha256": "11a96083986849c16c5e022ed98719a282a34d9cf4ff641670e3d9ad5d36be59",
+    "bytes": 483,
+    "kind": "结构化记录",
+    "source_sha256": "11a96083986849c16c5e022ed98719a282a34d9cf4ff641670e3d9ad5d36be59"
+  },
+  {
+    "path": "rollout-summary-74.json",
+    "sha256": "428db46d7cc772d9e4d433bad0dbd3cb9926a84a0b03442bd650deab153ab3a5",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "428db46d7cc772d9e4d433bad0dbd3cb9926a84a0b03442bd650deab153ab3a5"
+  },
+  {
+    "path": "rollout-summary-75.json",
+    "sha256": "101177f52bfd7f2dd4acc4aa95914f7fcb500901c83728be58be91b00806a3f7",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "101177f52bfd7f2dd4acc4aa95914f7fcb500901c83728be58be91b00806a3f7"
+  },
+  {
+    "path": "rollout-summary-76.json",
+    "sha256": "40d8ee64caefbfb34b929565c7c092df8f7c3c8419b3f1208ad3c77da1d5ca68",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "40d8ee64caefbfb34b929565c7c092df8f7c3c8419b3f1208ad3c77da1d5ca68"
+  },
+  {
+    "path": "rollout-summary-77.json",
+    "sha256": "93735e378394a270f18c0bea1276e8b45f1df8ee50b827be2d6b015b6c4d6592",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "93735e378394a270f18c0bea1276e8b45f1df8ee50b827be2d6b015b6c4d6592"
+  },
+  {
+    "path": "rollout-summary-78.json",
+    "sha256": "e535cc8cceda5253602274a57d0327242d3f792fb8088b95f14235d6e638d726",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "e535cc8cceda5253602274a57d0327242d3f792fb8088b95f14235d6e638d726"
+  },
+  {
+    "path": "rollout-summary-79.json",
+    "sha256": "b60d84008a30c13194c530530b925bac20b4097171afcc1aa44d0c8bcfc18823",
+    "bytes": 483,
+    "kind": "结构化记录",
+    "source_sha256": "b60d84008a30c13194c530530b925bac20b4097171afcc1aa44d0c8bcfc18823"
+  },
+  {
+    "path": "rollout-summary-8.json",
+    "sha256": "22cd140ce6ea82d6365c667c34e71431c7149644f82586cd22a8b3cb67901144",
+    "bytes": 481,
+    "kind": "结构化记录",
+    "source_sha256": "22cd140ce6ea82d6365c667c34e71431c7149644f82586cd22a8b3cb67901144"
+  },
+  {
+    "path": "rollout-summary-80.json",
+    "sha256": "960b80e0da41c766488972bb2ea89b920fa136c7c6cbced1a629a1c4c8912433",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "960b80e0da41c766488972bb2ea89b920fa136c7c6cbced1a629a1c4c8912433"
+  },
+  {
+    "path": "rollout-summary-81.json",
+    "sha256": "acf1ce4f972fa4c218e524cab0ddac2aaa9ceeeaeb73695f34b429473eb8d0ee",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "acf1ce4f972fa4c218e524cab0ddac2aaa9ceeeaeb73695f34b429473eb8d0ee"
+  },
+  {
+    "path": "rollout-summary-82.json",
+    "sha256": "cd6cb1cba9fcb5506465b5f0c84587fa1934eebe6245915cf5513e95247d653c",
+    "bytes": 483,
+    "kind": "结构化记录",
+    "source_sha256": "cd6cb1cba9fcb5506465b5f0c84587fa1934eebe6245915cf5513e95247d653c"
+  },
+  {
+    "path": "rollout-summary-83.json",
+    "sha256": "90d1278a5b8c68a56ea1031624f3f146f87c3892b493628896a49137e86ba29d",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "90d1278a5b8c68a56ea1031624f3f146f87c3892b493628896a49137e86ba29d"
+  },
+  {
+    "path": "rollout-summary-84.json",
+    "sha256": "286738890a1ce895b16f449254bea407f1f5970c71d0242f69d7caa8a2635ef3",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "286738890a1ce895b16f449254bea407f1f5970c71d0242f69d7caa8a2635ef3"
+  },
+  {
+    "path": "rollout-summary-85.json",
+    "sha256": "786909ea92f22900c55e865486e9f999e84ea747086aa1a04d2d5c07bf737b28",
+    "bytes": 484,
+    "kind": "结构化记录",
+    "source_sha256": "786909ea92f22900c55e865486e9f999e84ea747086aa1a04d2d5c07bf737b28"
+  },
+  {
+    "path": "rollout-summary-86.json",
+    "sha256": "f6a6bd8a35ec3b612346a7e86f92ac03a879b7ae0861ba9fa4a05ac28dd2e1f2",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "f6a6bd8a35ec3b612346a7e86f92ac03a879b7ae0861ba9fa4a05ac28dd2e1f2"
+  },
+  {
+    "path": "rollout-summary-87.json",
+    "sha256": "288e925e4c41923ca0cf449a90da462d47f241728a43ab1f639bee6191b86ceb",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "288e925e4c41923ca0cf449a90da462d47f241728a43ab1f639bee6191b86ceb"
+  },
+  {
+    "path": "rollout-summary-88.json",
+    "sha256": "6ee88620ac8a42d6208a62246b5d82c0781dff7efd19e80897e366a986899aa0",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "6ee88620ac8a42d6208a62246b5d82c0781dff7efd19e80897e366a986899aa0"
+  },
+  {
+    "path": "rollout-summary-89.json",
+    "sha256": "6fa94fe81508d2e2ce3cefc50ab962c480a4fcb98a58f5b43f30e8961eeb5306",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "6fa94fe81508d2e2ce3cefc50ab962c480a4fcb98a58f5b43f30e8961eeb5306"
+  },
+  {
+    "path": "rollout-summary-9.json",
+    "sha256": "4d208564e29dfb3df4c6389679e8c426416db39229ff5e2359bc1831c4483498",
+    "bytes": 482,
+    "kind": "结构化记录",
+    "source_sha256": "4d208564e29dfb3df4c6389679e8c426416db39229ff5e2359bc1831c4483498"
+  },
+  {
+    "path": "rollout-summary-90.json",
+    "sha256": "380e844f7509a5fa8106219dba533b474ffd08fc06f994d36e4542343540e5e3",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "380e844f7509a5fa8106219dba533b474ffd08fc06f994d36e4542343540e5e3"
+  },
+  {
+    "path": "rollout-summary-91.json",
+    "sha256": "4c00b836c597bf7ee2cfe612c1415c572a401127554be19c32872ca605d39946",
+    "bytes": 483,
+    "kind": "结构化记录",
+    "source_sha256": "4c00b836c597bf7ee2cfe612c1415c572a401127554be19c32872ca605d39946"
+  },
+  {
+    "path": "rollout-summary-92.json",
+    "sha256": "2ac8f6bcba73a51b1ff0e09e68b39a7ea43fd9069a26f6a2eb8a493464850ef6",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "2ac8f6bcba73a51b1ff0e09e68b39a7ea43fd9069a26f6a2eb8a493464850ef6"
+  },
+  {
+    "path": "rollout-summary-93.json",
+    "sha256": "b300f833e3a278bdea244dffbd54611ad0d338542aa3a31d0fae9f19feecc46f",
+    "bytes": 482,
+    "kind": "结构化记录",
+    "source_sha256": "b300f833e3a278bdea244dffbd54611ad0d338542aa3a31d0fae9f19feecc46f"
+  },
+  {
+    "path": "rollout-summary-94.json",
+    "sha256": "c7ad112d1c73fd7ac7a1ad61f6b71dc06179c7f46a81537620cffb32d963411a",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "c7ad112d1c73fd7ac7a1ad61f6b71dc06179c7f46a81537620cffb32d963411a"
+  },
+  {
+    "path": "rollout-summary-95.json",
+    "sha256": "c0cebc30f914ca7a56c8f7fc0db0d64866beb7e01b47b2a2089a8988ae7838b8",
+    "bytes": 483,
+    "kind": "结构化记录",
+    "source_sha256": "c0cebc30f914ca7a56c8f7fc0db0d64866beb7e01b47b2a2089a8988ae7838b8"
+  },
+  {
+    "path": "rollout-summary-96.json",
+    "sha256": "983407fa45fcab98ee779a1ab559d7b1380bfa47fcaf5e7f3f246884c38b43da",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "983407fa45fcab98ee779a1ab559d7b1380bfa47fcaf5e7f3f246884c38b43da"
+  },
+  {
+    "path": "rollout-summary-97.json",
+    "sha256": "b38adb4289108c3b527f148aec62aafcd8d0f4cc608f8ac65a7b81bbff5bdc79",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "b38adb4289108c3b527f148aec62aafcd8d0f4cc608f8ac65a7b81bbff5bdc79"
+  },
+  {
+    "path": "rollout-summary-98.json",
+    "sha256": "2846b8eca14fa3f0a1c02c4c8485688e1d26acb0b7d61c276d7c87672f44152a",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "2846b8eca14fa3f0a1c02c4c8485688e1d26acb0b7d61c276d7c87672f44152a"
+  },
+  {
+    "path": "rollout-summary-99.json",
+    "sha256": "cee81247b84001a95da9bf25c66b270039105f18d3177022b386ffbff1cbf353",
+    "bytes": 485,
+    "kind": "结构化记录",
+    "source_sha256": "cee81247b84001a95da9bf25c66b270039105f18d3177022b386ffbff1cbf353"
+  },
+  {
+    "path": "user-stop-request.json",
+    "sha256": "e4ecc01bbba5b4da5d6c0089a97285a6b44ed168145caf1df18220a14f643cb2",
+    "bytes": 266,
+    "kind": "结构化记录",
+    "source_sha256": "fdf7cbe7f107128b72dbfceb48a2b735ca7069a49b698c6e05bc0a9fadd1cf30",
+    "redactions": {
+      "node_address": 1
+    }
+  }
+]

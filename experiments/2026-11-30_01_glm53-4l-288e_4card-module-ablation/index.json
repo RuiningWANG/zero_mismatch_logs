@@ -1,0 +1,352 @@
+[
+  {
+    "path": "ablation-design.json",
+    "sha256": "6efa4c3ef5aaed342c20d4abc92ca776e848326a065b84ec7330f3da5049a90b",
+    "bytes": 19236,
+    "kind": "结构化记录",
+    "source_sha256": "6efa4c3ef5aaed342c20d4abc92ca776e848326a065b84ec7330f3da5049a90b"
+  },
+  {
+    "path": "figures/GLM5.3-Flash七类模块性能消融1201.png",
+    "sha256": "23e03fab20f97a9fe40aba685bb658d035f376603618d45b40f0fc37eaa6ba28",
+    "bytes": 486055,
+    "kind": "图表",
+    "source_sha256": "23e03fab20f97a9fe40aba685bb658d035f376603618d45b40f0fc37eaa6ba28"
+  },
+  {
+    "path": "logs/sim2_ab_attention_t512_r1_180652/command.sh",
+    "sha256": "f50191f35bd32cb3742a7c5eea67d57efaa3fa32d031625370a046ddace45cc7",
+    "bytes": 4602,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "f50191f35bd32cb3742a7c5eea67d57efaa3fa32d031625370a046ddace45cc7"
+  },
+  {
+    "path": "logs/sim2_ab_attention_t512_r1_180652/driver.log",
+    "sha256": "a0808b2d978ab6d21c7ba26141642bb2d928083af2d9c2549561d4b3b20bf362",
+    "bytes": 447390,
+    "kind": "原始日志",
+    "source_sha256": "a0808b2d978ab6d21c7ba26141642bb2d928083af2d9c2549561d4b3b20bf362"
+  },
+  {
+    "path": "logs/sim2_ab_ffn_moe_t512_r1_182345/command.sh",
+    "sha256": "b107d58162e585b1d2bf62b6e454e2993485096dd8adb76860d3fe7d513e7792",
+    "bytes": 4583,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "b107d58162e585b1d2bf62b6e454e2993485096dd8adb76860d3fe7d513e7792"
+  },
+  {
+    "path": "logs/sim2_ab_ffn_moe_t512_r1_182345/driver.log",
+    "sha256": "2bcf94f5a541e2a7640def0d8fd4c1bc4bd1e3d84418d3202c175aa3d1856ff3",
+    "bytes": 433664,
+    "kind": "原始日志",
+    "source_sha256": "2bcf94f5a541e2a7640def0d8fd4c1bc4bd1e3d84418d3202c175aa3d1856ff3"
+  },
+  {
+    "path": "logs/sim2_ab_head_t512_r1_185243/command.sh",
+    "sha256": "f86613b680441657dca683e64c04b3f58d07c80cec0f9c3f3c57c28c44f07a6d",
+    "bytes": 4549,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "f86613b680441657dca683e64c04b3f58d07c80cec0f9c3f3c57c28c44f07a6d"
+  },
+  {
+    "path": "logs/sim2_ab_head_t512_r1_185243/driver.log",
+    "sha256": "a035bbae1fb7f63329b81e09b03dfb3b8b124724d5e0bf5f7ab61e0e9cbe0248",
+    "bytes": 432582,
+    "kind": "原始日志",
+    "source_sha256": "a035bbae1fb7f63329b81e09b03dfb3b8b124724d5e0bf5f7ab61e0e9cbe0248"
+  },
+  {
+    "path": "logs/sim2_ab_index_projection_t512_r1_203710/command.sh",
+    "sha256": "111980bb6c4ef2a7bdad02fea1468989399dc52bf61dc272c7a2909ca3d7085f",
+    "bytes": 4573,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "111980bb6c4ef2a7bdad02fea1468989399dc52bf61dc272c7a2909ca3d7085f"
+  },
+  {
+    "path": "logs/sim2_ab_index_projection_t512_r1_203710/driver.log",
+    "sha256": "1594f0ae758a345d0fa1fab5afa03ac7c53a19fe7fc7600c90126a72d0393482",
+    "bytes": 415475,
+    "kind": "原始日志",
+    "source_sha256": "1594f0ae758a345d0fa1fab5afa03ac7c53a19fe7fc7600c90126a72d0393482"
+  },
+  {
+    "path": "logs/sim2_ab_kda_conv_t512_r1_193135/command.sh",
+    "sha256": "f5c1a03a2a2ab47f119d963f9c7bb33fa707f5dfc275cc31e2727c78ecf87d26",
+    "bytes": 4557,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "f5c1a03a2a2ab47f119d963f9c7bb33fa707f5dfc275cc31e2727c78ecf87d26"
+  },
+  {
+    "path": "logs/sim2_ab_kda_conv_t512_r1_193135/driver.log",
+    "sha256": "eec32e0dd7dadbab7cd0b04cb58e904612dc2110ed53b6b517610289367cde7a",
+    "bytes": 438597,
+    "kind": "原始日志",
+    "source_sha256": "eec32e0dd7dadbab7cd0b04cb58e904612dc2110ed53b6b517610289367cde7a"
+  },
+  {
+    "path": "logs/sim2_ab_kda_norm_t512_r1_200309/command.sh",
+    "sha256": "4455bc299c0f2d43ab0627d677976734bedf03ac7907ae576422a47d1523a938",
+    "bytes": 4557,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "4455bc299c0f2d43ab0627d677976734bedf03ac7907ae576422a47d1523a938"
+  },
+  {
+    "path": "logs/sim2_ab_kda_norm_t512_r1_200309/driver.log",
+    "sha256": "adfbe39188c873bc340dac35d9a38eb9dd76ce91e15362b21b9475a02c2f5218",
+    "bytes": 415366,
+    "kind": "原始日志",
+    "source_sha256": "adfbe39188c873bc340dac35d9a38eb9dd76ce91e15362b21b9475a02c2f5218"
+  },
+  {
+    "path": "logs/sim2_ab_kda_recurrent_t512_r1_194556/command.sh",
+    "sha256": "f8e490950d5aebafef8f740a5ab761433130b15faaff1db1550f115f296fba9b",
+    "bytes": 4567,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "f8e490950d5aebafef8f740a5ab761433130b15faaff1db1550f115f296fba9b"
+  },
+  {
+    "path": "logs/sim2_ab_kda_recurrent_t512_r1_194556/driver.log",
+    "sha256": "3b81716d9a6bbe307e19e6143d8f2bb80fe8ff90401dd77a0c9f94df7afcecb5",
+    "bytes": 428982,
+    "kind": "原始日志",
+    "source_sha256": "3b81716d9a6bbe307e19e6143d8f2bb80fe8ff90401dd77a0c9f94df7afcecb5"
+  },
+  {
+    "path": "logs/sim2_ab_kda_serve_t512_r1_201805/command.sh",
+    "sha256": "73776a90d76c98ac856999c5dfd075a625386f15b819e1b5d42d153b6b39bb4d",
+    "bytes": 4602,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "73776a90d76c98ac856999c5dfd075a625386f15b819e1b5d42d153b6b39bb4d"
+  },
+  {
+    "path": "logs/sim2_ab_kda_serve_t512_r1_201805/driver.log",
+    "sha256": "f04f363760917277ff02e28a1e46136a368036472723a62880794a7f2ebbacfc",
+    "bytes": 445350,
+    "kind": "原始日志",
+    "source_sha256": "f04f363760917277ff02e28a1e46136a368036472723a62880794a7f2ebbacfc"
+  },
+  {
+    "path": "logs/sim2_ab_kpool_cache_t512_r1_205818/command.sh",
+    "sha256": "6080ea9f09e49bdd141bcac9d095de11b2da7cce6dcf520296b9afb129b65992",
+    "bytes": 4563,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "6080ea9f09e49bdd141bcac9d095de11b2da7cce6dcf520296b9afb129b65992"
+  },
+  {
+    "path": "logs/sim2_ab_kpool_cache_t512_r1_205818/driver.log",
+    "sha256": "b6fcdc98c44cea0eccd71c57ea2e622a9ca3682be1755a5009c662b6723282c4",
+    "bytes": 446339,
+    "kind": "原始日志",
+    "source_sha256": "b6fcdc98c44cea0eccd71c57ea2e622a9ca3682be1755a5009c662b6723282c4"
+  },
+  {
+    "path": "logs/sim2_ab_mhc_t512_r1_183853/command.sh",
+    "sha256": "ac0229c9e416c1246703fa1720b6e3c424f6d0897e46508d8c1725e918dc0f12",
+    "bytes": 4547,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "ac0229c9e416c1246703fa1720b6e3c424f6d0897e46508d8c1725e918dc0f12"
+  },
+  {
+    "path": "logs/sim2_ab_mhc_t512_r1_183853/driver.log",
+    "sha256": "89e736736d6dbb2e6530e5d81768c1d4f0524fe9fb9610ffb564fa8c1bd088f8",
+    "bytes": 441826,
+    "kind": "原始日志",
+    "source_sha256": "89e736736d6dbb2e6530e5d81768c1d4f0524fe9fb9610ffb564fa8c1bd088f8"
+  },
+  {
+    "path": "logs/sim2_ab_sampling_t512_r1_190655/command.sh",
+    "sha256": "72b04633be2bf84cb75ea869ef06d38f84950c62b73a3b4362644233db64ff2e",
+    "bytes": 4557,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "72b04633be2bf84cb75ea869ef06d38f84950c62b73a3b4362644233db64ff2e"
+  },
+  {
+    "path": "logs/sim2_ab_sampling_t512_r1_190655/driver.log",
+    "sha256": "38a9fadeba78eb279d694b054cbac0cc66f0ffef3fb6ba0c54f6945c9a5c498a",
+    "bytes": 437299,
+    "kind": "原始日志",
+    "source_sha256": "38a9fadeba78eb279d694b054cbac0cc66f0ffef3fb6ba0c54f6945c9a5c498a"
+  },
+  {
+    "path": "logs/sim2_ab_sparse_paged_t512_r1_210950/command.sh",
+    "sha256": "e9a8e36babdd47b783396f344d49bdb76d2ebcea25224cad46f153a172523a95",
+    "bytes": 4565,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "e9a8e36babdd47b783396f344d49bdb76d2ebcea25224cad46f153a172523a95"
+  },
+  {
+    "path": "logs/sim2_ab_sparse_paged_t512_r1_210950/driver.log",
+    "sha256": "a9f4a558238581fb5b9b94443dbe8c301f94c3ce6c3a98b2dc0b7131b44d3fbf",
+    "bytes": 439739,
+    "kind": "原始日志",
+    "source_sha256": "a9f4a558238581fb5b9b94443dbe8c301f94c3ce6c3a98b2dc0b7131b44d3fbf"
+  },
+  {
+    "path": "logs/sim2_ab_vit_t512_r1_174716/command.sh",
+    "sha256": "ef90177d8d44fcd61e4e32159c8eac38d8431cf1692c8ec5f7a5c08804bc713e",
+    "bytes": 4547,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "ef90177d8d44fcd61e4e32159c8eac38d8431cf1692c8ec5f7a5c08804bc713e"
+  },
+  {
+    "path": "logs/sim2_ab_vit_t512_r1_174716/driver.log",
+    "sha256": "9566f2d345f69d11cc1d5c7f759f1ccc8c1a4cdaab2f2f74a22ab509b104de06",
+    "bytes": 435570,
+    "kind": "原始日志",
+    "source_sha256": "9566f2d345f69d11cc1d5c7f759f1ccc8c1a4cdaab2f2f74a22ab509b104de06"
+  },
+  {
+    "path": "logs/sim2_aligned_t512_r1_171405/command.sh",
+    "sha256": "47c0fd63ed41e46d3302223f079367f486ee96d9b07844e7d71adef8f02f50bc",
+    "bytes": 4660,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "47c0fd63ed41e46d3302223f079367f486ee96d9b07844e7d71adef8f02f50bc"
+  },
+  {
+    "path": "logs/sim2_aligned_t512_r1_171405/driver.log",
+    "sha256": "1832834e84f7107daf6fdac74e181cb3ddf00622e93edb755cfda80ad77ba40c",
+    "bytes": 472403,
+    "kind": "原始日志",
+    "source_sha256": "1832834e84f7107daf6fdac74e181cb3ddf00622e93edb755cfda80ad77ba40c"
+  },
+  {
+    "path": "logs/sim2_native_t512_r1_172921/command.sh",
+    "sha256": "5781ac0d5935976023d9f45e0455fe27176dd964b5ace66098d0dc64cc4674ae",
+    "bytes": 4547,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "5781ac0d5935976023d9f45e0455fe27176dd964b5ace66098d0dc64cc4674ae"
+  },
+  {
+    "path": "logs/sim2_native_t512_r1_172921/driver.log",
+    "sha256": "f5b655fa1c27215bfb81da1f20a52e94ad8c3fc2403f1a936580f0db085a5c4e",
+    "bytes": 452539,
+    "kind": "原始日志",
+    "source_sha256": "f5b655fa1c27215bfb81da1f20a52e94ad8c3fc2403f1a936580f0db085a5c4e"
+  },
+  {
+    "path": "measurements/sim2_ab_attention_t512_r1.json",
+    "sha256": "c794cc033191884a933b4359a04e5f4651e5a6b529c963d5204f745a24d04966",
+    "bytes": 11432,
+    "kind": "结构化记录",
+    "source_sha256": "c794cc033191884a933b4359a04e5f4651e5a6b529c963d5204f745a24d04966"
+  },
+  {
+    "path": "measurements/sim2_ab_ffn_moe_t512_r1.json",
+    "sha256": "b56cf17a0e9ebade72e453eff675b3e63abbc2bee4a1874abd1fcc65c4e6e64f",
+    "bytes": 11430,
+    "kind": "结构化记录",
+    "source_sha256": "b56cf17a0e9ebade72e453eff675b3e63abbc2bee4a1874abd1fcc65c4e6e64f"
+  },
+  {
+    "path": "measurements/sim2_ab_head_t512_r1.json",
+    "sha256": "7838175758842b04cc35c37cf7a90ddd63987e349c34b0fb406827a375f3510d",
+    "bytes": 11438,
+    "kind": "结构化记录",
+    "source_sha256": "7838175758842b04cc35c37cf7a90ddd63987e349c34b0fb406827a375f3510d"
+  },
+  {
+    "path": "measurements/sim2_ab_index_projection_t512_r1.json",
+    "sha256": "87f1f2248c2c13025bb8a3fcffb0f1b456c96ee71333e15b912e909c8065b138",
+    "bytes": 11455,
+    "kind": "结构化记录",
+    "source_sha256": "87f1f2248c2c13025bb8a3fcffb0f1b456c96ee71333e15b912e909c8065b138"
+  },
+  {
+    "path": "measurements/sim2_ab_kda_conv_t512_r1.json",
+    "sha256": "30eef8dab2609122e9d86ac8fb34c00da58227bf811ee855343023d8c06f116b",
+    "bytes": 11454,
+    "kind": "结构化记录",
+    "source_sha256": "30eef8dab2609122e9d86ac8fb34c00da58227bf811ee855343023d8c06f116b"
+  },
+  {
+    "path": "measurements/sim2_ab_kda_norm_t512_r1.json",
+    "sha256": "2865117fa2b01838d784c4e0c7e7bbcc54636166f8c94a2ee9619d3efdd6618f",
+    "bytes": 11430,
+    "kind": "结构化记录",
+    "source_sha256": "2865117fa2b01838d784c4e0c7e7bbcc54636166f8c94a2ee9619d3efdd6618f"
+  },
+  {
+    "path": "measurements/sim2_ab_kda_recurrent_t512_r1.json",
+    "sha256": "525b6fd569cf5133bbefbc03a2ae90eb92737be6181fb5d4a1dd685984e26973",
+    "bytes": 11432,
+    "kind": "结构化记录",
+    "source_sha256": "525b6fd569cf5133bbefbc03a2ae90eb92737be6181fb5d4a1dd685984e26973"
+  },
+  {
+    "path": "measurements/sim2_ab_kda_serve_t512_r1.json",
+    "sha256": "b7aa06be426c90798ab02989245c24aa63b820a3e2508e1e5463e1afbd681d26",
+    "bytes": 11429,
+    "kind": "结构化记录",
+    "source_sha256": "b7aa06be426c90798ab02989245c24aa63b820a3e2508e1e5463e1afbd681d26"
+  },
+  {
+    "path": "measurements/sim2_ab_kpool_cache_t512_r1.json",
+    "sha256": "934182d10a72df7ee92ebc3750de15f080a6a8df9b9edf0cfea77c4362e196ce",
+    "bytes": 11450,
+    "kind": "结构化记录",
+    "source_sha256": "934182d10a72df7ee92ebc3750de15f080a6a8df9b9edf0cfea77c4362e196ce"
+  },
+  {
+    "path": "measurements/sim2_ab_mhc_t512_r1.json",
+    "sha256": "135e4320abf3ead42a9b21d49d9ef16cc771d8e28bb003f6d4c394a038ad4541",
+    "bytes": 11430,
+    "kind": "结构化记录",
+    "source_sha256": "135e4320abf3ead42a9b21d49d9ef16cc771d8e28bb003f6d4c394a038ad4541"
+  },
+  {
+    "path": "measurements/sim2_ab_sampling_t512_r1.json",
+    "sha256": "a7e98bca420bd9024d77cde3ba8d619bdebedbff721d67dcc712511e7c9acd4f",
+    "bytes": 11445,
+    "kind": "结构化记录",
+    "source_sha256": "a7e98bca420bd9024d77cde3ba8d619bdebedbff721d67dcc712511e7c9acd4f"
+  },
+  {
+    "path": "measurements/sim2_ab_sparse_paged_t512_r1.json",
+    "sha256": "5f8e6a966297b4c065576c80b121e582396cd50861e061eaf3ce6ccc9f8312d7",
+    "bytes": 11455,
+    "kind": "结构化记录",
+    "source_sha256": "5f8e6a966297b4c065576c80b121e582396cd50861e061eaf3ce6ccc9f8312d7"
+  },
+  {
+    "path": "measurements/sim2_ab_vit_t512_r1.json",
+    "sha256": "f0fc19d3613dce53f03ccb578d150de6a395b477ca543bbb3e21c5ccc0e0c613",
+    "bytes": 11438,
+    "kind": "结构化记录",
+    "source_sha256": "f0fc19d3613dce53f03ccb578d150de6a395b477ca543bbb3e21c5ccc0e0c613"
+  },
+  {
+    "path": "measurements/sim2_aligned_t512_r1.json",
+    "sha256": "a988e78fdb34dbe624e6aabc26f58622736c139c0ac867925bb0aee74b305c72",
+    "bytes": 11287,
+    "kind": "结构化记录",
+    "source_sha256": "a988e78fdb34dbe624e6aabc26f58622736c139c0ac867925bb0aee74b305c72"
+  },
+  {
+    "path": "measurements/sim2_native_t512_r1.json",
+    "sha256": "694eae88a5ed073b5e38dfd8e86ed23afcdf9b5b519d76d361a5fa66f23927b9",
+    "bytes": 11431,
+    "kind": "结构化记录",
+    "source_sha256": "694eae88a5ed073b5e38dfd8e86ed23afcdf9b5b519d76d361a5fa66f23927b9"
+  },
+  {
+    "path": "measurements/sim2_native_t512_r2.json",
+    "sha256": "ad40a5f9bcceb6a75493765d4cf84ee08486cf935f1d30145664a8b4fddfef64",
+    "bytes": 11418,
+    "kind": "结构化记录",
+    "source_sha256": "ad40a5f9bcceb6a75493765d4cf84ee08486cf935f1d30145664a8b4fddfef64"
+  },
+  {
+    "path": "四卡并行与消融口径.md",
+    "sha256": "67412c0ec0f7c06ecc446c6da299430964fc68ae25f82b05c6474f384c0da835",
+    "bytes": 4672,
+    "kind": "报告",
+    "source_sha256": "67412c0ec0f7c06ecc446c6da299430964fc68ae25f82b05c6474f384c0da835"
+  },
+  {
+    "path": "四层全专家消融性能报告.md",
+    "sha256": "07abe2cba31ef86c9b43008446cad7f1e1a030c77778642a6e7dbcae0724cbfe",
+    "bytes": 17217,
+    "kind": "报告",
+    "source_sha256": "07abe2cba31ef86c9b43008446cad7f1e1a030c77778642a6e7dbcae0724cbfe"
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "requested_at": "2026-11-19T09:40:09.958712+08:00",
+  "requested_by": "user",
+  "job": "20261119_013952_ip-**-8-21-**_sCTKY5",
+  "completed_steps_at_request": 219,
+  "policy": "finish current rollout and optimizer step, then stop at the next rollout boundary"
+}

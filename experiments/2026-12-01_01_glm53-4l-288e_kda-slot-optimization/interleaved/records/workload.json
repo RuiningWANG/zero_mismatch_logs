@@ -1,0 +1,92 @@
+{
+  "checkpoint": "/mnt/share/w00876333/glm5.3/4L/2026-11-16/15-27-33-177-8-22-1-bf16-4l-BfXrou/GLM-5.3-Flash-BF16-4L",
+  "dataset": "/mnt/share/l00804615/datasets/geo3k_imgurl/train.jsonl",
+  "dataset_bytes": 732626,
+  "files": {
+    ".migration-owner.json": {
+      "realpath": "/mnt/share/w00876333/glm5.3/4L/2026-11-16/15-27-33-177-8-22-1-bf16-4l-BfXrou/GLM-5.3-Flash-BF16-4L/.migration-owner.json",
+      "bytes": 94,
+      "mtime_ns": 1792586346733689880,
+      "sha256": "1022657de4a8a7d1cde35e649f3a999c80f34b4edc72734b0c00695839e2ed00"
+    },
+    "checkpoint_manifest.json": {
+      "realpath": "/mnt/share/w00876333/glm5.3/4L/2026-11-16/15-27-33-177-8-22-1-bf16-4l-BfXrou/GLM-5.3-Flash-BF16-4L/checkpoint_manifest.json",
+      "bytes": 859,
+      "mtime_ns": 1794814366156921280,
+      "sha256": "d5be74aa0707cf660ee3976653eb6162681645c8483c5984fb79df5260f227dd"
+    },
+    "config.json": {
+      "realpath": "/mnt/share/w00876333/glm5.3/4L/2026-11-16/15-27-33-177-8-22-1-bf16-4l-BfXrou/GLM-5.3-Flash-BF16-4L/config.json",
+      "bytes": 3066,
+      "mtime_ns": 1794814366150867420,
+      "sha256": "08d95d6ad5c1d49176ea9e4a7b859de3a85a9f0e69e6d736237b48400ed9ada1"
+    },
+    "generation_config.json": {
+      "realpath": "/mnt/share/w00876333/glm5.3/4L/2026-11-16/15-27-33-177-8-22-1-bf16-4l-BfXrou/GLM-5.3-Flash-BF16-4L/generation_config.json",
+      "bytes": 194,
+      "mtime_ns": 1792724409797356180,
+      "sha256": "230c30609ecbbb9e6583bedde8e7bdda0c6eb8fe5fad0eaeb3d1b293d751cb4f"
+    },
+    "model-00001-of-00006.safetensors": {
+      "realpath": "/mnt/share/w00876333/glm5.3/4L/2026-11-16/15-27-33-177-8-22-1-bf16-4l-BfXrou/GLM-5.3-Flash-BF16-4L/model-00001-of-00006.safetensors",
+      "bytes": 3695681480,
+      "mtime_ns": 1794814256805054980
+    },
+    "model-00002-of-00006.safetensors": {
+      "realpath": "/mnt/share/w00876333/glm5.3/4L/2026-11-16/15-27-33-177-8-22-1-bf16-4l-BfXrou/GLM-5.3-Flash-BF16-4L/model-00002-of-00006.safetensors",
+      "bytes": 579063624,
+      "mtime_ns": 1794814260321134550
+    },
+    "model-00003-of-00006.safetensors": {
+      "realpath": "/mnt/share/w00876333/glm5.3/4L/2026-11-16/15-27-33-177-8-22-1-bf16-4l-BfXrou/GLM-5.3-Flash-BF16-4L/model-00003-of-00006.safetensors",
+      "bytes": 5152230264,
+      "mtime_ns": 1794814292726824440
+    },
+    "model-00004-of-00006.safetensors": {
+      "realpath": "/mnt/share/w00876333/glm5.3/4L/2026-11-16/15-27-33-177-8-22-1-bf16-4l-BfXrou/GLM-5.3-Flash-BF16-4L/model-00004-of-00006.safetensors",
+      "bytes": 5368753896,
+      "mtime_ns": 1794814331660945080
+    },
+    "model-00005-of-00006.safetensors": {
+      "realpath": "/mnt/share/w00876333/glm5.3/4L/2026-11-16/15-27-33-177-8-22-1-bf16-4l-BfXrou/GLM-5.3-Flash-BF16-4L/model-00005-of-00006.safetensors",
+      "bytes": 4278764992,
+      "mtime_ns": 1794814360052100530
+    },
+    "model-00006-of-00006.safetensors": {
+      "realpath": "/mnt/share/w00876333/glm5.3/4L/2026-11-16/15-27-33-177-8-22-1-bf16-4l-BfXrou/GLM-5.3-Flash-BF16-4L/model-00006-of-00006.safetensors",
+      "bytes": 1127301232,
+      "mtime_ns": 1794814366148981750
+    },
+    "model.safetensors.index.json": {
+      "realpath": "/mnt/share/w00876333/glm5.3/4L/2026-11-16/15-27-33-177-8-22-1-bf16-4l-BfXrou/GLM-5.3-Flash-BF16-4L/model.safetensors.index.json",
+      "bytes": 129733,
+      "mtime_ns": 1794814366155667800,
+      "sha256": "0004fa6a26b32a01fa33fab7a1f4e395fc21930a7ccc1e62838fcbfe9768f6c8"
+    },
+    "processor_config.json": {
+      "realpath": "/mnt/share/w00876333/glm5.3/4L/2026-11-16/15-27-33-177-8-22-1-bf16-4l-BfXrou/GLM-5.3-Flash-BF16-4L/processor_config.json",
+      "bytes": 909,
+      "mtime_ns": 1792724322581431300,
+      "sha256": "aae38374c94b08cc9b0547c6e64f05b951bd9735cea571c6988f5ed552bed3ed"
+    },
+    "tokenizer.json": {
+      "realpath": "/mnt/share/w00876333/glm5.3/4L/2026-11-16/15-27-33-177-8-22-1-bf16-4l-BfXrou/GLM-5.3-Flash-BF16-4L/tokenizer.json",
+      "bytes": 20217442,
+      "mtime_ns": 1792724323636299220
+    },
+    "tokenizer_config.json": {
+      "realpath": "/mnt/share/w00876333/glm5.3/4L/2026-11-16/15-27-33-177-8-22-1-bf16-4l-BfXrou/GLM-5.3-Flash-BF16-4L/tokenizer_config.json",
+      "bytes": 761,
+      "mtime_ns": 1792724324496086430,
+      "sha256": "98b1271574f41abf89427ae2dda030d94dc9478f0edc5a8bd240db213c6fd5fc"
+    }
+  },
+  "dataset_sha256": "b03dbf271c09422b649caa86353eddb86cf76440cf1609bc1719d4acc88cbaa1",
+  "--seed": "522",
+  "--rollout-seed": "42",
+  "--rollout-batch-size": "4",
+  "--n-samples-per-prompt": "8",
+  "--rollout-max-response-len": "512",
+  "--rollout-temperature": "1",
+  "--rollout-top-p": "1"
+}

@@ -1,0 +1,986 @@
+{
+  "attention": {
+    "label": "attention",
+    "fixture": "/mnt/share/w00876333/glm5.3/4layer_1130/attention_refresh_1201_1721/arms/sim2_ab_attention",
+    "changes": [
+      "kda_conv",
+      "kda_recurrent",
+      "kda_norm",
+      "kda_serve",
+      "index_projection",
+      "kpool_cache",
+      "sparse_paged"
+    ],
+    "files": {
+      "sglang/python/sglang/srt/hardware_backend/npu/batch_invariant_ops/npu_batch_invariant_ops.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/hardware_backend/npu/batch_invariant_ops/npu_batch_invariant_ops.py",
+        "sha256": "7dffb53f82571ac89a860cb324aada327060bf0c26dff6675083e43a0db11ad9"
+      },
+      "slime-ascend/slime/slime/backends/megatron_utils/model_provider.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/4layer_1130/kda_slots_1201/src/slime-ascend/slime/slime/backends/megatron_utils/model_provider.py",
+        "sha256": "4e1cb9c99ea9327c5f09ccfe289bf3960c1705a53f1dbe5e1571ec8cec3dfba7"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/__init__.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/autograd.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/autograd.py",
+        "sha256": "868ade94e9772d083e0684305d39ef5abb7fd881ea8496ad6d06f1d3ee5f72ba"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/ep16.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/4layer_1130/kda_slots_1201/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/ep16.py",
+        "sha256": "6280719dcd9b8675e132f79f4a225c8772be74b17e421ff42698040531135423"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/ep16_local.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/ep16_local.py",
+        "sha256": "64faaa27a266317ca4636480a2b65b2e252399830bf5f8f8fd768edbebdc3ba5"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/final_mean.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/final_mean.py",
+        "sha256": "7eb48be31a88f424d83c069c06aaa611ac62c01f7dbeacb157860fd7bef0799c"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/kda.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/kda.py",
+        "sha256": "ec606b3d35394f95f4bdc8fb5e4cfc19d6fd1820d2f9c8004b94c940f5cc3371"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/kda_inputs.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/kda_inputs.py",
+        "sha256": "9e66ce188829442a9b0bd3e930a7cf8cf7d517afdb19eb62c881b9ba46b90ec6"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/lm_head.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/lm_head.py",
+        "sha256": "3ce4d3edd86407758c5f8fc1abf4ee21a76f56071e57b591c1830e5b023d3bf9"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/sparse_attention.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/sparse_attention.py",
+        "sha256": "af9a677d7574d43bf03a5adf7fc689ecc3cea22d7424464b7f85d9b7789a5bb1"
+      },
+      "sglang/python/sglang/srt/zero_mismatch/__init__.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/zero_mismatch/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "sglang/python/sglang/srt/zero_mismatch/indexer.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/zero_mismatch/indexer.py",
+        "sha256": "b143e8e5249e22c4c4d468aab47e5b0ea653efaa7bb6d5b83a9cb447b093ff5a"
+      },
+      "sglang/python/sglang/srt/zero_mismatch/kda_radix.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/zero_mismatch/kda_radix.py",
+        "sha256": "998a185c9c3d0b31ce98bd2998f51ed58ac12a9305221d0ab1fcf1428e21d0a9"
+      },
+      "sglang/python/sglang/srt/zero_mismatch/moe_layout.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/zero_mismatch/moe_layout.py",
+        "sha256": "7afab7c9667273b8ceb98660d3a657145c22e8d1b43a82a4d693b022f85258a7"
+      },
+      "sglang/python/sglang/srt/zero_mismatch/ordered_moe.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/zero_mismatch/ordered_moe.py",
+        "sha256": "554d8244b108fb88c32eadb1731b758bc67ab571bf76ab64989a83e70905e281"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/attention.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/4layer_1130/attention_refresh_1201_1721/arms/sim2_ab_attention/src/slime-ascend/slime/slime_plugins/models/glm5_next/attention.py",
+        "sha256": "4d1e0c67cc55585e19b8439a380e137ba2b7b98ad11bd8e654cf51ae51b1911e"
+      },
+      "sglang/python/sglang/srt/layers/attention/dsa/dsa_indexer_kpool.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/layers/attention/dsa/dsa_indexer_kpool.py",
+        "sha256": "763e00f510ff6ce8b44bc8050a9a47afcc72d4e55136a3bf5dc343b3ad2f08ba"
+      },
+      "sglang/python/sglang/srt/hardware_backend/npu/memory_pool_npu.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/hardware_backend/npu/memory_pool_npu.py",
+        "sha256": "7aa6a879fb2fc9b91c63d56827552d36989457ebb0a95f26037bd30562e2a19a"
+      },
+      "sglang/python/sglang/srt/hardware_backend/npu/attention/ascend_dsa_backend.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/hardware_backend/npu/attention/ascend_dsa_backend.py",
+        "sha256": "dbee08709aad0af32ebbb291d749a8dcc2ff04c6f2f9332f3b6c0c9956996c38"
+      },
+      "sglang/python/sglang/srt/layers/attention/linear/kda_backend.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/layers/attention/linear/kda_backend.py",
+        "sha256": "bedf3469af0dee26ad732e45a600f743669b61a34c6705c2e595b4ded22febc4"
+      },
+      "sglang/python/sglang/srt/hardware_backend/npu/attention/ascend_kda_backend.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/hardware_backend/npu/attention/ascend_kda_backend.py",
+        "sha256": "0fcf1e5a4d71dffd7de91f61f669af2dfa56d83b06a3237dc5648cc4d6486ad5"
+      },
+      "sglang/python/sglang/srt/mem_cache/unified_radix_cache.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/mem_cache/unified_radix_cache.py",
+        "sha256": "af67848dbaf3983c9a00da655f6d7529380bb990142e4590319bb90db7ead73c"
+      },
+      "sglang/python/sglang/srt/mem_cache/unified_cache/components/mamba.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/mem_cache/unified_cache/components/mamba.py",
+        "sha256": "f8be156e4d6814529f0fbe5862d5901d3245da0c981d7edff5066ae508d0b420"
+      },
+      "sglang/python/sglang/kernels/ops/attention/fla/fused_norm_gate.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/kernels/ops/attention/fla/fused_norm_gate.py",
+        "sha256": "8b1d38fd8488d13fa19ac84e70531fc9dba031fabcedf01c0bf4a95372b0e7b8"
+      },
+      "sglang/python/sglang/kernels/ops/attention/linear/fused_sigmoid_gating_recurrent.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/kernels/ops/attention/linear/fused_sigmoid_gating_recurrent.py",
+        "sha256": "452cceaf95fb4ab6a0986d68c8aba3178788f6bd41c7382943cf73a30a721cfe"
+      },
+      "sglang/python/sglang/srt/layers/attention/linear/kda_slot_conv.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/layers/attention/linear/kda_slot_conv.py",
+        "sha256": "ae0f1a2b6e0573e0b36f112f57e6ab109580db5d170ffc01b88f8b3089563c74"
+      }
+    },
+    "scripts": {
+      "launch_common.sh": "15d5e44defd13541931aaaf0924ecdf53ca392f88a43c8a2b135524a34d02799",
+      "model.sh": "e90c91312d4c550bd7d4cb908240639e25e5e5a8f04028af80b3a00111963f27",
+      "env.sh": "8d282d524ea09c1e3027c8669179fff0b763f274cd73dcf1fa5421da87a74fdf",
+      "run.sh": "b575128d4802d78db4a900610b9ed15af8313be4d78931ef4f161c19dfe77320"
+    }
+  },
+  "kda_conv": {
+    "label": "kda_conv",
+    "fixture": "/mnt/share/w00876333/glm5.3/4layer_1130/attention_refresh_1201_1721/arms/sim2_ab_kda_conv",
+    "changes": [
+      "kda_conv"
+    ],
+    "files": {
+      "sglang/python/sglang/srt/hardware_backend/npu/batch_invariant_ops/npu_batch_invariant_ops.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/hardware_backend/npu/batch_invariant_ops/npu_batch_invariant_ops.py",
+        "sha256": "7dffb53f82571ac89a860cb324aada327060bf0c26dff6675083e43a0db11ad9"
+      },
+      "slime-ascend/slime/slime/backends/megatron_utils/model_provider.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/4layer_1130/kda_slots_1201/src/slime-ascend/slime/slime/backends/megatron_utils/model_provider.py",
+        "sha256": "4e1cb9c99ea9327c5f09ccfe289bf3960c1705a53f1dbe5e1571ec8cec3dfba7"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/__init__.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/autograd.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/autograd.py",
+        "sha256": "868ade94e9772d083e0684305d39ef5abb7fd881ea8496ad6d06f1d3ee5f72ba"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/ep16.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/4layer_1130/kda_slots_1201/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/ep16.py",
+        "sha256": "6280719dcd9b8675e132f79f4a225c8772be74b17e421ff42698040531135423"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/ep16_local.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/ep16_local.py",
+        "sha256": "64faaa27a266317ca4636480a2b65b2e252399830bf5f8f8fd768edbebdc3ba5"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/final_mean.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/final_mean.py",
+        "sha256": "7eb48be31a88f424d83c069c06aaa611ac62c01f7dbeacb157860fd7bef0799c"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/kda.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/kda.py",
+        "sha256": "ec606b3d35394f95f4bdc8fb5e4cfc19d6fd1820d2f9c8004b94c940f5cc3371"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/kda_inputs.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/kda_inputs.py",
+        "sha256": "9e66ce188829442a9b0bd3e930a7cf8cf7d517afdb19eb62c881b9ba46b90ec6"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/lm_head.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/lm_head.py",
+        "sha256": "3ce4d3edd86407758c5f8fc1abf4ee21a76f56071e57b591c1830e5b023d3bf9"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/sparse_attention.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/sparse_attention.py",
+        "sha256": "af9a677d7574d43bf03a5adf7fc689ecc3cea22d7424464b7f85d9b7789a5bb1"
+      },
+      "sglang/python/sglang/srt/zero_mismatch/__init__.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/zero_mismatch/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "sglang/python/sglang/srt/zero_mismatch/indexer.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/zero_mismatch/indexer.py",
+        "sha256": "b143e8e5249e22c4c4d468aab47e5b0ea653efaa7bb6d5b83a9cb447b093ff5a"
+      },
+      "sglang/python/sglang/srt/zero_mismatch/kda_radix.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/zero_mismatch/kda_radix.py",
+        "sha256": "998a185c9c3d0b31ce98bd2998f51ed58ac12a9305221d0ab1fcf1428e21d0a9"
+      },
+      "sglang/python/sglang/srt/zero_mismatch/moe_layout.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/zero_mismatch/moe_layout.py",
+        "sha256": "7afab7c9667273b8ceb98660d3a657145c22e8d1b43a82a4d693b022f85258a7"
+      },
+      "sglang/python/sglang/srt/zero_mismatch/ordered_moe.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/zero_mismatch/ordered_moe.py",
+        "sha256": "554d8244b108fb88c32eadb1731b758bc67ab571bf76ab64989a83e70905e281"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/attention.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/4layer_1130/attention_refresh_1201_1721/arms/sim2_ab_kda_conv/src/slime-ascend/slime/slime_plugins/models/glm5_next/attention.py",
+        "sha256": "8bd9a8af248102845c6704edcc562d9d4bf65ae83735a1efe503bb8eb855d78f"
+      }
+    },
+    "scripts": {
+      "launch_common.sh": "15d5e44defd13541931aaaf0924ecdf53ca392f88a43c8a2b135524a34d02799",
+      "model.sh": "e90c91312d4c550bd7d4cb908240639e25e5e5a8f04028af80b3a00111963f27",
+      "env.sh": "8d282d524ea09c1e3027c8669179fff0b763f274cd73dcf1fa5421da87a74fdf",
+      "run.sh": "16c6c9d173fe37f4d605571ba5abbfe46f15bfe1c1a7d339718f9541d66218ab"
+    }
+  },
+  "kda_recurrent": {
+    "label": "kda_recurrent",
+    "fixture": "/mnt/share/w00876333/glm5.3/4layer_1130/attention_refresh_1201_1721/arms/sim2_ab_kda_recurrent",
+    "changes": [
+      "kda_recurrent"
+    ],
+    "files": {
+      "sglang/python/sglang/srt/hardware_backend/npu/batch_invariant_ops/npu_batch_invariant_ops.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/hardware_backend/npu/batch_invariant_ops/npu_batch_invariant_ops.py",
+        "sha256": "7dffb53f82571ac89a860cb324aada327060bf0c26dff6675083e43a0db11ad9"
+      },
+      "slime-ascend/slime/slime/backends/megatron_utils/model_provider.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/4layer_1130/kda_slots_1201/src/slime-ascend/slime/slime/backends/megatron_utils/model_provider.py",
+        "sha256": "4e1cb9c99ea9327c5f09ccfe289bf3960c1705a53f1dbe5e1571ec8cec3dfba7"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/__init__.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/autograd.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/autograd.py",
+        "sha256": "868ade94e9772d083e0684305d39ef5abb7fd881ea8496ad6d06f1d3ee5f72ba"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/ep16.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/4layer_1130/kda_slots_1201/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/ep16.py",
+        "sha256": "6280719dcd9b8675e132f79f4a225c8772be74b17e421ff42698040531135423"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/ep16_local.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/ep16_local.py",
+        "sha256": "64faaa27a266317ca4636480a2b65b2e252399830bf5f8f8fd768edbebdc3ba5"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/final_mean.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/final_mean.py",
+        "sha256": "7eb48be31a88f424d83c069c06aaa611ac62c01f7dbeacb157860fd7bef0799c"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/kda.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/kda.py",
+        "sha256": "ec606b3d35394f95f4bdc8fb5e4cfc19d6fd1820d2f9c8004b94c940f5cc3371"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/kda_inputs.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/kda_inputs.py",
+        "sha256": "9e66ce188829442a9b0bd3e930a7cf8cf7d517afdb19eb62c881b9ba46b90ec6"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/lm_head.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/lm_head.py",
+        "sha256": "3ce4d3edd86407758c5f8fc1abf4ee21a76f56071e57b591c1830e5b023d3bf9"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/sparse_attention.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/sparse_attention.py",
+        "sha256": "af9a677d7574d43bf03a5adf7fc689ecc3cea22d7424464b7f85d9b7789a5bb1"
+      },
+      "sglang/python/sglang/srt/zero_mismatch/__init__.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/zero_mismatch/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "sglang/python/sglang/srt/zero_mismatch/indexer.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/zero_mismatch/indexer.py",
+        "sha256": "b143e8e5249e22c4c4d468aab47e5b0ea653efaa7bb6d5b83a9cb447b093ff5a"
+      },
+      "sglang/python/sglang/srt/zero_mismatch/kda_radix.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/zero_mismatch/kda_radix.py",
+        "sha256": "998a185c9c3d0b31ce98bd2998f51ed58ac12a9305221d0ab1fcf1428e21d0a9"
+      },
+      "sglang/python/sglang/srt/zero_mismatch/moe_layout.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/zero_mismatch/moe_layout.py",
+        "sha256": "7afab7c9667273b8ceb98660d3a657145c22e8d1b43a82a4d693b022f85258a7"
+      },
+      "sglang/python/sglang/srt/zero_mismatch/ordered_moe.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/zero_mismatch/ordered_moe.py",
+        "sha256": "554d8244b108fb88c32eadb1731b758bc67ab571bf76ab64989a83e70905e281"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/attention.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/4layer_1130/attention_refresh_1201_1721/arms/sim2_ab_kda_recurrent/src/slime-ascend/slime/slime_plugins/models/glm5_next/attention.py",
+        "sha256": "a69e9f548f8055307d7ff5c1a8d0fb12da1a6e9761191f04bfa198513c89c382"
+      },
+      "sglang/python/sglang/kernels/ops/attention/fla/fused_norm_gate.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/kernels/ops/attention/fla/fused_norm_gate.py",
+        "sha256": "8b1d38fd8488d13fa19ac84e70531fc9dba031fabcedf01c0bf4a95372b0e7b8"
+      },
+      "sglang/python/sglang/kernels/ops/attention/linear/fused_sigmoid_gating_recurrent.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/kernels/ops/attention/linear/fused_sigmoid_gating_recurrent.py",
+        "sha256": "452cceaf95fb4ab6a0986d68c8aba3178788f6bd41c7382943cf73a30a721cfe"
+      }
+    },
+    "scripts": {
+      "launch_common.sh": "15d5e44defd13541931aaaf0924ecdf53ca392f88a43c8a2b135524a34d02799",
+      "model.sh": "e90c91312d4c550bd7d4cb908240639e25e5e5a8f04028af80b3a00111963f27",
+      "env.sh": "8d282d524ea09c1e3027c8669179fff0b763f274cd73dcf1fa5421da87a74fdf",
+      "run.sh": "16c6c9d173fe37f4d605571ba5abbfe46f15bfe1c1a7d339718f9541d66218ab"
+    }
+  },
+  "kda_norm": {
+    "label": "kda_norm",
+    "fixture": "/mnt/share/w00876333/glm5.3/4layer_1130/attention_refresh_1201_1721/arms/sim2_ab_kda_norm",
+    "changes": [
+      "kda_norm"
+    ],
+    "files": {
+      "sglang/python/sglang/srt/hardware_backend/npu/batch_invariant_ops/npu_batch_invariant_ops.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/hardware_backend/npu/batch_invariant_ops/npu_batch_invariant_ops.py",
+        "sha256": "7dffb53f82571ac89a860cb324aada327060bf0c26dff6675083e43a0db11ad9"
+      },
+      "slime-ascend/slime/slime/backends/megatron_utils/model_provider.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/4layer_1130/kda_slots_1201/src/slime-ascend/slime/slime/backends/megatron_utils/model_provider.py",
+        "sha256": "4e1cb9c99ea9327c5f09ccfe289bf3960c1705a53f1dbe5e1571ec8cec3dfba7"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/__init__.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/autograd.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/autograd.py",
+        "sha256": "868ade94e9772d083e0684305d39ef5abb7fd881ea8496ad6d06f1d3ee5f72ba"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/ep16.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/4layer_1130/kda_slots_1201/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/ep16.py",
+        "sha256": "6280719dcd9b8675e132f79f4a225c8772be74b17e421ff42698040531135423"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/ep16_local.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/ep16_local.py",
+        "sha256": "64faaa27a266317ca4636480a2b65b2e252399830bf5f8f8fd768edbebdc3ba5"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/final_mean.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/final_mean.py",
+        "sha256": "7eb48be31a88f424d83c069c06aaa611ac62c01f7dbeacb157860fd7bef0799c"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/kda.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/kda.py",
+        "sha256": "ec606b3d35394f95f4bdc8fb5e4cfc19d6fd1820d2f9c8004b94c940f5cc3371"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/kda_inputs.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/kda_inputs.py",
+        "sha256": "9e66ce188829442a9b0bd3e930a7cf8cf7d517afdb19eb62c881b9ba46b90ec6"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/lm_head.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/lm_head.py",
+        "sha256": "3ce4d3edd86407758c5f8fc1abf4ee21a76f56071e57b591c1830e5b023d3bf9"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/sparse_attention.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/sparse_attention.py",
+        "sha256": "af9a677d7574d43bf03a5adf7fc689ecc3cea22d7424464b7f85d9b7789a5bb1"
+      },
+      "sglang/python/sglang/srt/zero_mismatch/__init__.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/zero_mismatch/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "sglang/python/sglang/srt/zero_mismatch/indexer.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/zero_mismatch/indexer.py",
+        "sha256": "b143e8e5249e22c4c4d468aab47e5b0ea653efaa7bb6d5b83a9cb447b093ff5a"
+      },
+      "sglang/python/sglang/srt/zero_mismatch/kda_radix.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/zero_mismatch/kda_radix.py",
+        "sha256": "998a185c9c3d0b31ce98bd2998f51ed58ac12a9305221d0ab1fcf1428e21d0a9"
+      },
+      "sglang/python/sglang/srt/zero_mismatch/moe_layout.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/zero_mismatch/moe_layout.py",
+        "sha256": "7afab7c9667273b8ceb98660d3a657145c22e8d1b43a82a4d693b022f85258a7"
+      },
+      "sglang/python/sglang/srt/zero_mismatch/ordered_moe.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/zero_mismatch/ordered_moe.py",
+        "sha256": "554d8244b108fb88c32eadb1731b758bc67ab571bf76ab64989a83e70905e281"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/attention.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/4layer_1130/attention_refresh_1201_1721/arms/sim2_ab_kda_norm/src/slime-ascend/slime/slime_plugins/models/glm5_next/attention.py",
+        "sha256": "928af3adbef9363b1cccb22eea3932821c02dbaa62a5adbc1e12d0f7653fafe9"
+      },
+      "sglang/python/sglang/kernels/ops/attention/fla/fused_norm_gate.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/kernels/ops/attention/fla/fused_norm_gate.py",
+        "sha256": "8b1d38fd8488d13fa19ac84e70531fc9dba031fabcedf01c0bf4a95372b0e7b8"
+      },
+      "sglang/python/sglang/kernels/ops/attention/linear/fused_sigmoid_gating_recurrent.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/kernels/ops/attention/linear/fused_sigmoid_gating_recurrent.py",
+        "sha256": "452cceaf95fb4ab6a0986d68c8aba3178788f6bd41c7382943cf73a30a721cfe"
+      }
+    },
+    "scripts": {
+      "launch_common.sh": "15d5e44defd13541931aaaf0924ecdf53ca392f88a43c8a2b135524a34d02799",
+      "model.sh": "e90c91312d4c550bd7d4cb908240639e25e5e5a8f04028af80b3a00111963f27",
+      "env.sh": "8d282d524ea09c1e3027c8669179fff0b763f274cd73dcf1fa5421da87a74fdf",
+      "run.sh": "16c6c9d173fe37f4d605571ba5abbfe46f15bfe1c1a7d339718f9541d66218ab"
+    }
+  },
+  "kda_serve": {
+    "label": "kda_serve",
+    "fixture": "/mnt/share/w00876333/glm5.3/4layer_1130/attention_refresh_1201_1721/arms/sim2_ab_kda_serve",
+    "changes": [
+      "kda_serve"
+    ],
+    "files": {
+      "sglang/python/sglang/srt/hardware_backend/npu/batch_invariant_ops/npu_batch_invariant_ops.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/hardware_backend/npu/batch_invariant_ops/npu_batch_invariant_ops.py",
+        "sha256": "7dffb53f82571ac89a860cb324aada327060bf0c26dff6675083e43a0db11ad9"
+      },
+      "slime-ascend/slime/slime/backends/megatron_utils/model_provider.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/4layer_1130/kda_slots_1201/src/slime-ascend/slime/slime/backends/megatron_utils/model_provider.py",
+        "sha256": "4e1cb9c99ea9327c5f09ccfe289bf3960c1705a53f1dbe5e1571ec8cec3dfba7"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/__init__.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/autograd.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/autograd.py",
+        "sha256": "868ade94e9772d083e0684305d39ef5abb7fd881ea8496ad6d06f1d3ee5f72ba"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/ep16.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/4layer_1130/kda_slots_1201/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/ep16.py",
+        "sha256": "6280719dcd9b8675e132f79f4a225c8772be74b17e421ff42698040531135423"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/ep16_local.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/ep16_local.py",
+        "sha256": "64faaa27a266317ca4636480a2b65b2e252399830bf5f8f8fd768edbebdc3ba5"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/final_mean.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/final_mean.py",
+        "sha256": "7eb48be31a88f424d83c069c06aaa611ac62c01f7dbeacb157860fd7bef0799c"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/kda.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/kda.py",
+        "sha256": "ec606b3d35394f95f4bdc8fb5e4cfc19d6fd1820d2f9c8004b94c940f5cc3371"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/kda_inputs.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/kda_inputs.py",
+        "sha256": "9e66ce188829442a9b0bd3e930a7cf8cf7d517afdb19eb62c881b9ba46b90ec6"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/lm_head.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/lm_head.py",
+        "sha256": "3ce4d3edd86407758c5f8fc1abf4ee21a76f56071e57b591c1830e5b023d3bf9"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/sparse_attention.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/sparse_attention.py",
+        "sha256": "af9a677d7574d43bf03a5adf7fc689ecc3cea22d7424464b7f85d9b7789a5bb1"
+      },
+      "sglang/python/sglang/srt/zero_mismatch/__init__.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/zero_mismatch/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "sglang/python/sglang/srt/zero_mismatch/indexer.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/zero_mismatch/indexer.py",
+        "sha256": "b143e8e5249e22c4c4d468aab47e5b0ea653efaa7bb6d5b83a9cb447b093ff5a"
+      },
+      "sglang/python/sglang/srt/zero_mismatch/kda_radix.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/zero_mismatch/kda_radix.py",
+        "sha256": "998a185c9c3d0b31ce98bd2998f51ed58ac12a9305221d0ab1fcf1428e21d0a9"
+      },
+      "sglang/python/sglang/srt/zero_mismatch/moe_layout.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/zero_mismatch/moe_layout.py",
+        "sha256": "7afab7c9667273b8ceb98660d3a657145c22e8d1b43a82a4d693b022f85258a7"
+      },
+      "sglang/python/sglang/srt/zero_mismatch/ordered_moe.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/zero_mismatch/ordered_moe.py",
+        "sha256": "554d8244b108fb88c32eadb1731b758bc67ab571bf76ab64989a83e70905e281"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/attention.py": {
+        "realpath": "/mnt/share/l00804615/glm5.3flash_release/src/slime-ascend/slime/slime_plugins/models/glm5_next/attention.py",
+        "sha256": "1577af3e1bb99ded6c6486356f6b61cd0b6a63239f1e0f1de7393fb6c07bed68"
+      },
+      "sglang/python/sglang/srt/layers/attention/linear/kda_backend.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/layers/attention/linear/kda_backend.py",
+        "sha256": "bedf3469af0dee26ad732e45a600f743669b61a34c6705c2e595b4ded22febc4"
+      },
+      "sglang/python/sglang/srt/hardware_backend/npu/attention/ascend_kda_backend.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/hardware_backend/npu/attention/ascend_kda_backend.py",
+        "sha256": "0fcf1e5a4d71dffd7de91f61f669af2dfa56d83b06a3237dc5648cc4d6486ad5"
+      },
+      "sglang/python/sglang/srt/mem_cache/unified_radix_cache.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/mem_cache/unified_radix_cache.py",
+        "sha256": "af67848dbaf3983c9a00da655f6d7529380bb990142e4590319bb90db7ead73c"
+      },
+      "sglang/python/sglang/srt/mem_cache/unified_cache/components/mamba.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/mem_cache/unified_cache/components/mamba.py",
+        "sha256": "f8be156e4d6814529f0fbe5862d5901d3245da0c981d7edff5066ae508d0b420"
+      },
+      "sglang/python/sglang/kernels/ops/attention/fla/fused_norm_gate.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/kernels/ops/attention/fla/fused_norm_gate.py",
+        "sha256": "8b1d38fd8488d13fa19ac84e70531fc9dba031fabcedf01c0bf4a95372b0e7b8"
+      },
+      "sglang/python/sglang/kernels/ops/attention/linear/fused_sigmoid_gating_recurrent.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/kernels/ops/attention/linear/fused_sigmoid_gating_recurrent.py",
+        "sha256": "452cceaf95fb4ab6a0986d68c8aba3178788f6bd41c7382943cf73a30a721cfe"
+      },
+      "sglang/python/sglang/srt/layers/attention/linear/kda_slot_conv.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/layers/attention/linear/kda_slot_conv.py",
+        "sha256": "ae0f1a2b6e0573e0b36f112f57e6ab109580db5d170ffc01b88f8b3089563c74"
+      }
+    },
+    "scripts": {
+      "launch_common.sh": "15d5e44defd13541931aaaf0924ecdf53ca392f88a43c8a2b135524a34d02799",
+      "model.sh": "e90c91312d4c550bd7d4cb908240639e25e5e5a8f04028af80b3a00111963f27",
+      "env.sh": "8d282d524ea09c1e3027c8669179fff0b763f274cd73dcf1fa5421da87a74fdf",
+      "run.sh": "b575128d4802d78db4a900610b9ed15af8313be4d78931ef4f161c19dfe77320"
+    }
+  },
+  "index_projection": {
+    "label": "index_projection",
+    "fixture": "/mnt/share/w00876333/glm5.3/4layer_1130/attention_refresh_1201_1721/arms/sim2_ab_index_projection",
+    "changes": [
+      "index_projection"
+    ],
+    "files": {
+      "sglang/python/sglang/srt/hardware_backend/npu/batch_invariant_ops/npu_batch_invariant_ops.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/hardware_backend/npu/batch_invariant_ops/npu_batch_invariant_ops.py",
+        "sha256": "7dffb53f82571ac89a860cb324aada327060bf0c26dff6675083e43a0db11ad9"
+      },
+      "slime-ascend/slime/slime/backends/megatron_utils/model_provider.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/4layer_1130/kda_slots_1201/src/slime-ascend/slime/slime/backends/megatron_utils/model_provider.py",
+        "sha256": "4e1cb9c99ea9327c5f09ccfe289bf3960c1705a53f1dbe5e1571ec8cec3dfba7"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/__init__.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/autograd.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/autograd.py",
+        "sha256": "868ade94e9772d083e0684305d39ef5abb7fd881ea8496ad6d06f1d3ee5f72ba"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/ep16.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/4layer_1130/kda_slots_1201/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/ep16.py",
+        "sha256": "6280719dcd9b8675e132f79f4a225c8772be74b17e421ff42698040531135423"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/ep16_local.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/ep16_local.py",
+        "sha256": "64faaa27a266317ca4636480a2b65b2e252399830bf5f8f8fd768edbebdc3ba5"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/final_mean.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/final_mean.py",
+        "sha256": "7eb48be31a88f424d83c069c06aaa611ac62c01f7dbeacb157860fd7bef0799c"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/kda.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/kda.py",
+        "sha256": "ec606b3d35394f95f4bdc8fb5e4cfc19d6fd1820d2f9c8004b94c940f5cc3371"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/kda_inputs.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/kda_inputs.py",
+        "sha256": "9e66ce188829442a9b0bd3e930a7cf8cf7d517afdb19eb62c881b9ba46b90ec6"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/lm_head.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/lm_head.py",
+        "sha256": "3ce4d3edd86407758c5f8fc1abf4ee21a76f56071e57b591c1830e5b023d3bf9"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/sparse_attention.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/sparse_attention.py",
+        "sha256": "af9a677d7574d43bf03a5adf7fc689ecc3cea22d7424464b7f85d9b7789a5bb1"
+      },
+      "sglang/python/sglang/srt/zero_mismatch/__init__.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/zero_mismatch/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "sglang/python/sglang/srt/zero_mismatch/indexer.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/zero_mismatch/indexer.py",
+        "sha256": "b143e8e5249e22c4c4d468aab47e5b0ea653efaa7bb6d5b83a9cb447b093ff5a"
+      },
+      "sglang/python/sglang/srt/zero_mismatch/kda_radix.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/zero_mismatch/kda_radix.py",
+        "sha256": "998a185c9c3d0b31ce98bd2998f51ed58ac12a9305221d0ab1fcf1428e21d0a9"
+      },
+      "sglang/python/sglang/srt/zero_mismatch/moe_layout.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/zero_mismatch/moe_layout.py",
+        "sha256": "7afab7c9667273b8ceb98660d3a657145c22e8d1b43a82a4d693b022f85258a7"
+      },
+      "sglang/python/sglang/srt/zero_mismatch/ordered_moe.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/zero_mismatch/ordered_moe.py",
+        "sha256": "554d8244b108fb88c32eadb1731b758bc67ab571bf76ab64989a83e70905e281"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/attention.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/4layer_1130/attention_refresh_1201_1721/arms/sim2_ab_index_projection/src/slime-ascend/slime/slime_plugins/models/glm5_next/attention.py",
+        "sha256": "9c9d9e6f2f1196cfd78388d4390a15ba813bc9762f1720634296a0c3b86925ca"
+      },
+      "sglang/python/sglang/srt/layers/attention/dsa/dsa_indexer_kpool.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/layers/attention/dsa/dsa_indexer_kpool.py",
+        "sha256": "763e00f510ff6ce8b44bc8050a9a47afcc72d4e55136a3bf5dc343b3ad2f08ba"
+      }
+    },
+    "scripts": {
+      "launch_common.sh": "15d5e44defd13541931aaaf0924ecdf53ca392f88a43c8a2b135524a34d02799",
+      "model.sh": "e90c91312d4c550bd7d4cb908240639e25e5e5a8f04028af80b3a00111963f27",
+      "env.sh": "8d282d524ea09c1e3027c8669179fff0b763f274cd73dcf1fa5421da87a74fdf",
+      "run.sh": "16c6c9d173fe37f4d605571ba5abbfe46f15bfe1c1a7d339718f9541d66218ab"
+    }
+  },
+  "kpool_cache": {
+    "label": "kpool_cache",
+    "fixture": "/mnt/share/w00876333/glm5.3/4layer_1130/attention_refresh_1201_1721/arms/sim2_ab_kpool_cache",
+    "changes": [
+      "kpool_cache"
+    ],
+    "files": {
+      "sglang/python/sglang/srt/hardware_backend/npu/batch_invariant_ops/npu_batch_invariant_ops.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/hardware_backend/npu/batch_invariant_ops/npu_batch_invariant_ops.py",
+        "sha256": "7dffb53f82571ac89a860cb324aada327060bf0c26dff6675083e43a0db11ad9"
+      },
+      "slime-ascend/slime/slime/backends/megatron_utils/model_provider.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/4layer_1130/kda_slots_1201/src/slime-ascend/slime/slime/backends/megatron_utils/model_provider.py",
+        "sha256": "4e1cb9c99ea9327c5f09ccfe289bf3960c1705a53f1dbe5e1571ec8cec3dfba7"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/__init__.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/autograd.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/autograd.py",
+        "sha256": "868ade94e9772d083e0684305d39ef5abb7fd881ea8496ad6d06f1d3ee5f72ba"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/ep16.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/4layer_1130/kda_slots_1201/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/ep16.py",
+        "sha256": "6280719dcd9b8675e132f79f4a225c8772be74b17e421ff42698040531135423"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/ep16_local.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/ep16_local.py",
+        "sha256": "64faaa27a266317ca4636480a2b65b2e252399830bf5f8f8fd768edbebdc3ba5"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/final_mean.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/final_mean.py",
+        "sha256": "7eb48be31a88f424d83c069c06aaa611ac62c01f7dbeacb157860fd7bef0799c"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/kda.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/kda.py",
+        "sha256": "ec606b3d35394f95f4bdc8fb5e4cfc19d6fd1820d2f9c8004b94c940f5cc3371"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/kda_inputs.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/kda_inputs.py",
+        "sha256": "9e66ce188829442a9b0bd3e930a7cf8cf7d517afdb19eb62c881b9ba46b90ec6"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/lm_head.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/lm_head.py",
+        "sha256": "3ce4d3edd86407758c5f8fc1abf4ee21a76f56071e57b591c1830e5b023d3bf9"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/sparse_attention.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/sparse_attention.py",
+        "sha256": "af9a677d7574d43bf03a5adf7fc689ecc3cea22d7424464b7f85d9b7789a5bb1"
+      },
+      "sglang/python/sglang/srt/zero_mismatch/__init__.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/zero_mismatch/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "sglang/python/sglang/srt/zero_mismatch/indexer.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/zero_mismatch/indexer.py",
+        "sha256": "b143e8e5249e22c4c4d468aab47e5b0ea653efaa7bb6d5b83a9cb447b093ff5a"
+      },
+      "sglang/python/sglang/srt/zero_mismatch/kda_radix.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/zero_mismatch/kda_radix.py",
+        "sha256": "998a185c9c3d0b31ce98bd2998f51ed58ac12a9305221d0ab1fcf1428e21d0a9"
+      },
+      "sglang/python/sglang/srt/zero_mismatch/moe_layout.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/zero_mismatch/moe_layout.py",
+        "sha256": "7afab7c9667273b8ceb98660d3a657145c22e8d1b43a82a4d693b022f85258a7"
+      },
+      "sglang/python/sglang/srt/zero_mismatch/ordered_moe.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/zero_mismatch/ordered_moe.py",
+        "sha256": "554d8244b108fb88c32eadb1731b758bc67ab571bf76ab64989a83e70905e281"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/attention.py": {
+        "realpath": "/mnt/share/l00804615/glm5.3flash_release/src/slime-ascend/slime/slime_plugins/models/glm5_next/attention.py",
+        "sha256": "1577af3e1bb99ded6c6486356f6b61cd0b6a63239f1e0f1de7393fb6c07bed68"
+      },
+      "sglang/python/sglang/srt/hardware_backend/npu/memory_pool_npu.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/hardware_backend/npu/memory_pool_npu.py",
+        "sha256": "7aa6a879fb2fc9b91c63d56827552d36989457ebb0a95f26037bd30562e2a19a"
+      },
+      "sglang/python/sglang/srt/hardware_backend/npu/attention/ascend_dsa_backend.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/hardware_backend/npu/attention/ascend_dsa_backend.py",
+        "sha256": "dbee08709aad0af32ebbb291d749a8dcc2ff04c6f2f9332f3b6c0c9956996c38"
+      }
+    },
+    "scripts": {
+      "launch_common.sh": "15d5e44defd13541931aaaf0924ecdf53ca392f88a43c8a2b135524a34d02799",
+      "model.sh": "e90c91312d4c550bd7d4cb908240639e25e5e5a8f04028af80b3a00111963f27",
+      "env.sh": "8d282d524ea09c1e3027c8669179fff0b763f274cd73dcf1fa5421da87a74fdf",
+      "run.sh": "16c6c9d173fe37f4d605571ba5abbfe46f15bfe1c1a7d339718f9541d66218ab"
+    }
+  },
+  "sparse_paged": {
+    "label": "sparse_paged",
+    "fixture": "/mnt/share/w00876333/glm5.3/4layer_1130/attention_refresh_1201_1721/arms/sim2_ab_sparse_paged",
+    "changes": [
+      "sparse_paged"
+    ],
+    "files": {
+      "sglang/python/sglang/srt/hardware_backend/npu/batch_invariant_ops/npu_batch_invariant_ops.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/hardware_backend/npu/batch_invariant_ops/npu_batch_invariant_ops.py",
+        "sha256": "7dffb53f82571ac89a860cb324aada327060bf0c26dff6675083e43a0db11ad9"
+      },
+      "slime-ascend/slime/slime/backends/megatron_utils/model_provider.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/4layer_1130/kda_slots_1201/src/slime-ascend/slime/slime/backends/megatron_utils/model_provider.py",
+        "sha256": "4e1cb9c99ea9327c5f09ccfe289bf3960c1705a53f1dbe5e1571ec8cec3dfba7"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/__init__.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/autograd.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/autograd.py",
+        "sha256": "868ade94e9772d083e0684305d39ef5abb7fd881ea8496ad6d06f1d3ee5f72ba"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/ep16.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/4layer_1130/kda_slots_1201/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/ep16.py",
+        "sha256": "6280719dcd9b8675e132f79f4a225c8772be74b17e421ff42698040531135423"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/ep16_local.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/ep16_local.py",
+        "sha256": "64faaa27a266317ca4636480a2b65b2e252399830bf5f8f8fd768edbebdc3ba5"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/final_mean.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/final_mean.py",
+        "sha256": "7eb48be31a88f424d83c069c06aaa611ac62c01f7dbeacb157860fd7bef0799c"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/kda.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/kda.py",
+        "sha256": "ec606b3d35394f95f4bdc8fb5e4cfc19d6fd1820d2f9c8004b94c940f5cc3371"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/kda_inputs.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/kda_inputs.py",
+        "sha256": "9e66ce188829442a9b0bd3e930a7cf8cf7d517afdb19eb62c881b9ba46b90ec6"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/lm_head.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/lm_head.py",
+        "sha256": "3ce4d3edd86407758c5f8fc1abf4ee21a76f56071e57b591c1830e5b023d3bf9"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/sparse_attention.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/sparse_attention.py",
+        "sha256": "af9a677d7574d43bf03a5adf7fc689ecc3cea22d7424464b7f85d9b7789a5bb1"
+      },
+      "sglang/python/sglang/srt/zero_mismatch/__init__.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/zero_mismatch/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "sglang/python/sglang/srt/zero_mismatch/indexer.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/zero_mismatch/indexer.py",
+        "sha256": "b143e8e5249e22c4c4d468aab47e5b0ea653efaa7bb6d5b83a9cb447b093ff5a"
+      },
+      "sglang/python/sglang/srt/zero_mismatch/kda_radix.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/zero_mismatch/kda_radix.py",
+        "sha256": "998a185c9c3d0b31ce98bd2998f51ed58ac12a9305221d0ab1fcf1428e21d0a9"
+      },
+      "sglang/python/sglang/srt/zero_mismatch/moe_layout.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/zero_mismatch/moe_layout.py",
+        "sha256": "7afab7c9667273b8ceb98660d3a657145c22e8d1b43a82a4d693b022f85258a7"
+      },
+      "sglang/python/sglang/srt/zero_mismatch/ordered_moe.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/zero_mismatch/ordered_moe.py",
+        "sha256": "554d8244b108fb88c32eadb1731b758bc67ab571bf76ab64989a83e70905e281"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/attention.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/4layer_1130/attention_refresh_1201_1721/arms/sim2_ab_sparse_paged/src/slime-ascend/slime/slime_plugins/models/glm5_next/attention.py",
+        "sha256": "783ef4f4c1d019cfd3a14c55d6b5d000dc21b67e0802011eda67e9e9807fe9e5"
+      }
+    },
+    "scripts": {
+      "launch_common.sh": "15d5e44defd13541931aaaf0924ecdf53ca392f88a43c8a2b135524a34d02799",
+      "model.sh": "e90c91312d4c550bd7d4cb908240639e25e5e5a8f04028af80b3a00111963f27",
+      "env.sh": "8d282d524ea09c1e3027c8669179fff0b763f274cd73dcf1fa5421da87a74fdf",
+      "run.sh": "16c6c9d173fe37f4d605571ba5abbfe46f15bfe1c1a7d339718f9541d66218ab"
+    }
+  },
+  "kda_serve_serial": {
+    "label": "kda_serve_serial",
+    "fixture": "/mnt/share/w00876333/glm5.3/4layer_1130/attention_refresh_1201_1721/arms/sim2_ab_kda_serve_serial",
+    "changes": [
+      "kda_serve"
+    ],
+    "files": {
+      "sglang/python/sglang/srt/hardware_backend/npu/batch_invariant_ops/npu_batch_invariant_ops.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/hardware_backend/npu/batch_invariant_ops/npu_batch_invariant_ops.py",
+        "sha256": "7dffb53f82571ac89a860cb324aada327060bf0c26dff6675083e43a0db11ad9"
+      },
+      "slime-ascend/slime/slime/backends/megatron_utils/model_provider.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/4layer_1130/kda_slots_1201/src/slime-ascend/slime/slime/backends/megatron_utils/model_provider.py",
+        "sha256": "4e1cb9c99ea9327c5f09ccfe289bf3960c1705a53f1dbe5e1571ec8cec3dfba7"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/__init__.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/autograd.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/autograd.py",
+        "sha256": "868ade94e9772d083e0684305d39ef5abb7fd881ea8496ad6d06f1d3ee5f72ba"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/ep16.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/4layer_1130/kda_slots_1201/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/ep16.py",
+        "sha256": "6280719dcd9b8675e132f79f4a225c8772be74b17e421ff42698040531135423"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/ep16_local.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/ep16_local.py",
+        "sha256": "64faaa27a266317ca4636480a2b65b2e252399830bf5f8f8fd768edbebdc3ba5"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/final_mean.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/final_mean.py",
+        "sha256": "7eb48be31a88f424d83c069c06aaa611ac62c01f7dbeacb157860fd7bef0799c"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/kda.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/kda.py",
+        "sha256": "ec606b3d35394f95f4bdc8fb5e4cfc19d6fd1820d2f9c8004b94c940f5cc3371"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/kda_inputs.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/kda_inputs.py",
+        "sha256": "9e66ce188829442a9b0bd3e930a7cf8cf7d517afdb19eb62c881b9ba46b90ec6"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/lm_head.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/lm_head.py",
+        "sha256": "3ce4d3edd86407758c5f8fc1abf4ee21a76f56071e57b591c1830e5b023d3bf9"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/sparse_attention.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/sparse_attention.py",
+        "sha256": "af9a677d7574d43bf03a5adf7fc689ecc3cea22d7424464b7f85d9b7789a5bb1"
+      },
+      "sglang/python/sglang/srt/zero_mismatch/__init__.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/zero_mismatch/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "sglang/python/sglang/srt/zero_mismatch/indexer.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/zero_mismatch/indexer.py",
+        "sha256": "b143e8e5249e22c4c4d468aab47e5b0ea653efaa7bb6d5b83a9cb447b093ff5a"
+      },
+      "sglang/python/sglang/srt/zero_mismatch/kda_radix.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/zero_mismatch/kda_radix.py",
+        "sha256": "998a185c9c3d0b31ce98bd2998f51ed58ac12a9305221d0ab1fcf1428e21d0a9"
+      },
+      "sglang/python/sglang/srt/zero_mismatch/moe_layout.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/zero_mismatch/moe_layout.py",
+        "sha256": "7afab7c9667273b8ceb98660d3a657145c22e8d1b43a82a4d693b022f85258a7"
+      },
+      "sglang/python/sglang/srt/zero_mismatch/ordered_moe.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/zero_mismatch/ordered_moe.py",
+        "sha256": "554d8244b108fb88c32eadb1731b758bc67ab571bf76ab64989a83e70905e281"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/attention.py": {
+        "realpath": "/mnt/share/l00804615/glm5.3flash_release/src/slime-ascend/slime/slime_plugins/models/glm5_next/attention.py",
+        "sha256": "1577af3e1bb99ded6c6486356f6b61cd0b6a63239f1e0f1de7393fb6c07bed68"
+      },
+      "sglang/python/sglang/srt/layers/attention/linear/kda_backend.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/sglang/python/sglang/srt/layers/attention/linear/kda_backend.py",
+        "sha256": "7cf11571c3ea12ed22fce8c1276c989b3db100ca5467ca6131ce3315eb9c8b98"
+      },
+      "sglang/python/sglang/srt/hardware_backend/npu/attention/ascend_kda_backend.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/hardware_backend/npu/attention/ascend_kda_backend.py",
+        "sha256": "0fcf1e5a4d71dffd7de91f61f669af2dfa56d83b06a3237dc5648cc4d6486ad5"
+      },
+      "sglang/python/sglang/srt/mem_cache/unified_radix_cache.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/mem_cache/unified_radix_cache.py",
+        "sha256": "af67848dbaf3983c9a00da655f6d7529380bb990142e4590319bb90db7ead73c"
+      },
+      "sglang/python/sglang/srt/mem_cache/unified_cache/components/mamba.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/mem_cache/unified_cache/components/mamba.py",
+        "sha256": "f8be156e4d6814529f0fbe5862d5901d3245da0c981d7edff5066ae508d0b420"
+      },
+      "sglang/python/sglang/kernels/ops/attention/fla/fused_norm_gate.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/kernels/ops/attention/fla/fused_norm_gate.py",
+        "sha256": "8b1d38fd8488d13fa19ac84e70531fc9dba031fabcedf01c0bf4a95372b0e7b8"
+      },
+      "sglang/python/sglang/kernels/ops/attention/linear/fused_sigmoid_gating_recurrent.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/kernels/ops/attention/linear/fused_sigmoid_gating_recurrent.py",
+        "sha256": "452cceaf95fb4ab6a0986d68c8aba3178788f6bd41c7382943cf73a30a721cfe"
+      }
+    },
+    "scripts": {
+      "launch_common.sh": "15d5e44defd13541931aaaf0924ecdf53ca392f88a43c8a2b135524a34d02799",
+      "model.sh": "e90c91312d4c550bd7d4cb908240639e25e5e5a8f04028af80b3a00111963f27",
+      "env.sh": "8d282d524ea09c1e3027c8669179fff0b763f274cd73dcf1fa5421da87a74fdf",
+      "run.sh": "b575128d4802d78db4a900610b9ed15af8313be4d78931ef4f161c19dfe77320"
+    }
+  },
+  "kda_serve_batched": {
+    "label": "kda_serve_batched",
+    "fixture": "/mnt/share/w00876333/glm5.3/4layer_1130/attention_refresh_1201_1721/arms/sim2_ab_kda_serve_batched",
+    "changes": [
+      "kda_serve"
+    ],
+    "files": {
+      "sglang/python/sglang/srt/hardware_backend/npu/batch_invariant_ops/npu_batch_invariant_ops.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/hardware_backend/npu/batch_invariant_ops/npu_batch_invariant_ops.py",
+        "sha256": "7dffb53f82571ac89a860cb324aada327060bf0c26dff6675083e43a0db11ad9"
+      },
+      "slime-ascend/slime/slime/backends/megatron_utils/model_provider.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/4layer_1130/kda_slots_1201/src/slime-ascend/slime/slime/backends/megatron_utils/model_provider.py",
+        "sha256": "4e1cb9c99ea9327c5f09ccfe289bf3960c1705a53f1dbe5e1571ec8cec3dfba7"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/__init__.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/autograd.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/autograd.py",
+        "sha256": "868ade94e9772d083e0684305d39ef5abb7fd881ea8496ad6d06f1d3ee5f72ba"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/ep16.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/4layer_1130/kda_slots_1201/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/ep16.py",
+        "sha256": "6280719dcd9b8675e132f79f4a225c8772be74b17e421ff42698040531135423"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/ep16_local.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/ep16_local.py",
+        "sha256": "64faaa27a266317ca4636480a2b65b2e252399830bf5f8f8fd768edbebdc3ba5"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/final_mean.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/final_mean.py",
+        "sha256": "7eb48be31a88f424d83c069c06aaa611ac62c01f7dbeacb157860fd7bef0799c"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/kda.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/kda.py",
+        "sha256": "ec606b3d35394f95f4bdc8fb5e4cfc19d6fd1820d2f9c8004b94c940f5cc3371"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/kda_inputs.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/kda_inputs.py",
+        "sha256": "9e66ce188829442a9b0bd3e930a7cf8cf7d517afdb19eb62c881b9ba46b90ec6"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/lm_head.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/lm_head.py",
+        "sha256": "3ce4d3edd86407758c5f8fc1abf4ee21a76f56071e57b591c1830e5b023d3bf9"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/sparse_attention.py": {
+        "realpath": "/mnt/share/w00876333/glm5.3/full_laryer_zero_mismatch_1126/src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/sparse_attention.py",
+        "sha256": "af9a677d7574d43bf03a5adf7fc689ecc3cea22d7424464b7f85d9b7789a5bb1"
+      },
+      "sglang/python/sglang/srt/zero_mismatch/__init__.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/zero_mismatch/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "sglang/python/sglang/srt/zero_mismatch/indexer.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/zero_mismatch/indexer.py",
+        "sha256": "b143e8e5249e22c4c4d468aab47e5b0ea653efaa7bb6d5b83a9cb447b093ff5a"
+      },
+      "sglang/python/sglang/srt/zero_mismatch/kda_radix.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/zero_mismatch/kda_radix.py",
+        "sha256": "998a185c9c3d0b31ce98bd2998f51ed58ac12a9305221d0ab1fcf1428e21d0a9"
+      },
+      "sglang/python/sglang/srt/zero_mismatch/moe_layout.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/zero_mismatch/moe_layout.py",
+        "sha256": "7afab7c9667273b8ceb98660d3a657145c22e8d1b43a82a4d693b022f85258a7"
+      },
+      "sglang/python/sglang/srt/zero_mismatch/ordered_moe.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/zero_mismatch/ordered_moe.py",
+        "sha256": "554d8244b108fb88c32eadb1731b758bc67ab571bf76ab64989a83e70905e281"
+      },
+      "slime-ascend/slime/slime_plugins/models/glm5_next/attention.py": {
+        "realpath": "/mnt/share/l00804615/glm5.3flash_release/src/slime-ascend/slime/slime_plugins/models/glm5_next/attention.py",
+        "sha256": "1577af3e1bb99ded6c6486356f6b61cd0b6a63239f1e0f1de7393fb6c07bed68"
+      },
+      "sglang/python/sglang/srt/layers/attention/linear/kda_backend.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/2d0e3ff13fc737da040ca8c739e733ca62b515a5/python/sglang/srt/layers/attention/linear/kda_backend.py",
+        "sha256": "bedf3469af0dee26ad732e45a600f743669b61a34c6705c2e595b4ded22febc4"
+      },
+      "sglang/python/sglang/srt/hardware_backend/npu/attention/ascend_kda_backend.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/hardware_backend/npu/attention/ascend_kda_backend.py",
+        "sha256": "0fcf1e5a4d71dffd7de91f61f669af2dfa56d83b06a3237dc5648cc4d6486ad5"
+      },
+      "sglang/python/sglang/srt/mem_cache/unified_radix_cache.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/mem_cache/unified_radix_cache.py",
+        "sha256": "af67848dbaf3983c9a00da655f6d7529380bb990142e4590319bb90db7ead73c"
+      },
+      "sglang/python/sglang/srt/mem_cache/unified_cache/components/mamba.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/srt/mem_cache/unified_cache/components/mamba.py",
+        "sha256": "f8be156e4d6814529f0fbe5862d5901d3245da0c981d7edff5066ae508d0b420"
+      },
+      "sglang/python/sglang/kernels/ops/attention/fla/fused_norm_gate.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/kernels/ops/attention/fla/fused_norm_gate.py",
+        "sha256": "8b1d38fd8488d13fa19ac84e70531fc9dba031fabcedf01c0bf4a95372b0e7b8"
+      },
+      "sglang/python/sglang/kernels/ops/attention/linear/fused_sigmoid_gating_recurrent.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/f3c0ec271749418b9307a2295a4769508856a358/python/sglang/kernels/ops/attention/linear/fused_sigmoid_gating_recurrent.py",
+        "sha256": "452cceaf95fb4ab6a0986d68c8aba3178788f6bd41c7382943cf73a30a721cfe"
+      },
+      "sglang/python/sglang/srt/layers/attention/linear/kda_slot_conv.py": {
+        "realpath": "/tmp/kda-tuning-1201-0/2d0e3ff13fc737da040ca8c739e733ca62b515a5/python/sglang/srt/layers/attention/linear/kda_slot_conv.py",
+        "sha256": "00d956fe16351bfb427af42e5edac8e666a4fdb9c42678cda51503c365443226"
+      }
+    },
+    "scripts": {
+      "launch_common.sh": "15d5e44defd13541931aaaf0924ecdf53ca392f88a43c8a2b135524a34d02799",
+      "model.sh": "e90c91312d4c550bd7d4cb908240639e25e5e5a8f04028af80b3a00111963f27",
+      "env.sh": "8d282d524ea09c1e3027c8669179fff0b763f274cd73dcf1fa5421da87a74fdf",
+      "run.sh": "b575128d4802d78db4a900610b9ed15af8313be4d78931ef4f161c19dfe77320"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arm": "native",
+  "argument_mismatches": {},
+  "diagnostics": {
+    "GLM53_STRICT_LAYER_TRACE": "0",
+    "GLM53_LAYER_TRACE": "0",
+    "GLM53_GRAPH_DECODE_TRACE": "0",
+    "GLM53_STRICT_LOSS_AUDIT": "0",
+    "GLM53_STRICT_ALL_SAMPLE_AUDIT": "0"
+  },
+  "configuration_pass": true,
+  "job": "20261118_085042_rack09os3_WN2wTY",
+  "server_config": {
+    "random_seed": 522,
+    "enable_deterministic_inference": false,
+    "sampling_backend": "pytorch",
+    "tp_size": 8,
+    "max_running_requests": 32,
+    "chunked_prefill_size": 1024,
+    "context_length": 4096
+  },
+  "receipt_coverage": {
+    "responses": 4152,
+    "round_counts": {
+      "0": 1384,
+      "1": 1384,
+      "2": 1384
+    },
+    "questions": 173
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "source": "/mnt/share/w00876333/glm5.3/20261124_dual_node_ep16/replay-cases.json",
+  "worker": "http://197.53.23.1:15000",
+  "complete": true,
+  "cases": {
+    "first": {
+      "target": {
+        "rollout_position": 0,
+        "sample_index": 0,
+        "response_position": 0,
+        "token_position": 136,
+        "token_id": 785,
+        "train_logprob": -1.1566152572631836,
+        "rollout_logprob": -1.2158249616622925,
+        "abs_diff": 0.05920970439910889
+      },
+      "next_token_from_original_prompt": {
+        "logprob": -1.4040762186050415,
+        "abs_diff_from_train": 0.2474609613418579,
+        "same_fp32_bits_as_train": false,
+        "abs_diff_from_rollout": 0.18825125694274902,
+        "same_fp32_bits_as_rollout": false,
+        "prompt_ids_verified": true
+      },
+      "teacher_forced_prefill": {
+        "logprob": -1.4040762186050415,
+        "abs_diff_from_train": 0.2474609613418579,
+        "same_fp32_bits_as_train": false,
+        "abs_diff_from_rollout": 0.18825125694274902,
+        "same_fp32_bits_as_rollout": false,
+        "prompt_ids_verified": true
+      }
+    },
+    "largest": {
+      "target": {
+        "rollout_position": 9,
+        "sample_index": 9,
+        "response_position": 337,
+        "token_position": 471,
+        "token_id": 8621,
+        "train_logprob": -5.7549309730529785,
+        "rollout_logprob": -2.697443962097168,
+        "abs_diff": 3.0574870109558105
+      },
+      "teacher_forced_prefill": {
+        "logprob": -3.0513179302215576,
+        "abs_diff_from_train": 2.703613042831421,
+        "same_fp32_bits_as_train": false,
+        "abs_diff_from_rollout": 0.35387396812438965,
+        "same_fp32_bits_as_rollout": false,
+        "prompt_ids_verified": true
+      }
+    }
+  },
+  "all_requests_verified": true
+}

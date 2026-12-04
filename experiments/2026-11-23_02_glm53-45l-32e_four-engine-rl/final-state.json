@@ -1,0 +1,57 @@
+{
+  "verified_at": "2026-11-23T16:40:12.221049+08:00",
+  "exit_code": 0,
+  "idle_npus": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "passed": true,
+  "optimizer_parameter_dtype": [
+    {
+      "step": 0,
+      "dtypes": [
+        "torch.bfloat16"
+      ],
+      "changed": 22876
+    },
+    {
+      "step": 1,
+      "dtypes": [
+        "torch.bfloat16"
+      ],
+      "changed": 22623
+    },
+    {
+      "step": 2,
+      "dtypes": [
+        "torch.bfloat16"
+      ],
+      "changed": 23853
+    }
+  ],
+  "cross_step_sampled_weight_continuity": [
+    {
+      "step": 1,
+      "matched": 64,
+      "total": 64
+    },
+    {
+      "step": 2,
+      "matched": 64,
+      "total": 64
+    }
+  ],
+  "completed_samples": 384,
+  "valid_tokens": 727902,
+  "post_update_test_tokens": 491599,
+  "original_weights_metadata_unchanged": true,
+  "weight_sync_count": 4,
+  "hundred_or_thousand_step_training_restarted": false,
+  "hourly_monitor_enabled": false
+}

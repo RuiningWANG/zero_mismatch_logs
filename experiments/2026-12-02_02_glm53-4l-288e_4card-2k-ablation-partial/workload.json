@@ -1,0 +1,39 @@
+{
+  "source": "/mnt/share/l00804615/datasets/geo3k_imgurl/train.jsonl",
+  "source_sha256": "b03dbf271c09422b649caa86353eddb86cf76440cf1609bc1719d4acc88cbaa1",
+  "source_rows": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "subset_path": "/mnt/share/w00876333/glm5.3/4layer_1130/module_ablation_1202/geo3k-first16.jsonl",
+  "subset_sha256": "6597f6c629080bba455cf629f67b0e5097e1c306f624f38c8e86e50b272278b2",
+  "prompts_per_step": 16,
+  "samples_per_prompt": 8,
+  "global_batch_size": 128,
+  "responses_per_step": 128,
+  "response_tokens": 2048,
+  "output_tokens_per_step": 262144,
+  "warmup_steps": [
+    0,
+    1
+  ],
+  "measured_steps": [
+    2,
+    3,
+    4
+  ]
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "path": "GLM5.3-flash以小验大训推一致性.md",
+    "sha256": "0e3f39c1713c7a49b12b5fa9abd98811eb77dca006884da00fad1d0775bc7b2c",
+    "bytes": 13574,
+    "kind": "报告",
+    "source_sha256": "0e20fc5d6891d8e2bb5418041732c395c5d0de5029bdc98f31971350e9f2e246",
+    "redactions": {
+      "node_address": 1
+    }
+  },
+  {
+    "path": "PERFORMANCE_REPORT.md",
+    "sha256": "6148c6d0e2535f8e9d67bd897f054f4da8bee8e58be7a0c761f2c0ad808128c6",
+    "bytes": 35364,
+    "kind": "报告",
+    "source_sha256": "54a62581316a2699c16b4866f016451d8db04eb41f5bba3200033fb33a121b98",
+    "redactions": {
+      "node_address": 2
+    }
+  },
+  {
+    "path": "logs/01-早期首轮-两项未修复.log",
+    "sha256": "38bcdd47e9b47f3bf11fe7d427d29d4c31ca7aeb50b52fb9ce8beb60182cc97f",
+    "bytes": 502974,
+    "kind": "原始日志",
+    "source_sha256": "38bcdd47e9b47f3bf11fe7d427d29d4c31ca7aeb50b52fb9ce8beb60182cc97f"
+  },
+  {
+    "path": "logs/02-达成前-64token-仅ViT对齐.log",
+    "sha256": "56c87c9b3536e5ecc681fc73b3fe61fc9b46b89fa68521d1a8b114ac3286695a",
+    "bytes": 671845,
+    "kind": "原始日志",
+    "source_sha256": "56c87c9b3536e5ecc681fc73b3fe61fc9b46b89fa68521d1a8b114ac3286695a"
+  },
+  {
+    "path": "logs/03-达成后-64token.log",
+    "sha256": "48837a14406b53dc476dad40861086ec1089d0dd13b9231b5291692f26b74032",
+    "bytes": 660389,
+    "kind": "原始日志",
+    "source_sha256": "48837a14406b53dc476dad40861086ec1089d0dd13b9231b5291692f26b74032"
+  },
+  {
+    "path": "logs/04-达成后-256token.log",
+    "sha256": "0f04d3a15d2d49858778c7d74fcc539158dcde358b628c06cf3ba05f7ae546c0",
+    "bytes": 794658,
+    "kind": "原始日志",
+    "source_sha256": "0f04d3a15d2d49858778c7d74fcc539158dcde358b628c06cf3ba05f7ae546c0"
+  }
+]

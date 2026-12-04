@@ -1,0 +1,264 @@
+[
+  {
+    "path": "Geo3K小样本精度与零奖励归因.md",
+    "sha256": "d5b172ff17f70bd09ea3433eed30a8a2653fd885614044cd9c8d9f693d14d07d",
+    "bytes": 7628,
+    "kind": "报告",
+    "source_sha256": "e2d346ff73b1d6afac7a0abff7f448d0f70cee3fd1ef902b89f5153dcd91cbf5",
+    "redactions": {
+      "node_address": 1
+    }
+  },
+  {
+    "path": "aligned/greedy-1.json",
+    "sha256": "4bdf735af266d8f13bb0856fc8d4a5a0e1a92374945ef40b5bbbff458e2b6b74",
+    "bytes": 49895,
+    "kind": "结构化记录",
+    "source_sha256": "4bdf735af266d8f13bb0856fc8d4a5a0e1a92374945ef40b5bbbff458e2b6b74"
+  },
+  {
+    "path": "aligned/greedy-19.json",
+    "sha256": "f50d9330625af58ace8bf3b8960edd161b9ff0998c2c37c871f085fe1c04ecdc",
+    "bytes": 49975,
+    "kind": "结构化记录",
+    "source_sha256": "f50d9330625af58ace8bf3b8960edd161b9ff0998c2c37c871f085fe1c04ecdc"
+  },
+  {
+    "path": "aligned/greedy-34.json",
+    "sha256": "5367c3055bfab22573b7196c4449756e3c4b46f2927b7cd759557140f28330b4",
+    "bytes": 50109,
+    "kind": "结构化记录",
+    "source_sha256": "5367c3055bfab22573b7196c4449756e3c4b46f2927b7cd759557140f28330b4"
+  },
+  {
+    "path": "aligned/launch.json",
+    "sha256": "0a6f0e04eff35b7e9713e93c124825379821583aa8b77a1363d06c6f31dfb80c",
+    "bytes": 2561,
+    "kind": "结构化记录",
+    "source_sha256": "0a6f0e04eff35b7e9713e93c124825379821583aa8b77a1363d06c6f31dfb80c"
+  },
+  {
+    "path": "aligned/sample-1.json",
+    "sha256": "09dd4894482f4cf200bcdfdec70315a5102f57c8e82e4936c5d23ed2670bb658",
+    "bytes": 1056844,
+    "kind": "结构化记录",
+    "source_sha256": "09dd4894482f4cf200bcdfdec70315a5102f57c8e82e4936c5d23ed2670bb658"
+  },
+  {
+    "path": "aligned/sample-19.json",
+    "sha256": "72e933c633d24a68d4789ede229a626e1cb07575a64b8866c35d37f75fc8f7dc",
+    "bytes": 1058080,
+    "kind": "结构化记录",
+    "source_sha256": "72e933c633d24a68d4789ede229a626e1cb07575a64b8866c35d37f75fc8f7dc"
+  },
+  {
+    "path": "aligned/sample-34.json",
+    "sha256": "62efe1579aa4a621ea19668adaead1b37a40874a3f5fc42e29bb9e589d3e3a90",
+    "bytes": 1056603,
+    "kind": "结构化记录",
+    "source_sha256": "62efe1579aa4a621ea19668adaead1b37a40874a3f5fc42e29bb9e589d3e3a90"
+  },
+  {
+    "path": "aligned/server-info.json",
+    "sha256": "f3bc59854ee9dde9814a8c10acdc5b28f0fbfc12bcbb0b90d09509830a58128e",
+    "bytes": 61864,
+    "kind": "结构化记录",
+    "source_sha256": "f3bc59854ee9dde9814a8c10acdc5b28f0fbfc12bcbb0b90d09509830a58128e"
+  },
+  {
+    "path": "aligned/status.json",
+    "sha256": "c3a4ad9c0f3106622e2e2075778e36d6a33b8bd1ef979fcd29aeacb6e6d28518",
+    "bytes": 16,
+    "kind": "结构化记录",
+    "source_sha256": "c3a4ad9c0f3106622e2e2075778e36d6a33b8bd1ef979fcd29aeacb6e6d28518"
+  },
+  {
+    "path": "aligned/teacher-1.json",
+    "sha256": "9fa39dd5683902e0b9f88f4182ba5ea9fcb6a4c44b4c103a7353f7a7f6ec327b",
+    "bytes": 9788,
+    "kind": "结构化记录",
+    "source_sha256": "9fa39dd5683902e0b9f88f4182ba5ea9fcb6a4c44b4c103a7353f7a7f6ec327b"
+  },
+  {
+    "path": "aligned/teacher-19.json",
+    "sha256": "e53f197cc7a83adb2228f27a35bbd5f3cf31196c8ad1ba103208cb400cb93085",
+    "bytes": 16964,
+    "kind": "结构化记录",
+    "source_sha256": "e53f197cc7a83adb2228f27a35bbd5f3cf31196c8ad1ba103208cb400cb93085"
+  },
+  {
+    "path": "aligned/teacher-34.json",
+    "sha256": "57573b8f4050c17865f21bd92d9ca3194f4f791a0c56b561870c992557dc68da",
+    "bytes": 13788,
+    "kind": "结构化记录",
+    "source_sha256": "57573b8f4050c17865f21bd92d9ca3194f4f791a0c56b561870c992557dc68da"
+  },
+  {
+    "path": "analysis.py",
+    "sha256": "26a2a293fb602ce827f8e950100687db95e234dace0c6c9fcc247d0a48e55308",
+    "bytes": 2924,
+    "kind": "实验工具",
+    "source_sha256": "26a2a293fb602ce827f8e950100687db95e234dace0c6c9fcc247d0a48e55308"
+  },
+  {
+    "path": "comparison.json",
+    "sha256": "ff105ed7abf28a8ee2c68dfd3516e2b71d499c00531ec0051d3b50b4bff63312",
+    "bytes": 14138,
+    "kind": "结构化记录",
+    "source_sha256": "ff105ed7abf28a8ee2c68dfd3516e2b71d499c00531ec0051d3b50b4bff63312"
+  },
+  {
+    "path": "control.py",
+    "sha256": "3cc7afd237c5f9592983dcfcee543e2ad847fa36b63672ad1383850db520e563",
+    "bytes": 3848,
+    "kind": "实验工具",
+    "source_sha256": "3cc7afd237c5f9592983dcfcee543e2ad847fa36b63672ad1383850db520e563"
+  },
+  {
+    "path": "final-receipt.json",
+    "sha256": "87535c264a5b2441ea06e5deddc2156f02235a8360b1002999215e5a1de23f30",
+    "bytes": 1713,
+    "kind": "结构化记录",
+    "source_sha256": "87535c264a5b2441ea06e5deddc2156f02235a8360b1002999215e5a1de23f30"
+  },
+  {
+    "path": "mapping.py",
+    "sha256": "c99e692efa41fee2343c438aaf8af88c79678fd6f0724b3df678a6269f07c2cf",
+    "bytes": 2228,
+    "kind": "实验工具",
+    "source_sha256": "c99e692efa41fee2343c438aaf8af88c79678fd6f0724b3df678a6269f07c2cf"
+  },
+  {
+    "path": "native/greedy-1.json",
+    "sha256": "2f6d39896e3411f9b509aeb7e34b309d14d5177d14aac903d65ed1ec051daa72",
+    "bytes": 49984,
+    "kind": "结构化记录",
+    "source_sha256": "2f6d39896e3411f9b509aeb7e34b309d14d5177d14aac903d65ed1ec051daa72"
+  },
+  {
+    "path": "native/greedy-19.json",
+    "sha256": "483eb8da615631e1faf50e25d8857269d75053b969cb097fb977381ee2ea621a",
+    "bytes": 50037,
+    "kind": "结构化记录",
+    "source_sha256": "483eb8da615631e1faf50e25d8857269d75053b969cb097fb977381ee2ea621a"
+  },
+  {
+    "path": "native/greedy-34.json",
+    "sha256": "b01a5952c2c719af303f8d50ff7d5e60a341e386cb88b6fcb2cdde16432bf994",
+    "bytes": 50175,
+    "kind": "结构化记录",
+    "source_sha256": "b01a5952c2c719af303f8d50ff7d5e60a341e386cb88b6fcb2cdde16432bf994"
+  },
+  {
+    "path": "native/launch.json",
+    "sha256": "463a6abf18feb305ed508f0162fc01f8398512a7a634ba47f18d70efbe75a0b5",
+    "bytes": 1921,
+    "kind": "结构化记录",
+    "source_sha256": "463a6abf18feb305ed508f0162fc01f8398512a7a634ba47f18d70efbe75a0b5"
+  },
+  {
+    "path": "native/sample-1.json",
+    "sha256": "641037834eae1328b926f678ad6f20566a756477f90ec70a1ee6a58541ea4963",
+    "bytes": 1041421,
+    "kind": "结构化记录",
+    "source_sha256": "641037834eae1328b926f678ad6f20566a756477f90ec70a1ee6a58541ea4963"
+  },
+  {
+    "path": "native/sample-19.json",
+    "sha256": "dd58e13650a36212933c285fb225164d9f85edd92cd90db01d4e48c832c7cd66",
+    "bytes": 1038274,
+    "kind": "结构化记录",
+    "source_sha256": "dd58e13650a36212933c285fb225164d9f85edd92cd90db01d4e48c832c7cd66"
+  },
+  {
+    "path": "native/sample-34.json",
+    "sha256": "3a743e2e88a6ece5032bf51073dd220da30d1c379527904ce3c357f876491dd3",
+    "bytes": 1045047,
+    "kind": "结构化记录",
+    "source_sha256": "3a743e2e88a6ece5032bf51073dd220da30d1c379527904ce3c357f876491dd3"
+  },
+  {
+    "path": "native/server-info.json",
+    "sha256": "f1b02bf5cb2037465240ebb54aa80445350a18bfe0f8f08a72bb1ed06a2b07a4",
+    "bytes": 61866,
+    "kind": "结构化记录",
+    "source_sha256": "f1b02bf5cb2037465240ebb54aa80445350a18bfe0f8f08a72bb1ed06a2b07a4"
+  },
+  {
+    "path": "native/status.json",
+    "sha256": "c3a4ad9c0f3106622e2e2075778e36d6a33b8bd1ef979fcd29aeacb6e6d28518",
+    "bytes": 16,
+    "kind": "结构化记录",
+    "source_sha256": "c3a4ad9c0f3106622e2e2075778e36d6a33b8bd1ef979fcd29aeacb6e6d28518"
+  },
+  {
+    "path": "native/teacher-1.json",
+    "sha256": "2797abd7af35d4008f99d039214eda0b045d9de3273673b2ffe4a54996e66abb",
+    "bytes": 9796,
+    "kind": "结构化记录",
+    "source_sha256": "2797abd7af35d4008f99d039214eda0b045d9de3273673b2ffe4a54996e66abb"
+  },
+  {
+    "path": "native/teacher-19.json",
+    "sha256": "80f80ceb2cd5f790c181baeb5f89d4654cc7709a45cb03cbe45e11e10ed9e84c",
+    "bytes": 16957,
+    "kind": "结构化记录",
+    "source_sha256": "80f80ceb2cd5f790c181baeb5f89d4654cc7709a45cb03cbe45e11e10ed9e84c"
+  },
+  {
+    "path": "native/teacher-34.json",
+    "sha256": "a37d68a5bd77a338c4ad1ad82fcc911ccfcaf75d1d4198eb5b28bd11a4655d6d",
+    "bytes": 13774,
+    "kind": "结构化记录",
+    "source_sha256": "a37d68a5bd77a338c4ad1ad82fcc911ccfcaf75d1d4198eb5b28bd11a4655d6d"
+  },
+  {
+    "path": "prepare.py",
+    "sha256": "401bce9672d4baa98ad56760db085d091992900135b916d70be2b5be35ec95cd",
+    "bytes": 1718,
+    "kind": "实验工具",
+    "source_sha256": "401bce9672d4baa98ad56760db085d091992900135b916d70be2b5be35ec95cd"
+  },
+  {
+    "path": "provenance.json",
+    "sha256": "ff11c607548e56663db60d2746c633fd139675eebbefcb8fe59618852a2c5385",
+    "bytes": 1443,
+    "kind": "结构化记录",
+    "source_sha256": "ff11c607548e56663db60d2746c633fd139675eebbefcb8fe59618852a2c5385"
+  },
+  {
+    "path": "router_counterfactual.py",
+    "sha256": "8b62221463e4ae5566cc1220255bd6597b1223ef90219c09936ed2b4d1bc58a1",
+    "bytes": 2889,
+    "kind": "实验工具",
+    "source_sha256": "8b62221463e4ae5566cc1220255bd6597b1223ef90219c09936ed2b4d1bc58a1"
+  },
+  {
+    "path": "server.py",
+    "sha256": "f8376df9d373e1115ddb8f5b8401ab5a174b04e8438cd9f93d5fb1177b97417c",
+    "bytes": 553,
+    "kind": "实验工具",
+    "source_sha256": "f8376df9d373e1115ddb8f5b8401ab5a174b04e8438cd9f93d5fb1177b97417c"
+  },
+  {
+    "path": "teacher.py",
+    "sha256": "e1702f9a865b7143d2a4a2ed108bda7638f36994152f0f036cf705592b612e05",
+    "bytes": 1608,
+    "kind": "实验工具",
+    "source_sha256": "e1702f9a865b7143d2a4a2ed108bda7638f36994152f0f036cf705592b612e05"
+  },
+  {
+    "path": "teacher_comparison.py",
+    "sha256": "23e64d8bdfeb298bb684285b44f187c005670ccd0e6dd67f53c7101f5b45ad0d",
+    "bytes": 1317,
+    "kind": "实验工具",
+    "source_sha256": "23e64d8bdfeb298bb684285b44f187c005670ccd0e6dd67f53c7101f5b45ad0d"
+  },
+  {
+    "path": "validate.py",
+    "sha256": "b7a36fe684beabb211270f3a023647f04bce021b7a4e20dee2883d9fd8e6bf89",
+    "bytes": 2144,
+    "kind": "实验工具",
+    "source_sha256": "b7a36fe684beabb211270f3a023647f04bce021b7a4e20dee2883d9fd8e6bf89"
+  }
+]

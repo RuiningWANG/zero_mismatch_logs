@@ -1,0 +1,58 @@
+[
+  {
+    "path": "final/command.sh",
+    "sha256": "fd415bee5cb4ed258db3bf8883dd2903835015e6073df7c43085ff0551dce758",
+    "bytes": 4695,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "fd415bee5cb4ed258db3bf8883dd2903835015e6073df7c43085ff0551dce758"
+  },
+  {
+    "path": "final/driver.log",
+    "sha256": "737ecdd9d9baf85e815f13a942961383d7142c68493e55e01e8d35f4946b1a55",
+    "bytes": 444275,
+    "kind": "原始日志",
+    "source_sha256": "737ecdd9d9baf85e815f13a942961383d7142c68493e55e01e8d35f4946b1a55"
+  },
+  {
+    "path": "native/command.sh",
+    "sha256": "3b51e6ae4879193de754ecf380f0879c85b8f5551a17829f8050a8eb4ef47a20",
+    "bytes": 4570,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "3b51e6ae4879193de754ecf380f0879c85b8f5551a17829f8050a8eb4ef47a20"
+  },
+  {
+    "path": "native/driver.log",
+    "sha256": "a205faeda30ec917c700bb08d18894bdf7378ab8781ec2b3c995135e72b27b84",
+    "bytes": 447085,
+    "kind": "原始日志",
+    "source_sha256": "a205faeda30ec917c700bb08d18894bdf7378ab8781ec2b3c995135e72b27b84"
+  },
+  {
+    "path": "sources.json",
+    "sha256": "942db14a2b108f7d06a5382ae23979ebcf5e59414e6e62f4cdb96844bdf5a204",
+    "bytes": 380,
+    "kind": "结构化记录",
+    "source_sha256": "942db14a2b108f7d06a5382ae23979ebcf5e59414e6e62f4cdb96844bdf5a204"
+  },
+  {
+    "path": "summary.json",
+    "sha256": "509771a23186fe28281bdbc9df0aaaa55f7226fcc36eede67b90944ffffea179",
+    "bytes": 37287,
+    "kind": "结构化记录",
+    "source_sha256": "509771a23186fe28281bdbc9df0aaaa55f7226fcc36eede67b90944ffffea179"
+  },
+  {
+    "path": "sync_sources.json",
+    "sha256": "a61cd89cd05dc102353e1e4d5eedb35f9c160b0557d3a7c48cd49b96b72527b8",
+    "bytes": 4666,
+    "kind": "结构化记录",
+    "source_sha256": "a61cd89cd05dc102353e1e4d5eedb35f9c160b0557d3a7c48cd49b96b72527b8"
+  },
+  {
+    "path": "预热三步性能复测.md",
+    "sha256": "77e5b806feef8c53bd60beb8c18ae39758fb1351530ece3751ed86f5f4b42f18",
+    "bytes": 4439,
+    "kind": "报告",
+    "source_sha256": "77e5b806feef8c53bd60beb8c18ae39758fb1351530ece3751ed86f5f4b42f18"
+  }
+]

@@ -1,0 +1,74 @@
+{
+  "beijing_time": "2026-11-23T12:18:09.758643+08:00",
+  "cases": [
+    {
+      "case": 1,
+      "input_sha256": "fd145b1238822f1842b3e0d891ac50539abf4ddfb4204b9d8050d9b75b029a8c",
+      "teacher_ids_identical": true,
+      "forced_input_length": 156,
+      "prompt_tokens": 148,
+      "image_tokens": 56
+    },
+    {
+      "case": 19,
+      "input_sha256": "25816fabda34b2a5fbddbd4530ddcbad369e540c1ce40b01b223131c4dc911f7",
+      "teacher_ids_identical": true,
+      "forced_input_length": 280,
+      "prompt_tokens": 272,
+      "image_tokens": 210
+    },
+    {
+      "case": 34,
+      "input_sha256": "bf46418e2f173b6d442c81a9e33236b38787fbf2905ebf40dfcd1a8c5c0d5e70",
+      "teacher_ids_identical": true,
+      "forced_input_length": 225,
+      "prompt_tokens": 215,
+      "image_tokens": 147
+    }
+  ],
+  "native": {
+    "model_path": "/mnt/weight/GLM-5.3-Flash-BF16-top32",
+    "tp_size": 2,
+    "dp_size": 2,
+    "ep_size": 2,
+    "context_length": 4096,
+    "kv_cache_dtype": "bfloat16",
+    "chunked_prefill_size": 256,
+    "random_seed": 522,
+    "enable_deterministic_inference": false,
+    "cuda_graph_bs_decode": [
+      1,
+      2,
+      4
+    ],
+    "sampling_backend": "pytorch"
+  },
+  "aligned": {
+    "model_path": "/mnt/weight/GLM-5.3-Flash-BF16-top32",
+    "tp_size": 2,
+    "dp_size": 2,
+    "ep_size": 2,
+    "context_length": 4096,
+    "kv_cache_dtype": "bfloat16",
+    "chunked_prefill_size": 256,
+    "random_seed": 522,
+    "enable_deterministic_inference": true,
+    "cuda_graph_bs_decode": [
+      1,
+      2,
+      4
+    ],
+    "sampling_backend": "pytorch"
+  },
+  "idle_npus": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "longrun_hourly_monitor_enabled": false
+}

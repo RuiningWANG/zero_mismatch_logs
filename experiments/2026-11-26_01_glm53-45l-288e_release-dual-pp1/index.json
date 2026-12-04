@@ -1,0 +1,89 @@
+[
+  {
+    "path": "GLM5.3-Flash双机模拟八机训推一致性报告1126.md",
+    "sha256": "3f763eb5ba369f7d5852228d673fd32e93c6bb5b9398303d98b3829c51e26af2",
+    "bytes": 20214,
+    "kind": "报告",
+    "source_sha256": "3f763eb5ba369f7d5852228d673fd32e93c6bb5b9398303d98b3829c51e26af2"
+  },
+  {
+    "path": "README.before.md",
+    "sha256": "b221248ba9dfaf508abe5e67054f9bfafc9f4ca79544f0419f42fee87503509a",
+    "bytes": 4237,
+    "kind": "报告",
+    "source_sha256": "b221248ba9dfaf508abe5e67054f9bfafc9f4ca79544f0419f42fee87503509a"
+  },
+  {
+    "path": "RESULT.json",
+    "sha256": "7dd47909304bcee76c1c45fa922d0175e4350c14d524f832e5df1eae6880b5ef",
+    "bytes": 805,
+    "kind": "结构化记录",
+    "source_sha256": "7dd47909304bcee76c1c45fa922d0175e4350c14d524f832e5df1eae6880b5ef"
+  },
+  {
+    "path": "command.sh",
+    "sha256": "d7401c6c3482c87257adc55a9d7d0430ab16915099cfcada9b94bf784644b466",
+    "bytes": 4803,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "d7401c6c3482c87257adc55a9d7d0430ab16915099cfcada9b94bf784644b466"
+  },
+  {
+    "path": "launch/args.sh",
+    "sha256": "38173c8632f6dee2107f267854d05994f7472c088943d263fec1c13408157e6b",
+    "bytes": 4247,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "38173c8632f6dee2107f267854d05994f7472c088943d263fec1c13408157e6b"
+  },
+  {
+    "path": "launch/launch_common.sh",
+    "sha256": "6feb6c93503c90914eb2573577865379d3c11f8a538e554c24f67b07a710f6ce",
+    "bytes": 13720,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "6feb6c93503c90914eb2573577865379d3c11f8a538e554c24f67b07a710f6ce"
+  },
+  {
+    "path": "launch/run.sh",
+    "sha256": "38e04a3194e20728db06117d5e3aec21a136b464d444f731b9042d73e5bdaa54",
+    "bytes": 824,
+    "kind": "启动脚本或实际命令",
+    "source_sha256": "38e04a3194e20728db06117d5e3aec21a136b464d444f731b9042d73e5bdaa54"
+  },
+  {
+    "path": "node23/ray/job-driver-glm53-full-20261126_vision_rope_e2e3_01.log",
+    "sha256": "db6fb6d47d10da7c7997b3052bf7a9f41d7516731145ef12aad28a870424d6f3",
+    "bytes": 635693,
+    "kind": "原始日志",
+    "source_sha256": "db6fb6d47d10da7c7997b3052bf7a9f41d7516731145ef12aad28a870424d6f3"
+  },
+  {
+    "path": "online-parity-comparison.json",
+    "sha256": "baa4c46ba3948593958d9e380894139db42f34c4a635c806c26beb63819ac0ec",
+    "bytes": 3710,
+    "kind": "结构化记录",
+    "source_sha256": "baa4c46ba3948593958d9e380894139db42f34c4a635c806c26beb63819ac0ec"
+  },
+  {
+    "path": "parity/online-parity-comparison.json",
+    "sha256": "baa4c46ba3948593958d9e380894139db42f34c4a635c806c26beb63819ac0ec",
+    "bytes": 3710,
+    "kind": "结构化记录",
+    "source_sha256": "baa4c46ba3948593958d9e380894139db42f34c4a635c806c26beb63819ac0ec"
+  },
+  {
+    "path": "step-summary.json",
+    "sha256": "b3a2eaa528a1b577ac611dc7fa575d3da947de85b0834066f6868abafff81b9c",
+    "bytes": 2085,
+    "kind": "结构化记录",
+    "source_sha256": "b3a2eaa528a1b577ac611dc7fa575d3da947de85b0834066f6868abafff81b9c"
+  },
+  {
+    "path": "三步在线训推一致性结论.md",
+    "sha256": "80b433555efc44036583369563fbd52310b596a1d62de4f7b9928481673f1765",
+    "bytes": 6720,
+    "kind": "报告",
+    "source_sha256": "3b1c48cbbb44d55874eaddf3e7e3bd5b7608d5a4cc0a1ae62ae6490c5c025e4e",
+    "redactions": {
+      "node_address": 2
+    }
+  }
+]
