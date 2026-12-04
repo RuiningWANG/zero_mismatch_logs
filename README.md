@@ -67,6 +67,24 @@
 | [12/03 · 双机在线验证](https://github.com/RuiningWANG/zero_mismatch_logs/tree/main/experiments/2026-12-03_03_glm53-45l-288e_dual-pp1-online-eval) | 45 层 288E，全量，仅更新 mHC 和 LM Head | 16 卡 · PP1/DP16/EP16 · 1×(TP16/ADP16/EP16) | 2,048/2,048/4,096 · RL 16×8=128，验证 200×8=1,600 | 验证在 1,246/1,600 条后停止，未出完整得分。训练 raw_reward 0.7421875、0.6796875 | 2/2 步 logpdiff=0，梯度范数 0.06411431、0.05075313 |
 | [12/03–04 · 八机五步正式复测](https://github.com/RuiningWANG/zero_mismatch_logs/tree/main/experiments/2026-12-03_04_glm53-45l-288e_8node-five-step) | 45 层 288E，全量 | 64 卡 · PP4/DP16/EP16 · 4×(TP16/ADP16/EP16) | 2,048 / 2,048 / 4,096 · 16×8=128 | 后四步 raw_reward 均值 0.654297 → 0.658203，独立评测未开启 | 一致版 5/5 步 logpdiff=0，原生后四步均值 0.005452 |
 
+## 模块消融结论
+
+四卡运行 4 层、288 专家模型，每条 Geo3K 回复固定生成 512 token。首轮各组单独启用对应模块的改动，取第 1–3 步 `perf/step_time` 均值，与同轮原生基线比较。正值表示整步变慢，负值表示整步变快。
+
+| 模块或归因项 | RL 整步耗时相对原生 |
+|---|---:|
+| 视觉编码器 ViT | -7.77% |
+| Attention | +49.89% |
+| FFN / MoE | -6.79% |
+| mHC 与残差 | -1.85% |
+| LM Head | -3.00% |
+| 采样与 logprob | -2.64% |
+| 跨模块交互及未独立归因的差额 | +27.49% |
+
+首轮 Attention 的整步耗时增幅最大。最后一行是完整一致版的整步增量减去六项独立消融增量之和，包含模块交互与运行波动。 [首轮消融记录](experiments/2026-11-30_01_glm53-4l-288e_4card-module-ablation/README.md)
+
+12 月 1 日复测中，采用优化后的 KDA 路径，Attention 整组相对该轮原生基线的整步耗时增加 **4.59%**。 [Attention 复测记录](experiments/2026-12-01_03_glm53-4l-288e_attention-ablation-recheck/README.md)
+
 ## 归档说明
 
 发布副本保留服务器路径，并把独立的 177.x.x.1 型节点地址写作 `**.x.x.**`，同类连字符主机标识保留中间两段。密码和凭据隐藏。各实验的文件清单分别记录原始和发布副本的 SHA-256。各目录的 `README.md` 列出当前可取得的日志、脚本、输出、图和报告。站点专用命令需结合实际机器地址和依赖路径使用。
