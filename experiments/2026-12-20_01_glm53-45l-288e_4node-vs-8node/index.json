@@ -1,0 +1,58 @@
+[
+  {
+    "path": "config.json",
+    "sha256": "caff93a8ed02a683742097a70dd29b429213c83a8762d56da37840b3971ede8f",
+    "bytes": 6253,
+    "kind": "训练和引擎配置摘录",
+    "source_sha256": "caff93a8ed02a683742097a70dd29b429213c83a8762d56da37840b3971ede8f"
+  },
+  {
+    "path": "gradient_probe.csv",
+    "sha256": "756e854d12a1d9748db931405fc018e0edf589432ca201775a4428efa9d1456b",
+    "bytes": 388,
+    "kind": "修复后 mHC 梯度探针",
+    "source_sha256": "756e854d12a1d9748db931405fc018e0edf589432ca201775a4428efa9d1456b"
+  },
+  {
+    "path": "length_samples.csv",
+    "sha256": "07ba5092425fd8752a4fc6ae04603b983160ed1e6eb6263b97f94c30dcc34db2",
+    "bytes": 424,
+    "kind": "配对样例的字符数",
+    "source_sha256": "07ba5092425fd8752a4fc6ae04603b983160ed1e6eb6263b97f94c30dcc34db2"
+  },
+  {
+    "path": "provenance.json",
+    "sha256": "9175846853fba334e78aaace232bd538b1a3258ad64a6bf3d5aa6a1291ac018a",
+    "bytes": 1403,
+    "kind": "输入指纹和作业标识",
+    "source_sha256": "9175846853fba334e78aaace232bd538b1a3258ad64a6bf3d5aa6a1291ac018a"
+  },
+  {
+    "path": "steps.csv",
+    "sha256": "463510ec1af95b905352a1f9d85a2d5a30f9c9657db2e71e12f8fd8d2da0687d",
+    "bytes": 11804,
+    "kind": "两版各 32 步的指标",
+    "source_sha256": "463510ec1af95b905352a1f9d85a2d5a30f9c9657db2e71e12f8fd8d2da0687d"
+  },
+  {
+    "path": "summary.json",
+    "sha256": "8bc2e33b48741d271735380571e75410794cea50237df8b2dbe9105913a7449d",
+    "bytes": 4257,
+    "kind": "计时与训练统计",
+    "source_sha256": "8bc2e33b48741d271735380571e75410794cea50237df8b2dbe9105913a7449d"
+  },
+  {
+    "path": "trends.png",
+    "sha256": "3db70671b0213b14b21c727fecdd162161a32f014e56c9674806fc8ff27259fc",
+    "bytes": 695538,
+    "kind": "训练曲线",
+    "source_sha256": "3db70671b0213b14b21c727fecdd162161a32f014e56c9674806fc8ff27259fc"
+  },
+  {
+    "path": "verify.py",
+    "sha256": "7b582d8b720e41c153d62fad4928764c1c916966ec5b2a9356a96317acf4a865",
+    "bytes": 6093,
+    "kind": "离线复算与原始日志核验",
+    "source_sha256": "7b582d8b720e41c153d62fad4928764c1c916966ec5b2a9356a96317acf4a865"
+  }
+]

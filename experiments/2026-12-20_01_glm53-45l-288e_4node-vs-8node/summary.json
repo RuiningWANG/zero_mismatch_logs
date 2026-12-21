@@ -1,0 +1,146 @@
+{
+  "save_seconds_by_step": {
+    "baseline_8n": {
+      "21": 1325.148080587387
+    },
+    "aligned_4n": {}
+  },
+  "steps_3_32": {
+    "n": 30,
+    "excluded_in_window": [],
+    "perf/step_time": {
+      "baseline_8n": 284.7819796403249,
+      "aligned_4n": 222.84834055105844,
+      "delta": -61.93363908926645,
+      "relative_percent": -21.747738100383895
+    },
+    "perf/rollout_time": {
+      "baseline_8n": 66.70544268290202,
+      "aligned_4n": 79.43595542907715,
+      "delta": 12.730512746175137,
+      "relative_percent": 19.08466870790775
+    },
+    "perf/actor_train_time": {
+      "baseline_8n": 121.5198340813319,
+      "aligned_4n": 100.05129017035166,
+      "delta": -21.46854391098023,
+      "relative_percent": -17.666699492538452
+    },
+    "perf/update_weights_time": {
+      "baseline_8n": 37.069140569369,
+      "aligned_4n": 30.389329695701598,
+      "delta": -6.6798108736674,
+      "relative_percent": -18.01986981912137
+    },
+    "rollout/response_len/mean": {
+      "baseline_8n": 1333.1661458333333,
+      "aligned_4n": 919.6625,
+      "delta": -413.5036458333333,
+      "relative_percent": -31.016662636213365
+    },
+    "rollout/truncated": {
+      "baseline_8n": 0.26901041666666664,
+      "aligned_4n": 0.18619791666666666,
+      "delta": -0.08281249999999998,
+      "relative_percent": -30.78412391093901
+    }
+  },
+  "steps_3_32_without_paired_saves": {
+    "n": 29,
+    "excluded_in_window": [
+      21
+    ],
+    "perf/step_time": {
+      "baseline_8n": 241.1360366673305,
+      "aligned_4n": 223.0380198708896,
+      "delta": -18.098016796440902,
+      "relative_percent": -7.505314032099153
+    },
+    "perf/rollout_time": {
+      "baseline_8n": 66.73963380682058,
+      "aligned_4n": 79.4417355225004,
+      "delta": 12.702101715679817,
+      "relative_percent": 19.03232156239627
+    },
+    "perf/actor_train_time": {
+      "baseline_8n": 122.07133568566421,
+      "aligned_4n": 99.99774416561785,
+      "delta": -22.073591520046364,
+      "relative_percent": -18.08253460655681
+    },
+    "perf/update_weights_time": {
+      "baseline_8n": 37.020608869092214,
+      "aligned_4n": 30.623656429093458,
+      "delta": -6.396952439998756,
+      "relative_percent": -17.279436063893172
+    },
+    "rollout/response_len/mean": {
+      "baseline_8n": 1329.2036637931035,
+      "aligned_4n": 922.7260237068965,
+      "delta": -406.477640086207,
+      "relative_percent": -30.580538645692222
+    },
+    "rollout/truncated": {
+      "baseline_8n": 0.2677801724137931,
+      "aligned_4n": 0.18723060344827586,
+      "delta": -0.08054956896551724,
+      "relative_percent": -30.080482897384307
+    }
+  },
+  "training_steps_1_32": {
+    "baseline_8n": {
+      "responses": 4096,
+      "correct": 2828,
+      "truncated": 1091,
+      "mean": {
+        "rollout/raw_reward": 0.6904296875,
+        "rollout/truncated": 0.266357421875,
+        "rollout/response_len/mean": 1322.429443359375,
+        "train/grad_norm": 0.17639370984397829,
+        "train/loss": -0.011752043181331828,
+        "train/train_rollout_logprob_abs_diff": 0.005660895447363146
+      },
+      "reward_by_8_steps": [
+        0.7021484375,
+        0.6474609375,
+        0.6533203125,
+        0.7587890625
+      ],
+      "grad_median": 0.16966187208890915,
+      "grad_max": 0.3357522785663605,
+      "grad_over_1_steps": 0,
+      "zero_grad_steps": [],
+      "exact_zero_logpdiff_steps": 0,
+      "logpdiff_max": 0.007199689745903015,
+      "mixed_groups": 187
+    },
+    "aligned_4n": {
+      "responses": 4096,
+      "correct": 3099,
+      "truncated": 770,
+      "mean": {
+        "rollout/raw_reward": 0.756591796875,
+        "rollout/truncated": 0.18798828125,
+        "rollout/response_len/mean": 937.3876953125,
+        "train/grad_norm": 0.268489706562832,
+        "train/loss": -0.013358267540752422,
+        "train/train_rollout_logprob_abs_diff": 0.0
+      },
+      "reward_by_8_steps": [
+        0.720703125,
+        0.7060546875,
+        0.7685546875,
+        0.8310546875
+      ],
+      "grad_median": 0.26458853483200073,
+      "grad_max": 0.5207505822181702,
+      "grad_over_1_steps": 0,
+      "zero_grad_steps": [
+        18
+      ],
+      "exact_zero_logpdiff_steps": 32,
+      "logpdiff_max": 0.0,
+      "mixed_groups": 175
+    }
+  }
+}

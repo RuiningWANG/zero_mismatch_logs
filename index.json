@@ -133,5 +133,10 @@
     "directory": "2026-12-03_04_glm53-45l-288e_8node-five-step",
     "title": "八机五步正式复测",
     "files": 32
+  },
+  {
+    "directory": "2026-12-20_01_glm53-45l-288e_4node-vs-8node",
+    "title": "全层八机基线与四机一致版 32 步对照及 KDA 门控反向修复",
+    "files": 8
   }
 ]

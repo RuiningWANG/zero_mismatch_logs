@@ -1,0 +1,28 @@
+{
+  "baseline_8n": {
+    "run_id": "g53_1220_native_07",
+    "driver_sha256": "fbaf6e824f8d1ba782bdbd8619ddc13b78cdd1852b56cb4838cb50d47f2fe031",
+    "launch_script_snapshot_sha256": "a7b915aa3d949f274a2d7b7f4a93734cc866024a28b1e30ef4478df07612e67b",
+    "reported_train_step": [
+      0,
+      31
+    ],
+    "sglang_pr_56222_head": "3081bfd53cbb4e42dfbb60b7c3019d5177d94f08",
+    "rollout/sglang_rollout.py": "bb3ca8a4e3009a975e790e0d57a45a75eae72894670e1d1537a37d0b53ad061b",
+    "data/data_source.py": "4b74011270c3c37d5ce4ede3ef6ff89a0a2d2398af4485ef54f4297c82d6074f"
+  },
+  "aligned_4n": {
+    "run_id": "g71_pp2_full_c",
+    "driver_sha256": "9944bcc36be6e28722785281901c861b0c76485b02891d6c25c848ca54ddedfb",
+    "launch_script_snapshot_sha256": "9e566d2e405eaa2057d8bfb9bf9952c128e440682191e8b97ca934069b67b80c",
+    "reported_train_step": [
+      0,
+      31
+    ],
+    "slime_plugins/models/glm5_next/zero_mismatch/kda.py": "45c6ed945c2752457f668bc13caeb3612cb53039865c7288441b29ea43d10627",
+    "launch_manifest_sha256": "63ba41a49bd68201ddd9378c67265aecb32e3087532679dae932d9c307e589dd",
+    "rollout/sglang_rollout.py": "079e1de333a3988fbd36d796171b4c17e0c6e0775eb011e5b1b1e8fdd25e9c38",
+    "data/data_source.py": "4b74011270c3c37d5ce4ede3ef6ff89a0a2d2398af4485ef54f4297c82d6074f"
+  },
+  "gradient_probe_source_sha256": "fd6a9ea08cd2f2d58c4a3afac90199de4245d40e8418f86794bd882c5344fd77"
+}
