@@ -1,0 +1,23 @@
+CHECK PASSED: 32 NPUs, TP/PP/CP/EP=1/2/1/16, DP=16, 288 experts, 120 shards, 2101 samples
+[glm53-4node] rank=0 node=node-0 master=node-0 interface=net0
+{"ready": true, "k": 0, "when": "2026-12-22T02:19:58+08:00"}
+{"runtime": "OK", "rank": 0}
+2026-12-22 02:20:18,603	INFO worker.py:1771 -- Connecting to existing Ray cluster at address: node-0:25040...
+2026-12-22 02:20:18,610	INFO worker.py:1942 -- Connected to Ray cluster. View the dashboard at <URL>
+Waiting for nodes: {'node-0': 8.0}
+All 4 nodes / 32 NPUs ready: {'node-2': 8.0, 'node-0': 8.0, 'node-3': 8.0, 'node-1': 8.0}
+2026-12-22 02:20:33,179	INFO cli.py:41 -- Job submission server address: <URL>
+2026-12-22 02:20:33,419	SUCC cli.py:65 -- ------------------------------------------------------
+2026-12-22 02:20:33,419	SUCC cli.py:66 -- Job 'glm53-full-g22_pytorch_01' submitted successfully
+2026-12-22 02:20:33,419	SUCC cli.py:67 -- ------------------------------------------------------
+2026-12-22 02:20:33,419	INFO cli.py:291 -- Next steps
+2026-12-22 02:20:33,419	INFO cli.py:292 -- Query the logs of the job:
+2026-12-22 02:20:33,419	INFO cli.py:294 -- ray job logs glm53-full-g22_pytorch_01
+2026-12-22 02:20:33,419	INFO cli.py:296 -- Query the status of the job:
+2026-12-22 02:20:33,419	INFO cli.py:298 -- ray job status glm53-full-g22_pytorch_01
+2026-12-22 02:20:33,419	INFO cli.py:300 -- Request the job to be stopped:
+2026-12-22 02:20:33,419	INFO cli.py:302 -- ray job stop glm53-full-g22_pytorch_01
+2026-12-22 02:20:33 glm53-full-g22_pytorch_01 PENDING
+2026-12-22 02:20:38 glm53-full-g22_pytorch_01 RUNNING
+2026-12-22 08:40:36 glm53-full-g22_pytorch_01 SUCCEEDED
+/site/experiment/pack_808ac9e166249ae3/scripts/pytorch/launch_common.sh: line 5: 3898164 Killed                  setsid "${ray_launcher[@]}" "${ray_args[@]}" > "$node_log/ray-start.log" 2>&1

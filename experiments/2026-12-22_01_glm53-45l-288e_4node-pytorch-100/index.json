@@ -1,0 +1,198 @@
+[
+  {
+    "path": "code-comparison.json",
+    "sha256": "d77c1c5bf0acaf7153885f45b345aa576dd67ef5cc89089bbacda6d0b4ecebbb",
+    "bytes": 4822,
+    "kind": "上一轮与实际运行的文件对照",
+    "source_sha256": "d77c1c5bf0acaf7153885f45b345aa576dd67ef5cc89089bbacda6d0b4ecebbb"
+  },
+  {
+    "path": "comparison/native-4n.csv",
+    "sha256": "ff234ef6063a4526feca3c39d041eacfc98b1cd82b4899ae3da0259fb367b314",
+    "bytes": 2162,
+    "kind": "历史对照逐步数值摘录",
+    "source_sha256": "5651801a247174e9870d6cc38c374460a600de4d92d296f98549c2f1fa69aeed"
+  },
+  {
+    "path": "comparison/native-8n.csv",
+    "sha256": "c34249a5115cc19b4f979e04dbe03e1c0b9ae66d972de9eb9409f05e24aeda4d",
+    "bytes": 11543,
+    "kind": "历史对照逐步数值摘录",
+    "source_sha256": "03527a2b9332f263f81dcf345870e188cc830b3f9a9e5d15c7629c983a422690"
+  },
+  {
+    "path": "launch/command.sh",
+    "sha256": "b3f4cb283d9f81373da8e45245d6981203311416e023b0300448aa4db3b2ddb4",
+    "bytes": 4924,
+    "kind": "Ray 作业入口，站点路径已参数化",
+    "source_sha256": "8f30fbae33a04b9bd675ea86a8184e33bade5a792633d01cc377b44ab5e278d9"
+  },
+  {
+    "path": "launch/devcheck.py",
+    "sha256": "70394bf2af6177fa345e2f5c530994b3f379decec3880ebccdf278675b468049",
+    "bytes": 3371,
+    "kind": "机时与节点检查快照",
+    "source_sha256": "70394bf2af6177fa345e2f5c530994b3f379decec3880ebccdf278675b468049"
+  },
+  {
+    "path": "launch/node.py",
+    "sha256": "0845e6bfa680fbeb9bd7746380f63d6ffdc759cee43c3f1ce46d932c249da95d",
+    "bytes": 15072,
+    "kind": "机时与节点检查快照",
+    "source_sha256": "ca54e99b04b975d5a5fc0b77898ed34ad13fd4b752fe0bbd45309253fe5024f5"
+  },
+  {
+    "path": "launch/ray/native-head-start.sh",
+    "sha256": "1a5a97dfcdb97108eb730b82e8784ac90b9d7d4724c46d4123f34a37973e884b",
+    "bytes": 746,
+    "kind": "启动脚本快照",
+    "source_sha256": "e347032f2b7dbb7fe51b19d646a2d20b3faa43dc5b5803717a8793eebece7efe"
+  },
+  {
+    "path": "launch/scripts/models/glm5.3-flash-300B.sh",
+    "sha256": "6dd09b5714f33c46fd67698c26e818d610052dde63a732b679005865e9d4e91a",
+    "bytes": 1268,
+    "kind": "启动脚本快照",
+    "source_sha256": "6dd09b5714f33c46fd67698c26e818d610052dde63a732b679005865e9d4e91a"
+  },
+  {
+    "path": "launch/scripts/pytorch/env.sh",
+    "sha256": "157a6955d3fc44ec5527bd6d0bb7c181da833743a149353c8c421da51d7120f4",
+    "bytes": 7037,
+    "kind": "启动脚本快照",
+    "source_sha256": "157a6955d3fc44ec5527bd6d0bb7c181da833743a149353c8c421da51d7120f4"
+  },
+  {
+    "path": "launch/scripts/pytorch/launch_common.sh",
+    "sha256": "f2bf685fed338c0ef86d79cafbdfe83698633145aa56b2f204c00fd81fa468f5",
+    "bytes": 17513,
+    "kind": "启动脚本快照",
+    "source_sha256": "c545d952d40f38071da82d49f19734a70310de0c2627a47e05d3667335423da7"
+  },
+  {
+    "path": "launch/scripts/pytorch/options.json",
+    "sha256": "95abe8495bd6d7a52cc423a4333f2b0b93e73ee58ed173269c8247024a50252f",
+    "bytes": 7050,
+    "kind": "预提交参数，已替换站点路径",
+    "source_sha256": "65b2f2a6d4d2cfb8a95503aa64d767fd0d300f591a682935721bd67c9d567d22"
+  },
+  {
+    "path": "launch/scripts/pytorch/run.sh",
+    "sha256": "836aff19ad69d51f7b4631bbccde54c83908a68651c2a7f52b02c4886b2add8e",
+    "bytes": 6988,
+    "kind": "启动脚本快照",
+    "source_sha256": "8994850c45c2dee43f565bc7d98ee1dcd4a0779329c254108e6628863079e616"
+  },
+  {
+    "path": "logs/actor.yaml",
+    "sha256": "c23acd5191d466153283db33475eb2288c7d9b35cbe7959f7ffaed191b93cacb",
+    "bytes": 131,
+    "kind": "Actor 的 PP2 缓冲区配置",
+    "source_sha256": "c23acd5191d466153283db33475eb2288c7d9b35cbe7959f7ffaed191b93cacb"
+  },
+  {
+    "path": "logs/driver.log",
+    "sha256": "19bd4ce634e5ad956ac2919b1185b5cdf8f1522ea55c2561c9f16c061e559050",
+    "bytes": 5384567,
+    "kind": "四机 100 步逐行脱敏日志",
+    "source_sha256": "cce9efa95c36354dcd28c52aa4ec46fd5da0f6029c021ef50de5bf25e6c1e15c"
+  },
+  {
+    "path": "logs/effective.json",
+    "sha256": "06266a3d38e2b4f40911c8a21a323987d4b6402fd887b96d7cdf90c511507854",
+    "bytes": 3964,
+    "kind": "训练与服务端运行时参数",
+    "source_sha256": "06266a3d38e2b4f40911c8a21a323987d4b6402fd887b96d7cdf90c511507854"
+  },
+  {
+    "path": "logs/node0-launcher.log",
+    "sha256": "5a2b884c08ec3a6c3428da2f213a30fefb045801f6542041f51d20798d3841f1",
+    "bytes": 1669,
+    "kind": "脱敏启动记录",
+    "source_sha256": "0c48b0ac0e2882920cb9c6f8bc0dd2b60bb480b25e942f9fc17d2e40f4e86359"
+  },
+  {
+    "path": "logs/node1-launcher.log",
+    "sha256": "616f16474a16f43c5a7d6c01d66a117087b3a7f3c6c42288e5bc3bc70bf0f2f5",
+    "bytes": 90,
+    "kind": "脱敏启动记录",
+    "source_sha256": "616f16474a16f43c5a7d6c01d66a117087b3a7f3c6c42288e5bc3bc70bf0f2f5"
+  },
+  {
+    "path": "logs/node2-launcher.log",
+    "sha256": "c71450791c9109a3637faa28cd13c5f51b30b48b5d988108d232a8f8f609371b",
+    "bytes": 90,
+    "kind": "脱敏启动记录",
+    "source_sha256": "c71450791c9109a3637faa28cd13c5f51b30b48b5d988108d232a8f8f609371b"
+  },
+  {
+    "path": "logs/node3-launcher.log",
+    "sha256": "4436791723c09da7edbcaf3dd9e9de1dce3f80d01e9ecfd11e6aa933fd2881fe",
+    "bytes": 90,
+    "kind": "脱敏启动记录",
+    "source_sha256": "4436791723c09da7edbcaf3dd9e9de1dce3f80d01e9ecfd11e6aa933fd2881fe"
+  },
+  {
+    "path": "logs/rank0.log",
+    "sha256": "99e4ef2f2a746dfce8b98eb4ffcf737b35a9976b04ff7713556c30c3da306f8c",
+    "bytes": 1821,
+    "kind": "脱敏启动记录",
+    "source_sha256": "698061b46a29aed2501772827e7f553abf66ea87f101f2606aacf82f2381ab20"
+  },
+  {
+    "path": "logs/rank1.log",
+    "sha256": "0b1e7c44d7536d637f770e3c106e66b457217f6e1d4f6710fe284446c84bd21c",
+    "bytes": 242,
+    "kind": "脱敏启动记录",
+    "source_sha256": "8cd8aa1e00c806b38280a394d0370cc66763cafd93b0a2cd3d99ffdf2a7c07ed"
+  },
+  {
+    "path": "logs/rank2.log",
+    "sha256": "cd5080d3b15aa09f081f612ca5eb1afc82458d972d465dc5ad03e42284053d05",
+    "bytes": 242,
+    "kind": "脱敏启动记录",
+    "source_sha256": "4686cd03d0866561a65be4d182f4c9b8757ce6025f38920f959eb311ce308409"
+  },
+  {
+    "path": "logs/rank3.log",
+    "sha256": "f836b0ce4bdeabc762dc3ae0e4929a29a65351ea168c4ed483fde05b6c70b89c",
+    "bytes": 242,
+    "kind": "脱敏启动记录",
+    "source_sha256": "47ee84925f9b1794dab250332108d080b02b0343c2bfa8b0a6dd35c12a52c344"
+  },
+  {
+    "path": "logs/steps.csv",
+    "sha256": "38f755c346308161856665c5c8d5c6e2a46fd65961929dcfcfb505929542237c",
+    "bytes": 36976,
+    "kind": "100 步精度及性能字段",
+    "source_sha256": "f0336990b984acc5781ceb830b6d055f99c1702cf64e2cac1b1b52b0efc3cd8f"
+  },
+  {
+    "path": "provenance.json",
+    "sha256": "24d3ce64a2f1d76445deaef5eba4a1c02ff9da7f157780f71b06596f18652c40",
+    "bytes": 7285,
+    "kind": "文件和代码指纹",
+    "source_sha256": "24d3ce64a2f1d76445deaef5eba4a1c02ff9da7f157780f71b06596f18652c40"
+  },
+  {
+    "path": "summary.json",
+    "sha256": "ca8c1a8b89bc98f8bcdaca0b58e567820459feefc33918ef3b2b89ef25195c8d",
+    "bytes": 25259,
+    "kind": "分窗口统计与变化率",
+    "source_sha256": "ca8c1a8b89bc98f8bcdaca0b58e567820459feefc33918ef3b2b89ef25195c8d"
+  },
+  {
+    "path": "trends.png",
+    "sha256": "16e8d12f761baf14ada502c13f467a84f55f89849bdbfe70523a63862f4016a8",
+    "bytes": 1561260,
+    "kind": "四机 100 步与八机 60 步的五项趋势及均值",
+    "source_sha256": "16e8d12f761baf14ada502c13f467a84f55f89849bdbfe70523a63862f4016a8"
+  },
+  {
+    "path": "verify.py",
+    "sha256": "0375206dae35c07d35a0381391b8703e66493cb027bea5c59cd63e1aa33d00c2",
+    "bytes": 6531,
+    "kind": "离线复算与文件校验",
+    "source_sha256": "0375206dae35c07d35a0381391b8703e66493cb027bea5c59cd63e1aa33d00c2"
+  }
+]

@@ -6,6 +6,8 @@
 
 [历次定位与验收](#checks) · [12/21 门控修复](#gate32) · [四机训练适配](#memory32) · [八机基线与四机最终一致版的 32 步对比](#results32)
 
+[12/22 四机自然采样 100 步](#results100) · [代码取舍](../experiments/2026-12-22_01_glm53-45l-288e_4node-pytorch-100/README.md#changes) · [日志与启动参数](../experiments/2026-12-22_01_glm53-45l-288e_4node-pytorch-100/README.md#launch)
+
 各节保留原实验的实现说明和源码链接。标有 **12/21 当前实现** 的段落记录本次变动。模型修复与四机资源适配分开列出。
 
 **2026-12-17 更新。** 当前全层实现以 12 月 16 日八机实跑的 `f16snap` 为准。推理侧把 KDA 的 FP32 历史按值维分块，预填充直接读写请求槽，保存中间快照时只计算一次前缀。训练侧在单层激活重算中复用 KDA、稀疏注意力和 MoE 的对齐前向结果，保留原生可微分支。八机五步和双机续训前 50 步的日志均为 **`logpdiff=0`**。[当前源码索引](#snapshot) · [运行配方](#recipe16) · [性能对比](#perf16)
@@ -37,6 +39,7 @@
 | 12/14–16 性能实验 | 四层用 16 题 × 8 条 × 固定 2,048 输出 token 做消融。八机全层按 EOS 自然结束，最多 2,048 token。两种负载分别统计。 |
 | 12/17 双机长跑 | 同一全层快照，训练 PP1 / DP16 / EP16，更新 mHC 混合参数与 LM Head，推理用一个双机引擎。本文固定分析前 50 步。 |
 | [12/20–21 全层对照](#results32) | 八机基线使用 PP4 和 4 个引擎，四机最终一致版使用 PP2 和 2 个引擎。训练指标取第 1–32 步，性能取第 3–32 步。 |
+| [12/22 全层 100 步](#results100) | 四机 PP2，PyTorch 自然采样。与同机原生 10 步及 12/20 八机基线 60 步分别比较。 |
 
 <details>
 <summary>代码版本、来源与术语</summary>
@@ -207,6 +210,8 @@ KDA（Kimi Delta Attention）为每个请求维护两类历史。短卷积保存
 ### 2.1 Q、K、V 的因果短卷积
 
 **训练对齐推理 · PD 输入。** 四点因果卷积只读取本通道的当前值和前三个值。训练把不同题目打包以后，题目之间仍有独立的历史边界。
+
+**12/22 四机实跑。** `kda_slot_conv.py` 删除未调用的 `pack_history`、`unpack_history` 和 `canonical_sequence`。剩余顶层函数和类的语法树与旧版一致。跨槽卷积、历史状态读写和补齐槽保护保留。训练门控反向和推理 KDA 后端的代码指纹未变。[文件核对](../experiments/2026-12-22_01_glm53-45l-288e_4node-pytorch-100/code-comparison.json)
 
 - **训练侧修改点**　原 `KimiDeltaAttention.forward` 分别做三次投影、三次训练短卷积，BF16 NPU 有 AscendC 路径。新 `project_and_convolve` 保留各自权重，把三个 `[B,T,C]` 投影沿通道拼成 `[B,T,3C]`，卷积权重按同一顺序拼接。按 `cu_seqlens` 切出每个请求后转为 `[B,3C,L]`，调服务侧 `causal_conv1d_fn_native`，最后拆回 Q、K、V 并还原头维。 [原训练前向][sl-old-attn] · [AscendC 短卷积][sl-old-conv] → [按序列拼拆][sl-kda-input]
 - **推理侧修改点**　原 Ascend 后端分别用预填充和解码模式调用原生因果卷积。对齐预填充进入带请求边界和历史信息的 NPU 路径，初版对齐解码逐槽准备四点窗口，再做逐通道卷积与 SiLU。当前 decode 合批处理独立窗口，符合条件的 2、4、8 槽使用步幅 4，见 [7.2](#p7-2)。 [原 Ascend 路径][sg-old-prefill] → [预填充卷积][sg-p-conv] · [逐槽解码][slot-old]
@@ -879,6 +884,8 @@ flowchart TB
 
 **最终配方选择 · 推理质量。** 语言头（LM Head）用最后隐藏状态乘词表权重生成 logits。排查答题精度时，试过全 FP32 以及固定分块 FP32 的投影候选。
 
+**12/22 四机实跑。** 清理未调用的 `glm53_zero_mismatch/fp32_head.py` 和 `zero_mismatch/lm_head.py` 两个实验文件。实跑继续使用 BF16 词表投影和 DP LM Head。
+
 - **训练侧修改点**　最终训练保留 BF16 语言头投影。取得完整词表 logits 后，再独立进行 5.3 的 FP32 评分。升精的位置位于评分边界。 [训练模型入口][sl-model] · [最终训练配方][fullreport]
 - **推理侧修改点**　最终继续用 BF16 `ParallelLMHead`。启用 DP LM Head 后，它隶属注意力 TP 组。本配方 Attention TP1，每条注意力通道持完整词表权重，计算本地 token 的完整 logits。两种 FP32 语言头候选均未通过独立质量验收。 [LM Head 构建][sg-lm-head] → [交给 logits processor][sg-lm-call] · [质量对照][quality-root]
 
@@ -923,6 +930,8 @@ flowchart TB
 **固定长度压测的评分约束。** 12/10 四层独立推理同时设置 `ignore_eos=true` 和 `min_new_tokens=2048` 时，即使回复 ID 相同，仍有 65,290 / 65,536 个位置的 FP32 分数与冻结 Actor 不同。保留 `ignore_eos`，移除生成长度下限后，全部 65,536 个位置位差为 0。对齐前应核对采样器与 Actor 的词表掩码。八机自然结束的实验不使用这一固定长度配方。
 
 **12/20–21 运行核对。** 两版均允许自然结束，关闭 `--use-rollout-logprobs`。原生版使用 `pytorch` 采样，一致版使用 `ascend`。一致版开启确定性推理后，Slime 按组内序号为每题的 8 个回答分配 42–49。此处记录实际生效的配置，采样种子逻辑沿用原实现。[采样路径与长度观察](../experiments/2026-12-20_01_glm53-45l-288e_4node-vs-8node/README.md#sampling)
+
+**12/22 四机实跑。** 普通请求不再按题重用 42–49，显式传入的 seed 保留。训练 seed 522、rollout seed 42 与推理确定性不变。采样后端设为 `pytorch`，Attention 后端仍为 `ascend`。温度 1、top-p 1、top-k −1 的普通无 seed 路径用原生概率抽样，并从缩放后的 FP32 logits 计算 BI log-softmax，避免从已舍入的概率反算。100 步均满足日志 logpdiff=0。[实际启动参数](../experiments/2026-12-22_01_glm53-45l-288e_4node-pytorch-100/launch/scripts/pytorch/options.json)
 
 *改前对照。*
 
@@ -1120,6 +1129,8 @@ flowchart TB
 | `hybrid_optimizer.py` | 沿用原 CPU 优化器搬运流程 | 对已裁剪的 FP32 梯度按原参数顺序分块搬运并复用暂存区，常规块上限 134,217,728 个元素（512 MiB）。单个超大参数单独处理 |
 | `env.sh` | 加载原 Megatron 目录 | 加载四机实验的独立 Megatron 目录，隔离上述内存改动 |
 | `optimizer.py`、`hybrid_optimizer.py` | 常规训练指标 | 额外打印 rank 0 的裁剪前主梯度范数以及暂存块信息，仅用于诊断 |
+
+**12/22 四机实跑。** 删除上述两处诊断打印。`optimizer.py` 仅移除裁剪前主梯度范数输出和对应的 rank 0 条件，`hybrid_optimizer.py` 仅移除暂存块输出。梯度池、梯度裁剪、分块暂存、参数 CPU 备份和常规 `train/grad_norm` 保留。[Actor 参数](../experiments/2026-12-22_01_glm53-45l-288e_4node-pytorch-100/logs/actor.yaml) · [代码对照](../experiments/2026-12-22_01_glm53-45l-288e_4node-pytorch-100/code-comparison.json)
 
 **12/20–21 保存与计时。** 八机基线在日志 ID 20 保存，设置了 `no_save_optim=True`。四机一致版在 32 步内无保存记录。统计时保留第 21 步，并另列两组同时剔除这一步的均值。[计时结果](#perf32)
 
@@ -1417,6 +1428,8 @@ flowchart LR
 
 **推理侧修改点。** 三处改动减少相同计算因运行时长度不同产生的内核变体。分配器把长度上界至少设为 2,048，实际读写保留长度掩码。递推核对 `T`、有序求和核对 `width` 使用 `do_not_specialize`。源 rank 数仍为编译期常量。单独推理测试中，三个内核的缓存条目从 23 个降到 4 个，新形状首次执行平均 9.468 → 4.053 s，重复形状 2.535 → 2.555 s。收益主要出现在新形状首次执行时。
 
+**12/22 四机实跑。** `allocator_npu.py` 继续复用短扩展编译规格。原 Triton 分支只在 `GLM53_ZERO_MISMATCH=1`、页长为 512、实际新增长度为 1–2,047 时才把编译上界改为 2,048，其余配置走普通上界。此改动不增加实际分配长度。实跑没有单独测量该项节省的时间。
+
 **两端归约边界。** 小批量融合仅覆盖 [4.6](#p4-6) 中交换后的本地累加。模拟 16 个来源、每 rank 8 行、隐藏维 4,096 时，设备中位数从 34.92 降至 2.27 μs。8 组形状共 5,898,240 个 BF16 输出逐位相同。该时间不含通信，训练大块归约也未采用此核。
 
 <a id="snapshot"></a>
@@ -1488,6 +1501,7 @@ flowchart LR
 | 12/16 八机 `f16snap` | 45 层、288 专家，PP4，原生含 PR #56222 | 一致版 5/5 步 `train/train_rollout_logprob_abs_diff=0`，梯度范数均非零。原生范围 0.004866–0.006097。见[八机对比](#perf16)。 |
 | 12/17 双机 `f16snap` | PP1，仅更新 mHC 混合参数与 LM Head | 首段 1–18 步，恢复后续接 19–50 步。按日志 ID 0–49 计，50/50 步差值为 0，梯度范数均非零。 |
 | [12/20–21 全层对照](#results32) | 八机基线 PP4，四机最终一致版 PP2 | 各取前 32 步，在线 reward 分别为 69.04% 和 75.66%。四机一致版 32/32 步日志 logpdiff=0。 |
+| [12/22 全层在线训练](#results100) | 四机 PP2，原生 10 步、一致版 100 步 | 同机前 10 步训练奖励 72.11% 与 70.63%。一致版全程奖励 82.36%，100/100 步 logpdiff=0。 |
 
 11 月独立推理精度采用同一批 601 题及相同评分规则。原生 **455/601（75.7072%）**，当时的一致版 **454/601（75.5408%）**，差 **−0.1664 个百分点**，在预设的 1 个百分点容差内。双机固定轨迹定位、八机在线 logprob、独立答题得分分别验证算术边界、真实权重更新和模型答题能力。[质量原件][quality] · [完整八机 driver][three-log]
 
@@ -1625,6 +1639,22 @@ flowchart LR
 基线第 21 步保存 checkpoint 用了 1,325.148 秒。两版同时剔除该步时，29 步均值分别为 241.136 和 223.038 秒，变化为 −7.51%。训练 PP、推理引擎数、输出长度与梯度搬运均有差异，不能单独归因于一致性代码。[性能口径和完整分项](../experiments/2026-12-20_01_glm53-45l-288e_4node-vs-8node/README.md#performance)
 
 [逐步数据](../experiments/2026-12-20_01_glm53-45l-288e_4node-vs-8node/steps.csv) · [离线复算](../experiments/2026-12-20_01_glm53-45l-288e_4node-vs-8node/README.md#verify) · [历史技术记录](https://github.com/RuiningWANG/zero_mismatch_logs/blob/75137d3c1976d98c8f79a1d355085a798dc63f49/docs/glm53-flash-zero-mismatch.md#checks) · [返回首页](../README.md)
+
+<a id="results100"></a>
+
+### 8.6 12/22 四机自然采样 100 步
+
+一致版采用 `pack_808ac9e166249ae3`。训练 PP2（23+22 层）、DP16、EP16，推理为两套 16 卡引擎。训练 KDA 前向和反向头分块显式设置为 1 和 64。保留 NPU 确定性等级 3、EP16 固定顺序规约和门控反向修复。只合入已核对的清理项，未整体切换到清理候选 D。
+
+| 统计范围 | RL 整步（秒） | Rollout（秒） | Actor（秒） | 训练奖励 | logpdiff=0 |
+|---|---:|---:|---:|---:|---:|
+| 同机原生，第 1–10 步 | 370.127 | 96.712 | 209.488 | 72.11% | 0/10 |
+| 四机一致，第 1–10 步 | 376.449 | 91.605 | 225.814 | 70.63% | 10/10 |
+| 四机一致，第 1–100 步 | 207.171 | 74.182 | 94.570 | 82.36% | 100/100 |
+
+同机第 6–10 步实测 `perf/step_time` 从 250.006 降至 229.092 秒（−8.37%）。同时去掉第 9 步后变为 +3.49%。该窗口 Rollout 耗时 +13.41%，输出量 +15.32%。与八机基线前 60 步对照时，还需考虑拓扑和保存差异。本次未运行独立验证集，未按单项拆分清理收益。
+
+[分窗口性能](../experiments/2026-12-22_01_glm53-45l-288e_4node-pytorch-100/README.md#performance) · [精度口径](../experiments/2026-12-22_01_glm53-45l-288e_4node-pytorch-100/README.md#quality) · [五项趋势](../experiments/2026-12-22_01_glm53-45l-288e_4node-pytorch-100/trends.png) · [启动脚本](../experiments/2026-12-22_01_glm53-45l-288e_4node-pytorch-100/launch/scripts/pytorch/run.sh) · [脱敏主日志](../experiments/2026-12-22_01_glm53-45l-288e_4node-pytorch-100/logs/driver.log)
 
 [audit]: <../experiments/2026-11-27_02_glm53-45l-288e_8node-online-aligned/verification/strict-token-comparison.json>
 [trainsteps]: <../experiments/2026-11-27_02_glm53-45l-288e_8node-online-aligned/step-summary.json>

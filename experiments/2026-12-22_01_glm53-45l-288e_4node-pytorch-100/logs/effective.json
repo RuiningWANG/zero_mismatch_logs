@@ -1,0 +1,156 @@
+{
+  "driver": {
+    "actor_num_gpus_per_node": "8",
+    "actor_num_nodes": "4",
+    "adam_beta1": "0.9",
+    "adam_beta2": "0.98",
+    "adam_eps": "1e-08",
+    "advantage_estimator": "grpo",
+    "bf16": "True",
+    "check_weight_update_equal": "False",
+    "clip_grad": "1.0",
+    "context_parallel_size": "1",
+    "debug_rollout_only": "False",
+    "debug_train_only": "False",
+    "decoder_first_pipeline_num_layers": "23",
+    "decoder_last_pipeline_num_layers": "None",
+    "eval_interval": "None",
+    "expert_model_parallel_size": "16",
+    "expert_tensor_parallel_size": "1",
+    "finetune": "True",
+    "freeze_indexer": "True",
+    "freeze_params_name_list": "['model.visual.*']",
+    "global_batch_size": "128",
+    "input_key": "problem",
+    "label_key": "answer",
+    "lr": "1e-06",
+    "lr_decay_style": "constant",
+    "lr_warmup_iters": "0",
+    "max_tokens_per_gpu": "4096",
+    "micro_batch_size": "1",
+    "n_samples_per_prompt": "8",
+    "num_experts": "288",
+    "num_layers": "45",
+    "num_rollout": "100",
+    "num_steps_per_rollout": "1",
+    "offset_sampling_seed_by_dp_rank": "True",
+    "only_train_params_name_list": "None",
+    "optimizer": "adam",
+    "optimizer_cpu_offload": "True",
+    "optimizer_offload_fraction": "1.0",
+    "pg_loss_type": "reinforce",
+    "pipeline_model_parallel_size": "2",
+    "profile": "False",
+    "rm_type": "deepscaler",
+    "rollout_batch_size": "16",
+    "rollout_ignore_eos": "False",
+    "rollout_max_context_len": "4096",
+    "rollout_max_prompt_len": "2048",
+    "rollout_max_response_len": "2048",
+    "rollout_min_new_tokens": "None",
+    "rollout_num_gpus": "32",
+    "rollout_num_gpus_per_engine": "16",
+    "rollout_seed": "42",
+    "rollout_shuffle": "False",
+    "rollout_temperature": "1.0",
+    "rollout_top_k": "-1",
+    "rollout_top_p": "1.0",
+    "save": "None",
+    "save_interval": "None",
+    "seed": "522",
+    "sglang_attn_dp_size": "16",
+    "sglang_boundary_reduction": "rs+rsv",
+    "sglang_cuda_graph_bs_decode": "[1, 2, 4, 8, 16, 24, 32, 64]",
+    "sglang_disable_overlap_schedule": "True",
+    "sglang_disable_prefill_cuda_graph": "True",
+    "sglang_enable_deterministic_inference": "True",
+    "sglang_ep_size": "16",
+    "sglang_linear_attn_decode_backend": "triton",
+    "sglang_mamba_full_memory_ratio": "1.0",
+    "sglang_mamba_radix_cache_strategy": "extra_buffer",
+    "sglang_mamba_ssm_dtype": "float32",
+    "sglang_moe_a2a_backend": "none",
+    "sglang_sampling_backend": "pytorch",
+    "tensor_model_parallel_size": "1",
+    "train_iters": "None",
+    "use_distributed_optimizer": "True",
+    "use_dynamic_batch_size": "True",
+    "use_pytorch_profiler": "False",
+    "use_rollout_logprobs": "False",
+    "use_rollout_routing_replay": "False",
+    "use_routing_replay": "False",
+    "weight_decay": "0.1"
+  },
+  "missing_or_changed": {},
+  "server": {
+    "attn_dp_size": [
+      "16"
+    ],
+    "boundary_reduction": [
+      "rs+rsv"
+    ],
+    "chunked_prefill_size": [
+      "512"
+    ],
+    "context_length": [
+      "4096"
+    ],
+    "disable_cuda_graph": [
+      "False"
+    ],
+    "disable_overlap_schedule": [
+      "True"
+    ],
+    "disable_prefill_cuda_graph": [
+      "True"
+    ],
+    "enable_deterministic_inference": [
+      "True"
+    ],
+    "enable_return_routed_experts": [
+      "False"
+    ],
+    "ep_size": [
+      "16"
+    ],
+    "hybrid_cache_checkpoints_level": [
+      "3"
+    ],
+    "linear_attn_decode_backend": [
+      "triton"
+    ],
+    "mamba_full_memory_ratio": [
+      "1.0"
+    ],
+    "mamba_ssm_dtype": [
+      "float32"
+    ],
+    "max_running_requests": [
+      "64"
+    ],
+    "mem_fraction_static": [
+      "0.65"
+    ],
+    "moe_a2a_backend": [
+      "none"
+    ],
+    "page_size": [
+      "512"
+    ],
+    "random_seed": [
+      "522",
+      "530",
+      "538",
+      "546"
+    ],
+    "rl_on_policy_target": [
+      "None"
+    ],
+    "sampling_backend": [
+      "pytorch"
+    ],
+    "tp_size": [
+      "16"
+    ]
+  }
+}

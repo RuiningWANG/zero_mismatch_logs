@@ -1,0 +1,404 @@
+{
+  "--accumulate-allreduce-grads-in-fp32": [],
+  "--actor-num-gpus-per-node": [
+    "8"
+  ],
+  "--actor-num-nodes": [
+    "4"
+  ],
+  "--adam-beta1": [
+    "0.9"
+  ],
+  "--adam-beta2": [
+    "0.98"
+  ],
+  "--adam-eps": [
+    "1e-8"
+  ],
+  "--advantage-estimator": [
+    "grpo"
+  ],
+  "--apply-chat-template": [],
+  "--attention-dropout": [
+    "0"
+  ],
+  "--attention-softmax-in-fp32": [],
+  "--bf16": [],
+  "--ckpt-format": [
+    "torch_dist"
+  ],
+  "--clip-grad": [
+    "1.0"
+  ],
+  "--colocate": [],
+  "--context-parallel-size": [
+    "1"
+  ],
+  "--data-pad-size-multiplier": [
+    "128"
+  ],
+  "--decoder-first-pipeline-num-layers": [
+    "23"
+  ],
+  "--disable-bias-linear": [],
+  "--distributed-timeout-minutes": [
+    "60"
+  ],
+  "--enable-experimental": [],
+  "--expert-model-parallel-size": [
+    "16"
+  ],
+  "--expert-tensor-parallel-size": [
+    "1"
+  ],
+  "--ffn-hidden-size": [
+    "12288"
+  ],
+  "--finetune": [],
+  "--freeze-indexer": [],
+  "--freeze-params-name-list": [
+    "model.visual.*"
+  ],
+  "--global-batch-size": [
+    "128"
+  ],
+  "--hf-checkpoint": [
+    "/site/model/GLM-5.3-Flash-BF16"
+  ],
+  "--hidden-dropout": [
+    "0"
+  ],
+  "--hidden-size": [
+    "4096"
+  ],
+  "--input-key": [
+    "problem"
+  ],
+  "--kv-channels": [
+    "256"
+  ],
+  "--kv-lora-rank": [
+    "512"
+  ],
+  "--label-key": [
+    "answer"
+  ],
+  "--load": [
+    "/site/model/GLM-5.3-Flash-BF16"
+  ],
+  "--log-probs-chunk-size": [
+    "256"
+  ],
+  "--log-probs-max-tokens-per-gpu": [
+    "4096"
+  ],
+  "--lr": [
+    "1e-6"
+  ],
+  "--lr-decay-style": [
+    "constant"
+  ],
+  "--make-vocab-size-divisible-by": [
+    "64"
+  ],
+  "--max-position-embeddings": [
+    "65536"
+  ],
+  "--max-tokens-per-gpu": [
+    "4096"
+  ],
+  "--megatron-to-hf-mode": [
+    "raw"
+  ],
+  "--micro-batch-size": [
+    "1"
+  ],
+  "--model-name": [
+    "glm5_next"
+  ],
+  "--moe-aux-loss-coeff": [
+    "0"
+  ],
+  "--moe-ffn-hidden-size": [
+    "2048"
+  ],
+  "--moe-grouped-gemm": [],
+  "--moe-layer-freq": [
+    "[0]*3+[1]*42"
+  ],
+  "--moe-permute-fusion": [],
+  "--moe-router-bias-update-rate": [
+    "0"
+  ],
+  "--moe-router-dtype": [
+    "fp32"
+  ],
+  "--moe-router-enable-expert-bias": [],
+  "--moe-router-load-balancing-type": [
+    "seq_aux_loss"
+  ],
+  "--moe-router-pre-softmax": [],
+  "--moe-router-score-function": [
+    "sigmoid"
+  ],
+  "--moe-router-topk": [
+    "8"
+  ],
+  "--moe-router-topk-scaling-factor": [
+    "2.5"
+  ],
+  "--moe-shared-expert-intermediate-size": [
+    "2048"
+  ],
+  "--moe-token-dispatcher-type": [
+    "alltoall"
+  ],
+  "--multimodal-keys": [
+    "{\"image\":\"images\"}"
+  ],
+  "--n-samples-per-prompt": [
+    "8"
+  ],
+  "--no-load-optim": [],
+  "--no-load-rng": [],
+  "--no-pin-cpu-grads": [],
+  "--no-pin-cpu-params": [],
+  "--norm-epsilon": [
+    "1e-5"
+  ],
+  "--normalization": [
+    "RMSNorm"
+  ],
+  "--num-attention-heads": [
+    "64"
+  ],
+  "--num-experts": [
+    "288"
+  ],
+  "--num-layers": [
+    "45"
+  ],
+  "--num-query-groups": [
+    "64"
+  ],
+  "--num-rollout": [
+    "100"
+  ],
+  "--num-steps-per-rollout": [
+    "1"
+  ],
+  "--optimizer": [
+    "adam"
+  ],
+  "--optimizer-cpu-offload": [],
+  "--optimizer-offload-fraction": [
+    "1.0"
+  ],
+  "--overlap-cpu-optimizer-d2h-h2d": [],
+  "--pg-loss-type": [
+    "reinforce"
+  ],
+  "--pipeline-model-parallel-size": [
+    "2"
+  ],
+  "--position-embedding-type": [
+    "none"
+  ],
+  "--prompt-data": [
+    "/site/data/geo3k/train.jsonl"
+  ],
+  "--q-lora-rank": [
+    "1536"
+  ],
+  "--recompute-granularity": [
+    "full"
+  ],
+  "--recompute-method": [
+    "uniform"
+  ],
+  "--recompute-num-layers": [
+    "1"
+  ],
+  "--rm-type": [
+    "deepscaler"
+  ],
+  "--rollout-batch-size": [
+    "16"
+  ],
+  "--rollout-data-transport": [
+    "object-store"
+  ],
+  "--rollout-health-check-first-wait": [
+    "2400"
+  ],
+  "--rollout-max-context-len": [
+    "4096"
+  ],
+  "--rollout-max-prompt-len": [
+    "2048"
+  ],
+  "--rollout-max-response-len": [
+    "2048"
+  ],
+  "--rollout-num-gpus-per-engine": [
+    "16"
+  ],
+  "--rollout-seed": [
+    "42"
+  ],
+  "--rollout-session-id": [
+    "g22_pytorch_01"
+  ],
+  "--rollout-temperature": [
+    "1"
+  ],
+  "--rollout-top-k": [
+    "-1"
+  ],
+  "--rollout-top-p": [
+    "1"
+  ],
+  "--rotary-base": [
+    "800000"
+  ],
+  "--router-policy": [
+    "round_robin"
+  ],
+  "--seed": [
+    "522"
+  ],
+  "--seq-length": [
+    "4096"
+  ],
+  "--sglang-attention-backend": [
+    "ascend"
+  ],
+  "--sglang-attn-dp-size": [
+    "16"
+  ],
+  "--sglang-boundary-reduction": [
+    "rs+rsv"
+  ],
+  "--sglang-chunked-prefill-size": [
+    "8192"
+  ],
+  "--sglang-context-length": [
+    "4096"
+  ],
+  "--sglang-cuda-graph-bs-decode": [
+    "1",
+    "2",
+    "4",
+    "8",
+    "16",
+    "24",
+    "32",
+    "64"
+  ],
+  "--sglang-device": [
+    "npu"
+  ],
+  "--sglang-disable-overlap-schedule": [],
+  "--sglang-disable-prefill-cuda-graph": [],
+  "--sglang-disable-shared-experts-fusion": [],
+  "--sglang-dp-size": [
+    "1"
+  ],
+  "--sglang-enable-deterministic-inference": [],
+  "--sglang-enable-dp-lm-head": [],
+  "--sglang-ep-size": [
+    "16"
+  ],
+  "--sglang-hybrid-cache-checkpoints-level": [
+    "3"
+  ],
+  "--sglang-kv-cache-dtype": [
+    "bfloat16"
+  ],
+  "--sglang-linear-attn-decode-backend": [
+    "triton"
+  ],
+  "--sglang-mamba-full-memory-ratio": [
+    "1.0"
+  ],
+  "--sglang-mamba-radix-cache-strategy": [
+    "extra_buffer"
+  ],
+  "--sglang-mamba-ssm-dtype": [
+    "float32"
+  ],
+  "--sglang-mamba-track-interval": [
+    "512"
+  ],
+  "--sglang-max-running-requests": [
+    "64"
+  ],
+  "--sglang-mem-fraction-static": [
+    "0.65"
+  ],
+  "--sglang-mm-enable-dp-encoder": [],
+  "--sglang-moe-a2a-backend": [
+    "none"
+  ],
+  "--sglang-moe-dense-tp-size": [
+    "1"
+  ],
+  "--sglang-page-size": [
+    "512"
+  ],
+  "--sglang-sampling-backend": [
+    "pytorch"
+  ],
+  "--sglang-server-concurrency": [
+    "512"
+  ],
+  "--sglang-tp-size": [
+    "16"
+  ],
+  "--sglang-watchdog-timeout": [
+    "1200"
+  ],
+  "--sglang-weight-loader-prefetch-checkpoints": [],
+  "--sglang-weight-loader-prefetch-num-threads": [
+    "1"
+  ],
+  "--spec": [
+    "slime_plugins.models.glm5_next.model",
+    "get_glm5_next_model_provider"
+  ],
+  "--start-rollout-id": [
+    "0"
+  ],
+  "--swiglu": [],
+  "--tensor-model-parallel-size": [
+    "1"
+  ],
+  "--train-env-vars": {
+    "BASH_ENV": "/dev/null",
+    "GLM53_CONV_BACKEND": "ascendc",
+    "GLM53_EXPERT_TOKEN_CHUNK_SIZE": "1024",
+    "GLM53_KDA_BWD_HEAD_CHUNK_SIZE": "64",
+    "GLM53_KDA_FWD_HEAD_CHUNK_SIZE": "1",
+    "GLM53_KDA_SEQUENCE_MODE": "packed",
+    "GLM53_KPOOL_BACKEND": "ascendc",
+    "GLM53_MHC_BACKEND": "ascendc",
+    "GLM53_MOE_DISPATCH_CHUNK_SIZE": "512",
+    "GLM53_SWIGLU_BACKEND": "ascendc",
+    "HCCL_HOST_SOCKET_PORT_RANGE": "9200-9299",
+    "HCCL_NPU_SOCKET_PORT_RANGE": "9300-9399",
+    "TASK_QUEUE_ENABLE": "0"
+  },
+  "--untie-embeddings-and-output-weights": [],
+  "--update-weight-buffer-size": [
+    "268435456"
+  ],
+  "--use-distributed-optimizer": [],
+  "--use-dynamic-batch-size": [],
+  "--use-precision-aware-optimizer": [],
+  "--vocab-size": [
+    "154880"
+  ],
+  "--weight-decay": [
+    "0.1"
+  ]
+}

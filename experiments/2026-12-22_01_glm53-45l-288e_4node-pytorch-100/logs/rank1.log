@@ -1,0 +1,4 @@
+CHECK PASSED: 32 NPUs, TP/PP/CP/EP=1/2/1/16, DP=16, 288 experts, 120 shards, 2101 samples
+[glm53-4node] rank=1 node=node-1 master=node-0 interface=net0
+{"ready": true, "k": 1, "when": "2026-12-22T02:19:57+08:00"}
+{"runtime": "OK", "rank": 1}

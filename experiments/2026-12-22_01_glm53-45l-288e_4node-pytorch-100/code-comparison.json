@@ -1,0 +1,107 @@
+[
+  {
+    "path": "src/Megatron-LM/megatron/core/optimizer/optimizer.py",
+    "before_source": "pp2c",
+    "before_sha256": "18a843e1d79b78483724401692ccab56ec3a1464cbb2abb49003e20babfdcb4b",
+    "after_sha256": "24609822f7c165c9be9f6e95945c873bf474cdce3ca06600b00b52c5d23b31e4",
+    "delta": "removed diagnostics only"
+  },
+  {
+    "path": "src/Megatron-LM/megatron/core/optimizer/cpu_offloading/hybrid_optimizer.py",
+    "before_source": "pp2c",
+    "before_sha256": "e12cee086ecc232f67f2da15d98124b37478b0af32d360164a99d0f07ffaca40",
+    "after_sha256": "b38761a9efca42a273159e0d5293fe943caf959cc5d111003477a4d2d5d364c0",
+    "delta": "removed diagnostics only"
+  },
+  {
+    "path": "src/Megatron-LM/megatron/core/distributed/param_and_grad_buffer.py",
+    "before_source": "pp2c",
+    "before_sha256": "50ac35a6c6294e48e11b3c59bda5e6f24e7b79859125d1b05f2ef62674c2a383",
+    "after_sha256": "50ac35a6c6294e48e11b3c59bda5e6f24e7b79859125d1b05f2ef62674c2a383",
+    "delta": "unchanged"
+  },
+  {
+    "path": "src/Megatron-LM/megatron/core/distributed/pp2_grad_region.py",
+    "before_source": "pp2c",
+    "before_sha256": "12bfe238f9fd5b89e38394f2f9f9dd3a634240eab66aff68af5d544b1cf5d160",
+    "after_sha256": "12bfe238f9fd5b89e38394f2f9f9dd3a634240eab66aff68af5d544b1cf5d160",
+    "delta": "unchanged"
+  },
+  {
+    "path": "glm53_zero_mismatch/fp32_head.py",
+    "before_source": "prior aligned tree",
+    "before_sha256": "f56bd0964ed4a575afb9afbc2939b85076857f4407e25f336fe12c6be3c71085",
+    "after_sha256": null,
+    "delta": "removed"
+  },
+  {
+    "path": "src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/lm_head.py",
+    "before_source": "prior aligned tree",
+    "before_sha256": "3ce4d3edd86407758c5f8fc1abf4ee21a76f56071e57b591c1830e5b023d3bf9",
+    "after_sha256": null,
+    "delta": "removed"
+  },
+  {
+    "path": "src/sglang/python/sglang/srt/layers/attention/linear/kda_slot_conv.py",
+    "before_source": "prior aligned tree",
+    "before_sha256": "0dd782180bd785701bba7459e6ef45e021d578fa28fb10483fac3a3d76a6dc2f",
+    "after_sha256": "49225cbf17e4622aaa0a853d94fae4d6170447909a3df002feca6ffef69d5f33",
+    "delta": "removed unused reference helpers"
+  },
+  {
+    "path": "src/sglang/python/sglang/srt/hardware_backend/npu/allocator_npu.py",
+    "before_source": "prior aligned tree",
+    "before_sha256": "cf889f1431450bc63d771fe30b09d2e32092ed194a32a1fec25e82d4f3852cad",
+    "after_sha256": "231bedf2788f6e35928dbea4eecb9ffc41b1c43298f83d437c82861a854eb76b",
+    "delta": "scoped GLM page-512 bound"
+  },
+  {
+    "path": "src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/kda.py",
+    "before_source": "prior aligned tree",
+    "before_sha256": "45c6ed945c2752457f668bc13caeb3612cb53039865c7288441b29ea43d10627",
+    "after_sha256": "45c6ed945c2752457f668bc13caeb3612cb53039865c7288441b29ea43d10627",
+    "delta": "unchanged"
+  },
+  {
+    "path": "src/slime-ascend/slime/slime_plugins/models/glm5_next/zero_mismatch/ep16.py",
+    "before_source": "prior aligned tree",
+    "before_sha256": "bdad49b6af5f9c242a343a870e26a2ae11a3864da2e20aa6777e0c1a594205b6",
+    "after_sha256": "bdad49b6af5f9c242a343a870e26a2ae11a3864da2e20aa6777e0c1a594205b6",
+    "delta": "unchanged"
+  },
+  {
+    "path": "src/sglang/python/sglang/srt/layers/attention/linear/kda_backend.py",
+    "before_source": "prior aligned tree",
+    "before_sha256": "be7ab15500f624bb7eb9642b9d326c2c9a7d3923134fd308bde0a6697102d3f4",
+    "after_sha256": "be7ab15500f624bb7eb9642b9d326c2c9a7d3923134fd308bde0a6697102d3f4",
+    "delta": "unchanged"
+  },
+  {
+    "path": "src/slime-ascend/slime/slime/backends/megatron_utils/loss.py",
+    "before_source": "prior aligned tree",
+    "before_sha256": "92ca932bd18019d5899272da1ae65da4a9f8172c4dbdeecbf6897b1f62d7e754",
+    "after_sha256": "92ca932bd18019d5899272da1ae65da4a9f8172c4dbdeecbf6897b1f62d7e754",
+    "delta": "unchanged"
+  },
+  {
+    "path": "src/slime-ascend/slime/slime/utils/ppo_utils.py",
+    "before_source": "prior aligned tree",
+    "before_sha256": "eb9ff50e220988748f81f2bd613d59c39cbdc5ca0053a43fae71ce5c7483adc0",
+    "after_sha256": "eb9ff50e220988748f81f2bd613d59c39cbdc5ca0053a43fae71ce5c7483adc0",
+    "delta": "unchanged"
+  },
+  {
+    "path": "src/slime-ascend/slime/train.py",
+    "before_source": "pp2c",
+    "before_sha256": "9ab1d9a987182dc5ae57d19ca82a3807fd18adee8cecf0afe118cadbd8939939",
+    "after_sha256": "9ab1d9a987182dc5ae57d19ca82a3807fd18adee8cecf0afe118cadbd8939939",
+    "delta": "unchanged"
+  },
+  {
+    "path": "src/slime-ascend/slime/slime/data/checkpoint.py",
+    "before_source": "prior aligned tree",
+    "before_sha256": "e22e9f0df0d066b6e913a543f42f0b39bcc3a5eb264ea2492741126915a27c34",
+    "after_sha256": "e22e9f0df0d066b6e913a543f42f0b39bcc3a5eb264ea2492741126915a27c34",
+    "delta": "unchanged"
+  }
+]
