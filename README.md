@@ -4,6 +4,8 @@
 
 **12/22 · 四机 100 步**　[实验报告](experiments/2026-12-22_01_glm53-45l-288e_4node-pytorch-100/README.md) · [性能](#perf100) · [训练奖励与一致性](#quality100) · [五项曲线](experiments/2026-12-22_01_glm53-45l-288e_4node-pytorch-100/trends.png) · [脱敏日志](experiments/2026-12-22_01_glm53-45l-288e_4node-pytorch-100/logs/driver.log) · [启动脚本](experiments/2026-12-22_01_glm53-45l-288e_4node-pytorch-100/launch/scripts/pytorch/run.sh) · [逐步指标](experiments/2026-12-22_01_glm53-45l-288e_4node-pytorch-100/logs/steps.csv) · [代码取舍](experiments/2026-12-22_01_glm53-45l-288e_4node-pytorch-100/README.md#changes)
 
+**12/21 · Geo3K 训练后验证**　[原生版 65.06% 与修复一致版 66.56%](experiments/2026-12-21_01_glm53-45l-288e_dual-pp1-geo3k-validation/README.md) · [200 题配对数据](experiments/2026-12-21_01_glm53-45l-288e_dual-pp1-geo3k-validation/questions.csv) · [验证指标](experiments/2026-12-21_01_glm53-45l-288e_dual-pp1-geo3k-validation/evaluations.csv) · [复算](experiments/2026-12-21_01_glm53-45l-288e_dual-pp1-geo3k-validation/README.md#verify)
+
 [性能时间线](#performance) · [精度与训推一致性时间线](#quality) · [12/20–21 八机基线与四机最终一致版](experiments/2026-12-20_01_glm53-45l-288e_4node-vs-8node/README.md) · [逐步数据](experiments/2026-12-20_01_glm53-45l-288e_4node-vs-8node/steps.csv) · [复算脚本](experiments/2026-12-20_01_glm53-45l-288e_4node-vs-8node/verify.py)
 
 本次代码增补见 [KDA 门控与反向修复](docs/glm53-flash-zero-mismatch.md#gate32) 和 [四机内存适配](docs/glm53-flash-zero-mismatch.md#memory32)。[查看本轮计时](#perf32) · [查看训练曲线](#quality32)
@@ -120,6 +122,8 @@
 | [12/03–04 · 八机五步正式复测](https://github.com/RuiningWANG/zero_mismatch_logs/tree/main/experiments/2026-12-03_04_glm53-45l-288e_8node-five-step) | 45 层 288E，全量 | 64 卡 · PP4/DP16/EP16 · 4×(TP16/ADP16/EP16) | 2,048 / 2,048 / 4,096 · 16×8=128 | 后四步 raw_reward 均值 0.654297 → 0.658203，独立评测未开启 | 一致版 5/5 步 logpdiff=0，原生后四步均值 0.005452 |
 | [12/20 · 八机基线（含 PR #56222）](experiments/2026-12-20_01_glm53-45l-288e_4node-vs-8node/README.md#quality) | 45 层 288E，全量 | 64 卡 · PP4/DP16/EP16 · 4×(TP16/ADP16/EP16) | 2,048 / 2,048 / 4,096 · 16×8=128 | 前 32 步训练 reward 69.04%（2,828/4,096） | 0/32 步 logpdiff=0，均值 0.005661 |
 | [12/21 · 四机最终一致版（KDA 反向修复）](experiments/2026-12-20_01_glm53-45l-288e_4node-vs-8node/README.md#quality) | 45 层 288E，全量 | 32 卡 · PP2/DP16/EP16 · 2×(TP16/ADP16/EP16) | 2,048 / 2,048 / 4,096 · 16×8=128 | 前 32 步训练 reward 75.66%（3,099/4,096） | 32/32 步 logpdiff=0 |
+| [12/21 · 双机原生版（含 PR #56222）](experiments/2026-12-21_01_glm53-45l-288e_dual-pp1-geo3k-validation/README.md) | 45 层 288E，仅更新 mHC 与输出层 | 16 卡 · PP1/DP16/EP16 · 1×(TP16/ADP16/EP16) | 2,048 / 2,048 / 4,096 · 验证 200×8 | 训练 10 步后正确率 65.0625%（1,041/1,600） | 训练 0/10 步 logpdiff=0 |
+| [12/21 · 双机修复一致版](experiments/2026-12-21_01_glm53-45l-288e_dual-pp1-geo3k-validation/README.md) | 45 层 288E，仅更新 mHC 与输出层 | 16 卡 · PP1/DP16/EP16 · 1×(TP16/ADP16/EP16) | 2,048 / 2,048 / 4,096 · 验证 200×8 | 训练 10 步后正确率 66.5625%（1,065/1,600） | 训练 10/10 步 logpdiff=0 |
 | [12/22 · 四机原生版，含 PR #56222](experiments/2026-12-22_01_glm53-45l-288e_4node-pytorch-100/README.md#quality) | 45 层 288E，全量 | 32 卡 · PP2/DP16/EP16 · 2×(TP16/ADP16/EP16) | 2,048 / 2,048 / 4,096 · 16×8=128 | 前 10 步训练 reward 72.11%（923/1,280） | 0/10 步 logpdiff=0，均值 0.005751 |
 | [12/22 · 四机一致版，同步号对照](experiments/2026-12-22_01_glm53-45l-288e_4node-pytorch-100/README.md#quality) | 45 层 288E，全量 | 32 卡 · PP2/DP16/EP16 · 2×(TP16/ADP16/EP16) | 2,048 / 2,048 / 4,096 · 16×8=128 | 前 10 步训练 reward 70.63%（904/1,280） | 10/10 步 logpdiff=0 |
 | [12/22 · 四机一致版，自然采样全程](experiments/2026-12-22_01_glm53-45l-288e_4node-pytorch-100/README.md#quality) | 45 层 288E，全量 | 32 卡 · PP2/DP16/EP16 · 2×(TP16/ADP16/EP16) | 2,048 / 2,048 / 4,096 · 16×8=128 | 100 步训练 reward 82.36%（10,542/12,800） | **100/100 步 logpdiff=0** |
@@ -155,7 +159,7 @@
 | 四机一致版 · 第 1–60 步 | 78.97% | 15.38% | 860.5 | 0 | 0.231280 |
 | 四机一致版 · 第 1–100 步 | 82.36% | 10.31% | 702.5 | 0 | 0.257721 |
 
-前 60 步每版各 7,680 条回答，一致版训练奖励高 3.09 个百分点，截断率低 3.29 个百分点，回答平均短 324.6 个 token。差值按未舍入均值计算。相同四机配置下，前 10 步一致版奖励低 1.48 个百分点。未测独立验证集，不能据此判断泛化精度变化。
+前 60 步每版各 7,680 条回答，一致版训练奖励高 3.09 个百分点，截断率低 3.29 个百分点，回答平均短 324.6 个 token。差值按未舍入均值计算。相同四机配置下，前 10 步一致版奖励低 1.48 个百分点。本轮 100 步训练未评测独立验证集。[12 月 21 日的验证成绩](experiments/2026-12-21_01_glm53-45l-288e_dual-pp1-geo3k-validation/README.md)来自另一组只更新 mHC 和输出层的双机实验。
 
 四机一致版有 99 步梯度非零。第 72 步的 16 题全部组内同分，13 题全对、3 题全错。[原始分组记录](experiments/2026-12-22_01_glm53-45l-288e_4node-pytorch-100/logs/driver.log#L30925-L30991) · [采样和代码修改](experiments/2026-12-22_01_glm53-45l-288e_4node-pytorch-100/README.md#changes) · [复算](experiments/2026-12-22_01_glm53-45l-288e_4node-pytorch-100/verify.py)
 

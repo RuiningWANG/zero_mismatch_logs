@@ -1,0 +1,66 @@
+{
+  "common": {
+    "actor_num_nodes": 2,
+    "actor_num_gpus_per_node": 8,
+    "rollout_num_gpus_per_engine": 16,
+    "num_layers": 45,
+    "num_experts": 288,
+    "expert_tensor_parallel_size": 1,
+    "context_parallel_size": 1,
+    "tensor_model_parallel_size": 1,
+    "data_parallel_size": 16,
+    "bf16": true,
+    "moe_router_bias_update_rate": 0.0,
+    "pipeline_model_parallel_size": 1,
+    "expert_model_parallel_size": 16,
+    "start_rollout_id": 0,
+    "rollout_shuffle": false,
+    "num_rollout": 10,
+    "rollout_seed": 42,
+    "seed": 522,
+    "n_samples_per_prompt": 8,
+    "rollout_batch_size": 16,
+    "global_batch_size": 128,
+    "skip_eval_before_train": true,
+    "eval_interval": 10,
+    "n_samples_per_eval_prompt": 8,
+    "eval_temperature": 1.0,
+    "eval_top_p": 1.0,
+    "eval_top_k": -1,
+    "eval_max_response_len": 2048,
+    "eval_max_context_len": 4096,
+    "eval_max_prompt_len": 2048,
+    "use_rollout_logprobs": false,
+    "check_weight_update_equal": false,
+    "sglang_disable_decode_cuda_graph": false,
+    "sglang_disable_prefill_cuda_graph": true,
+    "only_train_params_name_list": [
+      "(?:^|\\.)hc_(?:attn|ffn)_(?:fn|scale|base)$",
+      "(?:^|\\.)output_layer\\.weight$"
+    ]
+  },
+  "native": {
+    "use_rollout_routing_replay": true,
+    "sglang_enable_deterministic_inference": false,
+    "sglang_engine": {
+      "tp_size": 16,
+      "attn_dp_size": 16,
+      "dp_size": 1,
+      "ep_size": 16,
+      "enable_dp_attention": true,
+      "sampling_backend": "pytorch"
+    }
+  },
+  "fixed": {
+    "use_rollout_routing_replay": false,
+    "sglang_enable_deterministic_inference": true,
+    "sglang_engine": {
+      "tp_size": 16,
+      "attn_dp_size": 16,
+      "dp_size": 1,
+      "ep_size": 16,
+      "enable_dp_attention": true,
+      "sampling_backend": "ascend"
+    }
+  }
+}

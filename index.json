@@ -140,6 +140,11 @@
     "files": 8
   },
   {
+    "directory": "2026-12-21_01_glm53-45l-288e_dual-pp1-geo3k-validation",
+    "title": "双机 PP1 训练 10 步后的 Geo3K 验证与 200 题配对分析",
+    "files": 7
+  },
+  {
     "directory": "2026-12-22_01_glm53-45l-288e_4node-pytorch-100",
     "title": "四机 PyTorch 自然采样 100 步与同机原生 10 步、八机原生 60 步对照",
     "files": 28

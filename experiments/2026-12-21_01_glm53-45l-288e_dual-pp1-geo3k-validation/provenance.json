@@ -1,0 +1,38 @@
+{
+  "runs": {
+    "native": {
+      "run_id": "g71_val_base_10",
+      "launch_time": "2026-12-21T06:18:30+08:00",
+      "driver_sha256": "b725505b539b3c175605ea74bccfab0aff8a812fda810f94e8f9d027ba0b8735",
+      "metrics_sha256": "f8c630f4d8fa9a1114e862a9e9e0ffc8dd31854162a486294d22cdae8dbfb08d",
+      "eval_line": 16955,
+      "question_totals_line": 16956
+    },
+    "fixed": {
+      "run_id": "g71_val_gate_z_10",
+      "launch_time": "2026-12-21T03:18:07+08:00",
+      "driver_sha256": "1b5213f5b719f2b064c9f63b922ebac5e1d0641ac9bd04b30aa3d47514b231b6",
+      "metrics_sha256": "7781c8873cb33d26abef24616d633737defe539b33557ce83e5eadf445851f69",
+      "eval_line": 16961,
+      "question_totals_line": 16962
+    }
+  },
+  "datasets": {
+    "validation": {
+      "rows": 200,
+      "sha256": "f086eab0f110912e30fb71df303c8ae707968b75b642a2a8db8b3a53dad76805"
+    },
+    "training": {
+      "rows": 2101,
+      "sha256": "b03dbf271c09422b649caa86353eddb86cf76440cf1609bc1719d4acc88cbaa1"
+    }
+  },
+  "other_source_sha256": {
+    "evaluation.json": "085d66660d3976bddb1c9d498c69cd542ebe24b4b2058b410cd4a02556be3d51",
+    "geo71_log.py": "7b0b9e35259b0574cd75beab03ae9159756e17ee29f488a20bd6ce578e1ea219",
+    "prefix_check.json": "b9d02fee7e2fb43844d315168264c9f9a4d59a834f595ca0987cfb0f16706c4b",
+    "questions.csv": "146715aeb105b208f49bb958b7111523c8fc2c560cdb4a453d98375ec241afe4",
+    "valn_responses.csv": "c71104f4559da7656fc72c30c0be979541d2c2d6a63ebe7f30f07061bb1ec8ed",
+    "valz_responses.csv": "661b13293710c17baf647ccf7213babd4ec48fa88da0fa2a890b9160c09ecd70"
+  }
+}

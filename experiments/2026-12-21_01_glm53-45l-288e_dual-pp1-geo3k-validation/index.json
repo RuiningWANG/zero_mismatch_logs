@@ -1,0 +1,51 @@
+[
+  {
+    "path": "config.json",
+    "sha256": "a02bf1380bb061797d386626653ba33f482fd835c3767e477edf3e992c8650ef",
+    "bytes": 1825,
+    "kind": "训练和推理配置摘录",
+    "source_sha256": "a02bf1380bb061797d386626653ba33f482fd835c3767e477edf3e992c8650ef"
+  },
+  {
+    "path": "evaluations.csv",
+    "sha256": "48565a69707ee72a9f553356c32fc20b978b556aca869d0dc3c5d0303a0a02cb",
+    "bytes": 283,
+    "kind": "验证指标及日志行号",
+    "source_sha256": "48565a69707ee72a9f553356c32fc20b978b556aca869d0dc3c5d0303a0a02cb"
+  },
+  {
+    "path": "provenance.json",
+    "sha256": "7ff882b0b1ff517735c7ea8e3e1d245c120f73bace6c81f65c50c0bb88c34792",
+    "bytes": 1583,
+    "kind": "实验编号与原始文件指纹",
+    "source_sha256": "7ff882b0b1ff517735c7ea8e3e1d245c120f73bace6c81f65c50c0bb88c34792"
+  },
+  {
+    "path": "questions.csv",
+    "sha256": "2d1e5c62150df9594c19f7bdc7d0aff91ac649dc65a011be45ec36906200263d",
+    "bytes": 3610,
+    "kind": "逐题正确数、截断数和重合标记",
+    "source_sha256": "2d1e5c62150df9594c19f7bdc7d0aff91ac649dc65a011be45ec36906200263d"
+  },
+  {
+    "path": "steps.csv",
+    "sha256": "22bb56f1a2a0afe5ac4671c25ba57b9343fab99a14e1516910ac1f38ad6c7fbc",
+    "bytes": 1370,
+    "kind": "训练逐步指标及日志行号",
+    "source_sha256": "22bb56f1a2a0afe5ac4671c25ba57b9343fab99a14e1516910ac1f38ad6c7fbc"
+  },
+  {
+    "path": "summary.json",
+    "sha256": "e3d08fe07970b71aff4cbe0f452407b40df34e9d3a4f4251444137cc5f24c7ac",
+    "bytes": 1307,
+    "kind": "训练、验证与配对统计",
+    "source_sha256": "e3d08fe07970b71aff4cbe0f452407b40df34e9d3a4f4251444137cc5f24c7ac"
+  },
+  {
+    "path": "verify.py",
+    "sha256": "4c492c8bf395a7861f87dc8d95b89dbf993091f5d84b1b7b6b5b527349adbe2a",
+    "bytes": 4626,
+    "kind": "校验与离线复算",
+    "source_sha256": "4c492c8bf395a7861f87dc8d95b89dbf993091f5d84b1b7b6b5b527349adbe2a"
+  }
+]
