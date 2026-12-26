@@ -1,0 +1,30 @@
+[
+  {
+    "path": "provenance.json",
+    "sha256": "aeed11e0b01ca847305bd876349ff7d717355d12d33d061c0acaaddcc3798a78",
+    "bytes": 2850,
+    "kind": "运行版本、实测配置摘录、日志与源码清单摘要",
+    "source_sha256": "aeed11e0b01ca847305bd876349ff7d717355d12d33d061c0acaaddcc3798a78"
+  },
+  {
+    "path": "steps.csv",
+    "sha256": "fc57966a967584a329bb8ed28d9997741f749070f46df3257702a9523728941e",
+    "bytes": 4745,
+    "kind": "10 步配对计时、零差、输入与负载核对",
+    "source_sha256": "fc57966a967584a329bb8ed28d9997741f749070f46df3257702a9523728941e"
+  },
+  {
+    "path": "summary.json",
+    "sha256": "d8c0b5b25081d579460353110b8ae07845201c823ad8d0626cf6cb84220353d1",
+    "bytes": 2263,
+    "kind": "第 6–10 步性能对比与验收结果",
+    "source_sha256": "d8c0b5b25081d579460353110b8ae07845201c823ad8d0626cf6cb84220353d1"
+  },
+  {
+    "path": "verify.py",
+    "sha256": "a84d8111d5f46e02408ea908ab887a8af9cdd2567b156ee8e0d163abe76da820",
+    "bytes": 3719,
+    "kind": "离线复算与文件校验",
+    "source_sha256": "a84d8111d5f46e02408ea908ab887a8af9cdd2567b156ee8e0d163abe76da820"
+  }
+]

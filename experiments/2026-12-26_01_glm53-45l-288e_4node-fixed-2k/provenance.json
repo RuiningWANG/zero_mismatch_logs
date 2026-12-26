@@ -1,0 +1,82 @@
+{
+  "aligned_manifest_sha256": "fc87212598b5750c9ee4870b88380a76d7825da5d496f25744ff832a9f7f2a89",
+  "aligned_reference": "g25_pytorch_12",
+  "baseline_pr": 56222,
+  "baseline_sglang": "3081bfd53cbb4e42dfbb60b7c3019d5177d94f08",
+  "runs": {
+    "g26_native_03": {
+      "driver_sha256": "41574a6628275be4f9b1194aeb34559ceee1f6fc100b10ef072f5dda983f806e",
+      "inference": {
+        "attn_dp_size": "16",
+        "enable_deterministic_inference": "False",
+        "ep_size": "16",
+        "max_running_requests": "64",
+        "moe_a2a_backend": "deepep",
+        "sampling_backend": "pytorch",
+        "tp_size": "16"
+      },
+      "package": "pack_a71222f608119884",
+      "training": {
+        "actor_num_gpus_per_node": "8",
+        "actor_num_nodes": "4",
+        "bf16": "True",
+        "context_parallel_size": "1",
+        "expert_model_parallel_size": "16",
+        "expert_tensor_parallel_size": "1",
+        "global_batch_size": "128",
+        "micro_batch_size": "1",
+        "n_samples_per_prompt": "8",
+        "num_experts": "288",
+        "num_layers": "45",
+        "pipeline_model_parallel_size": "2",
+        "rollout_batch_size": "16",
+        "rollout_max_context_len": "4096",
+        "rollout_max_prompt_len": "2048",
+        "rollout_max_response_len": "2048",
+        "rollout_num_gpus_per_engine": "16",
+        "tensor_model_parallel_size": "1",
+        "use_rollout_logprobs": "False",
+        "use_rollout_routing_replay": "True",
+        "use_routing_replay": "True"
+      },
+      "variant": "original"
+    },
+    "g26_pytorch_02": {
+      "driver_sha256": "a3a2553cb90aeb681b7ca4f9f34c5abf745ba5170ee765e8433d674b0b5988c2",
+      "inference": {
+        "attn_dp_size": "16",
+        "enable_deterministic_inference": "True",
+        "ep_size": "16",
+        "max_running_requests": "64",
+        "moe_a2a_backend": "none",
+        "sampling_backend": "pytorch",
+        "tp_size": "16"
+      },
+      "package": "pack_737b9404a477c793",
+      "training": {
+        "actor_num_gpus_per_node": "8",
+        "actor_num_nodes": "4",
+        "bf16": "True",
+        "context_parallel_size": "1",
+        "expert_model_parallel_size": "16",
+        "expert_tensor_parallel_size": "1",
+        "global_batch_size": "128",
+        "micro_batch_size": "1",
+        "n_samples_per_prompt": "8",
+        "num_experts": "288",
+        "num_layers": "45",
+        "pipeline_model_parallel_size": "2",
+        "rollout_batch_size": "16",
+        "rollout_max_context_len": "4096",
+        "rollout_max_prompt_len": "2048",
+        "rollout_max_response_len": "2048",
+        "rollout_num_gpus_per_engine": "16",
+        "tensor_model_parallel_size": "1",
+        "use_rollout_logprobs": "False",
+        "use_rollout_routing_replay": "False",
+        "use_routing_replay": "False"
+      },
+      "variant": "original"
+    }
+  }
+}

@@ -148,5 +148,10 @@
     "directory": "2026-12-22_01_glm53-45l-288e_4node-pytorch-100",
     "title": "四机 PyTorch 自然采样 100 步与同机原生 10 步、八机原生 60 步对照",
     "files": 28
+  },
+  {
+    "directory": "2026-12-26_01_glm53-45l-288e_4node-fixed-2k",
+    "title": "四机固定 2K 性能对比，PR #56222 基线与 PyTorch 最终一致版各 10 步",
+    "files": 4
   }
 ]
